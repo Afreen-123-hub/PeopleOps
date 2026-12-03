@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-11-27T12:57:21.864459Z",
+  "lastUpdated": "2026-12-03T02:51:17.563032Z",
   "period": {
-    "since": "2026-11-01",
-    "until": "2026-11-30"
+    "since": "2026-12-01",
+    "until": "2026-12-31"
   },
   "org": "CodeWork-ai",
   "projects": [
@@ -358,6 +358,36 @@
       "title": "My Medical Help",
       "items": [
         {
+          "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
+          "status": "TO DO",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Nelson"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/259",
+          "createdAt": "2026-11-23T09:17:30Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Referral flow incomplete: no way to refer users in the app, no referral tracking, and referrer gets no notification",
+          "status": "TO DO",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Nelson"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/272",
+          "createdAt": "2026-11-30T07:46:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Patient can book two appointments with different doctors at the same date and time",
           "status": "QA Completed",
           "priority": "",
@@ -449,7 +479,7 @@
           "endDate": ""
         },
         {
-          "title": "ENH-28 Bilingual app: English plus the regional language",
+          "title": "ENH-28 Feature: Change Preferred Language",
           "status": "Backlog",
           "priority": "",
           "size": "",
@@ -705,7 +735,7 @@
           "endDate": ""
         },
         {
-          "title": "ENH-29 Physiotherapy multi-session packages",
+          "title": "ENH-29 Feature: Physiotherapy Session Package Booking",
           "status": "QA Completed",
           "priority": "",
           "size": "",
@@ -1828,36 +1858,6 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "EP02-US-009 View dashboard summary",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/9",
-          "createdAt": "2026-09-08T10:55:31Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EP05-US-023 Start consultation",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/25",
-          "createdAt": "2026-09-15T11:40:05Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
@@ -1873,6 +1873,21 @@
       "number": 46,
       "title": "Edubot_V3",
       "items": [
+        {
+          "title": "LMS Integration – Backend",
+          "status": "Completed in Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/14",
+          "createdAt": "2026-09-01T12:10:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
         {
           "title": "Setup Frontend Git Repository",
           "status": "Completed",
@@ -1968,21 +1983,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/105",
           "createdAt": "2026-09-10T05:35:15Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "LMS Integration – Backend",
-          "status": "In Development",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/14",
-          "createdAt": "2026-09-01T12:10:02Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -3309,27 +3309,193 @@
       "title": "Edubot_CPLC",
       "items": [
         {
-          "title": "Notification Details Pop-up Layout Is Improper and All Details Are Not Fully Visible",
+          "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
           "status": "Completed in DEV",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Antony-Bilgates"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/683",
-          "createdAt": "2026-11-27T09:47:22Z",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/697",
+          "createdAt": "2026-12-02T07:27:32Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/694",
+          "createdAt": "2026-12-02T05:10:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Develop Curriculum Upload and Publishing Feature for Mentors",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/696",
+          "createdAt": "2026-12-02T06:37:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082",
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/612",
+          "createdAt": "2026-11-05T07:25:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/654",
+          "createdAt": "2026-11-24T12:33:29Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/655",
+          "createdAt": "2026-11-25T04:13:14Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Assigned Courses Details Are Not Displayed in Mentor Personal Details",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/693",
+          "createdAt": "2026-12-01T07:29:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "UI Alignment Issue After Creating a Task with a Description",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/583",
+          "createdAt": "2026-10-26T05:41:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/680",
+          "createdAt": "2026-11-27T06:42:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "445 Error Occurs When Saving Changes in Edit Module – Admin and Mentor Roles",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/689",
+          "createdAt": "2026-11-30T06:10:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "500 Server Error Occurs When Clicking Send OTP in Forgot Password",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/690",
+          "createdAt": "2026-11-30T06:29:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Long Text in Address Field Overflows the UI Layout in Edit Profile",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/687",
+          "createdAt": "2026-11-27T12:32:47Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
         },
         {
           "title": "UI/UX - Delete Institution Option Is Hidden and User Manual Is Visible in the Background UI",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/676",
@@ -3339,8 +3505,23 @@
           "endDate": ""
         },
         {
+          "title": "Notification Details Pop-up Layout Is Improper and All Details Are Not Fully Visible",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/683",
+          "createdAt": "2026-11-27T09:47:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "UI/UX - Inconsistent Font Styles Across the EduBot Application Compared to Figma Design",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3355,7 +3536,7 @@
         },
         {
           "title": "UI/UX - \"Students\" Displayed Instead of \"Learners\" Across Admin and Mentor Roles.",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3369,27 +3550,12 @@
           "endDate": ""
         },
         {
-          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
-          "status": "Completed in DEV",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Antony-Bilgates"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/655",
-          "createdAt": "2026-11-25T04:13:14Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "UI/UX - Incorrect Batch Names Displayed in Assigned Batches Dropdown While Editing a Course",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/681",
@@ -3400,11 +3566,11 @@
         },
         {
           "title": "UI/UX - Course Layout Changes Unexpectedly After Mentor Curriculum Update",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/664",
@@ -3415,7 +3581,7 @@
         },
         {
           "title": "Generic Toast Message Displayed When Uploading a 50 MB Document in Lesson Plan",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3430,11 +3596,11 @@
         },
         {
           "title": "UI/UX - User Management List UI Appears Too Small and Needs Improved Visibility",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/674",
@@ -3490,11 +3656,11 @@
         },
         {
           "title": "UI/UX - Profile & Settings Displays User ID Instead of Employee ID and Includes Unwanted Active UI",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/675",
@@ -3519,21 +3685,6 @@
           "endDate": ""
         },
         {
-          "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Antony-Bilgates"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/654",
-          "createdAt": "2026-11-24T12:33:29Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Reviewer Comment Displayed by Default",
           "status": "Completed in QA",
           "priority": "",
@@ -3550,11 +3701,11 @@
         },
         {
           "title": "Leave Approvals – View All Redirects to Learner Pending Leave Page Instead of Mentor Pending Leave Page",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/656",
@@ -3565,11 +3716,11 @@
         },
         {
           "title": "Approve Action Not Working Directly in Admin Actions for Mentor Leave Request",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/644",
@@ -3640,11 +3791,11 @@
         },
         {
           "title": "Learner Notification Count Mismatch",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/633",
@@ -3829,22 +3980,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/588",
           "createdAt": "2026-10-27T06:19:08Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
-          "status": "Review in QA",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082",
-            "Megna-Codework"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/612",
-          "createdAt": "2026-11-05T07:25:25Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -4600,19 +4735,6 @@
           "endDate": ""
         },
         {
-          "title": "UI Alignment Issue After Creating a Task with a Description",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/583",
-          "createdAt": "2026-10-26T05:41:06Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Learner - Unable to Access Assessment While Watching a Video in Course Modules",
           "status": "Completed",
           "priority": "",
@@ -4686,134 +4808,14 @@
           "closedAt": "2026-10-26T09:49:50Z",
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Leave Count Is Not Updated Immediately After Applying for Leave",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/545",
-          "createdAt": "2026-10-16T08:42:31Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Learner/Mentor Is Not Redirected to the Pending Leave Page After Applying for Leave",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/544",
-          "createdAt": "2026-10-16T08:37:03Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Loader Not Displayed When Using My Location or Saving Work Location Configuration",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/543",
-          "createdAt": "2026-10-16T07:49:05Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "UI Flickering When Switching Between Mentor Leave and Learner Leave in Attendance Overview",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/542",
-          "createdAt": "2026-10-16T07:45:09Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Learner – Add Calendar Event Option Is Available on Event Calendar",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/541",
-          "createdAt": "2026-10-16T07:38:15Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Select Batch Dropdown Flickers After Selecting a Course",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/540",
-          "createdAt": "2026-10-16T07:37:30Z",
-          "closedAt": "2026-10-26T09:51:02Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "UI Flickering on Mentor Leave and Learner Leave Pages",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/539",
-          "createdAt": "2026-10-16T06:07:19Z",
-          "closedAt": "2026-10-26T09:51:04Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Loader Flickering When Switching Calendar Views",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/538",
-          "createdAt": "2026-10-16T06:00:55Z",
-          "closedAt": "2026-10-26T09:51:04Z",
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 84,
-        "inProgress": 4,
+        "done": 91,
+        "inProgress": 2,
         "todo": 0,
-        "backlog": 2,
+        "backlog": 0,
         "production": 0
       }
     },
@@ -7347,8 +7349,128 @@
       "title": "Worklogix",
       "items": [
         {
-          "title": "Intern Portal – Intern Is Able to Submit Daily Updates Even When the Current Date Is Marked as a Holiday",
+          "title": "Resource Allocation History – PM Role",
           "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/598",
+          "createdAt": "2026-11-30T09:17:18Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Kxrthikeyan-76"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/616",
+          "createdAt": "2026-12-02T10:57:01Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/614",
+          "createdAt": "2026-12-02T04:40:12Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Leadership Role] To Do tickets are incorrectly counted as In Progress in the Task Completion Rate section.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/599",
+          "createdAt": "2026-11-30T09:20:40Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Leadership Role] Incorrect color displayed and task saved automatically without clicking the Save button while assigning tasks to PM.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/600",
+          "createdAt": "2026-11-30T09:28:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "PM Can Assign Tasks to Employees on Holidays",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/566",
+          "createdAt": "2026-11-20T05:08:15Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Clicking the leave request notification does not redirect to the Leave Requests page for approval or rejection.",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/595",
+          "createdAt": "2026-11-30T08:00:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[All Roles] Irrelevant employee records are highlighted when searching in the Organization Chart.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/589",
+          "createdAt": "2026-11-26T04:29:56Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Intern Portal – Intern Is Able to Submit Daily Updates Even When the Current Date Is Marked as a Holiday",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7363,7 +7485,7 @@
         },
         {
           "title": "[Leadership Role] Employees are not displayed in alphabetical order on the Employees List page.",
-          "status": "In Progress",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7378,7 +7500,7 @@
         },
         {
           "title": "Integrate Leave Calendar into Leave Apply",
-          "status": "In Progress",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7393,11 +7515,11 @@
         },
         {
           "title": "Calendar date picker moves and disappears unexpectedly while selecting a date in the Update form.",
-          "status": "In Progress",
+          "status": "QA Review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "Anisha-cw"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/590",
@@ -7407,23 +7529,8 @@
           "endDate": ""
         },
         {
-          "title": "PM Can Assign Tasks to Employees on Holidays",
-          "status": "QA Review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/566",
-          "createdAt": "2026-11-20T05:08:15Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Intern Portal – Intern Is Able to Sign In to Daily Log Even When the Current Date Is Marked as a Holiday",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7438,7 +7545,7 @@
         },
         {
           "title": "Free Trial – Client Role –  Daily Updates Interns Are Not Displayed When Applying Filters in the Daily Updates Module",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7453,7 +7560,7 @@
         },
         {
           "title": "Leadership Reports – Incorrect Project Completion Percentage Displayed by Manager",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7468,7 +7575,7 @@
         },
         {
           "title": "Leadership Reports – Incorrect Data Displayed in PM Project Details",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7483,7 +7590,7 @@
         },
         {
           "title": "[Client Role] – Intern Missing from Daily Update Filter and Client Automatically Logged Out When Viewing Intern's Daily Update",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -8718,119 +8825,14 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Development Lead – Team Management Details Not Displayed",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/131",
-          "createdAt": "2026-08-18T12:14:09Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Add Visitor Date Support in Add Visitor API",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Lakshana-Lakshmanan"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/59",
-          "createdAt": "2026-07-07T11:03:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Leadership Role – Wrong Date and Back Navigation Issue",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Kxrthikeyan-76"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/198",
-          "createdAt": "2026-08-30T09:06:42Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Unable to Add Members to an Existing Team",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/60",
-          "createdAt": "2026-07-07T11:08:26Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Failed to Create a Task\" Error Displayed When Assigning a Task in Manager's Tasks",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/94",
-          "createdAt": "2026-07-08T05:00:04Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Updated Date & Time Column Overflows Outside the Table",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/96",
-          "createdAt": "2026-07-08T05:11:03Z",
-          "closedAt": null,
-          "startDate": "2026-08-17",
-          "endDate": "2026-08-17"
-        },
-        {
-          "title": "Employee Name Is Truncated in Employee Filter Under Task Report",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/95",
-          "createdAt": "2026-07-08T05:11:56Z",
-          "closedAt": null,
-          "startDate": "2026-08-17",
-          "endDate": "2026-08-17"
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 3,
-        "todo": 0,
-        "backlog": 2,
+        "inProgress": 1,
+        "todo": 1,
+        "backlog": 0,
         "production": 0
       }
     },
@@ -9206,7 +9208,7 @@
         },
         {
           "project": "My Medical Help",
-          "title": "ENH-29 Physiotherapy multi-session packages",
+          "title": "ENH-29 Feature: Physiotherapy Session Package Booking",
           "status": "QA Completed",
           "priority": ""
         },
@@ -9637,18 +9639,6 @@
           "priority": ""
         },
         {
-          "project": "My Medical Help",
-          "title": "EP02-US-009 View dashboard summary",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "EP05-US-023 Start consultation",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
           "project": "Edubot_V3",
           "title": "AI Smart Dashboard Displays \"Failed to Load Analysis Data\" with 403 API Response",
           "status": "Completed in QA",
@@ -9896,14 +9886,56 @@
         },
         {
           "project": "Edubot_CPLC",
-          "title": "UI/UX - Inconsistent Font Styles Across the EduBot Application Compared to Figma Design",
+          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
           "status": "Review in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
-          "title": "Generic Toast Message Displayed When Uploading a 50 MB Document in Lesson Plan",
+          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
           "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Long Text in Address Field Overflows the UI Layout in Edit Profile",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Delete Institution Option Is Hidden and User Manual Is Visible in the Background UI",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Notification Details Pop-up Layout Is Improper and All Details Are Not Fully Visible",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Inconsistent Font Styles Across the EduBot Application Compared to Figma Design",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Incorrect Batch Names Displayed in Assigned Batches Dropdown While Editing a Course",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Generic Toast Message Displayed When Uploading a 50 MB Document in Lesson Plan",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - User Management List UI Appears Too Small and Needs Improved Visibility",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -9920,7 +9952,19 @@
         },
         {
           "project": "Edubot_CPLC",
+          "title": "UI/UX - Profile & Settings Displays User ID Instead of Employee ID and Includes Unwanted Active UI",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
           "title": "Reviewer Comment Displayed by Default",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Leave Approvals – View All Redirects to Learner Pending Leave Page Instead of Mentor Pending Leave Page",
           "status": "Completed in QA",
           "priority": ""
         },
@@ -9982,12 +10026,6 @@
           "project": "Edubot_CPLC",
           "title": "Enable Post Creation Access for Learners in Community Forum",
           "status": "Completed in QA",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
-          "status": "Review in QA",
           "priority": ""
         },
         {
@@ -10101,36 +10139,6 @@
         {
           "project": "Edubot_CPLC",
           "title": "Admin – Mentor Filter Does Not Work Properly in Task Module",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Leave Count Is Not Updated Immediately After Applying for Leave",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Learner/Mentor Is Not Redirected to the Pending Leave Page After Applying for Leave",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Loader Not Displayed When Using My Location or Saving Work Location Configuration",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI Flickering When Switching Between Mentor Leave and Learner Leave in Attendance Overview",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Select Batch Dropdown Flickers After Selecting a Course",
           "status": "Completed",
           "priority": ""
         },
@@ -11041,9 +11049,9 @@
           "priority": ""
         }
       ],
-      "total": 331,
-      "done": 78,
-      "inProgress": 58,
+      "total": 332,
+      "done": 82,
+      "inProgress": 57,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -11090,56 +11098,92 @@
         },
         {
           "project": "Worklogix",
-          "title": "Intern Portal – Intern Is Able to Submit Daily Updates Even When the Current Date Is Marked as a Holiday",
+          "title": "Resource Allocation History – PM Role",
           "status": "QA Review",
           "priority": ""
         },
         {
           "project": "Worklogix",
-          "title": "[Leadership Role] Employees are not displayed in alphabetical order on the Employees List page.",
-          "status": "In Progress",
+          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
+          "status": "QA Review",
           "priority": ""
         },
         {
           "project": "Worklogix",
-          "title": "Integrate Leave Calendar into Leave Apply",
-          "status": "In Progress",
+          "title": "[Leadership Role] To Do tickets are incorrectly counted as In Progress in the Task Completion Rate section.",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[Leadership Role] Incorrect color displayed and task saved automatically without clicking the Save button while assigning tasks to PM.",
+          "status": "QA Review",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "PM Can Assign Tasks to Employees on Holidays",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Clicking the leave request notification does not redirect to the Leave Requests page for approval or rejection.",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Intern Portal – Intern Is Able to Submit Daily Updates Even When the Current Date Is Marked as a Holiday",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[Leadership Role] Employees are not displayed in alphabetical order on the Employees List page.",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Integrate Leave Calendar into Leave Apply",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Calendar date picker moves and disappears unexpectedly while selecting a date in the Update form.",
           "status": "QA Review",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "Intern Portal – Intern Is Able to Sign In to Daily Log Even When the Current Date Is Marked as a Holiday",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "Free Trial – Client Role –  Daily Updates Interns Are Not Displayed When Applying Filters in the Daily Updates Module",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "Leadership Reports – Incorrect Project Completion Percentage Displayed by Manager",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "Leadership Reports – Incorrect Data Displayed in PM Project Details",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "[Client Role] – Intern Missing from Daily Update Filter and Client Automatically Logged Out When Viewing Intern's Daily Update",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -11573,96 +11617,17 @@
           "title": "Unable to Login with Client Credentials",
           "status": "QA Completed",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Development Lead – Team Management Details Not Displayed",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Unable to Add Members to an Existing Team",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Failed to Create a Task\" Error Displayed When Assigning a Task in Manager's Tasks",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Updated Date & Time Column Overflows Outside the Table",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Employee Name Is Truncated in Employee Filter Under Task Report",
-          "status": "QA Completed",
-          "priority": ""
         }
       ],
-      "total": 91,
+      "total": 92,
       "done": 0,
-      "inProgress": 2,
+      "inProgress": 0,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
-    },
-    {
-      "login": "nithisha-01",
-      "projects": [
-        "Edubot_V3",
-        "Hirelysze",
-        "HireLens"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "AI Plagiarism & Academic Integrity – Frontend",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Hirelysze",
-          "title": "AI Interview Questions (MCQ) Displayed for Non-AI Resume Upload",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "HireLens",
-          "title": "Add “Forgot Password” functionality to the HireLernse application.",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "HireLens",
-          "title": "Interview duration allows 1 min — missing minimum limit validation.",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "HireLens",
-          "title": "System allows interviewer’s own email to be entered as candidate email — missing validation.",
-          "status": "Todo",
-          "priority": ""
-        }
-      ],
-      "total": 5,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 74,
-      "prs": 43,
-      "prsMerged": 41,
-      "prReviews": 13,
-      "additions": 14539,
-      "deletions": 9433
     },
     {
       "login": "Megna-Codework",
@@ -11673,8 +11638,32 @@
       "tasks": [
         {
           "project": "Edubot_CPLC",
-          "title": "UI/UX - \"Students\" Displayed Instead of \"Learners\" Across Admin and Mentor Roles.",
+          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
           "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "445 Error Occurs When Saving Changes in Edit Module – Admin and Mentor Roles",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "500 Server Error Occurs When Clicking Send OTP in Forgot Password",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - \"Students\" Displayed Instead of \"Learners\" Across Admin and Mentor Roles.",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Course Layout Changes Unexpectedly After Mentor Curriculum Update",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -11691,7 +11680,19 @@
         },
         {
           "project": "Edubot_CPLC",
+          "title": "Approve Action Not Working Directly in Admin Actions for Mentor Leave Request",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
           "title": "Attendance Info Not Updated for Mentor After Admin Approves Regularization Request",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Learner Notification Count Mismatch",
           "status": "Completed in QA",
           "priority": ""
         },
@@ -11723,12 +11724,6 @@
           "project": "Edubot_CPLC",
           "title": "Admin Dashboard Shows 0 Present Instead of Holiday Status",
           "status": "Completed in QA",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX Implementation – Edubot V2 (CPLC)",
-          "status": "Review in QA",
           "priority": ""
         },
         {
@@ -11942,24 +11937,6 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Learner – Add Calendar Event Option Is Available on Event Calendar",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI Flickering on Mentor Leave and Learner Leave Pages",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Loader Flickering When Switching Calendar Views",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
           "project": "Acadamiq AI",
           "title": "Pending Tasks count is inconsistent between Student Dashboard and AI Nova",
           "status": "QA Completed",
@@ -11990,9 +11967,9 @@
           "priority": ""
         }
       ],
-      "total": 53,
-      "done": 46,
-      "inProgress": 2,
+      "total": 55,
+      "done": 49,
+      "inProgress": 1,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -12001,11 +11978,66 @@
       "deletions": 0
     },
     {
+      "login": "nithisha-01",
+      "projects": [
+        "Edubot_V3",
+        "Worklogix",
+        "Hirelysze",
+        "HireLens"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "AI Plagiarism & Academic Integrity – Frontend",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[All Roles] Irrelevant employee records are highlighted when searching in the Organization Chart.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Hirelysze",
+          "title": "AI Interview Questions (MCQ) Displayed for Non-AI Resume Upload",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "HireLens",
+          "title": "Add “Forgot Password” functionality to the HireLernse application.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "HireLens",
+          "title": "Interview duration allows 1 min — missing minimum limit validation.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "HireLens",
+          "title": "System allows interviewer’s own email to be entered as candidate email — missing validation.",
+          "status": "Todo",
+          "priority": ""
+        }
+      ],
+      "total": 6,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 26,
+      "prs": 8,
+      "prsMerged": 8,
+      "prReviews": 4,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
       "login": "Lakshana-Lakshmanan",
       "projects": [
         "My Medical Help",
         "SabAi Bible App",
-        "Worklogix",
         "HireLens"
       ],
       "tasks": [
@@ -12029,7 +12061,7 @@
         },
         {
           "project": "My Medical Help",
-          "title": "ENH-28 Bilingual app: English plus the regional language",
+          "title": "ENH-28 Feature: Change Preferred Language",
           "status": "Backlog",
           "priority": ""
         },
@@ -12064,27 +12096,21 @@
           "priority": ""
         },
         {
-          "project": "Worklogix",
-          "title": "Add Visitor Date Support in Add Visitor API",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
           "project": "HireLens",
           "title": "API allows creation of interview with same interviewer and candidate email — validation missing.",
           "status": "Todo",
           "priority": ""
         }
       ],
-      "total": 11,
+      "total": 10,
       "done": 0,
       "inProgress": 1,
-      "commits": 14,
-      "prs": 15,
-      "prsMerged": 15,
-      "prReviews": 3,
-      "additions": 3123,
-      "deletions": 236
+      "commits": 4,
+      "prs": 4,
+      "prsMerged": 4,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
     },
     {
       "login": "Antony-Bilgates",
@@ -12126,55 +12152,43 @@
         },
         {
           "project": "Edubot_CPLC",
-          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
+          "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
           "status": "Completed in DEV",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
-          "title": "UI/UX - Incorrect Batch Names Displayed in Assigned Batches Dropdown While Editing a Course",
+          "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
           "status": "Completed in DEV",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
-          "title": "UI/UX - Course Layout Changes Unexpectedly After Mentor Curriculum Update",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX - User Management List UI Appears Too Small and Needs Improved Visibility",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX - Profile & Settings Displays User ID Instead of Employee ID and Includes Unwanted Active UI",
+          "title": "Develop Curriculum Upload and Publishing Feature for Mentors",
           "status": "Completed in DEV",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Leave Approvals – View All Redirects to Learner Pending Leave Page Instead of Mentor Pending Leave Page",
           "status": "Completed in DEV",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
-          "title": "Approve Action Not Working Directly in Admin Actions for Mentor Leave Request",
+          "title": "Assigned Courses Details Are Not Displayed in Mentor Personal Details",
           "status": "Completed in DEV",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
-          "title": "Learner Notification Count Mismatch",
+          "title": "UI Alignment Issue After Creating a Task with a Description",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
           "status": "Completed in DEV",
           "priority": ""
         },
@@ -12191,57 +12205,73 @@
           "priority": ""
         }
       ],
-      "total": 16,
+      "total": 14,
       "done": 2,
       "inProgress": 1,
       "commits": 0,
-      "prs": 11,
-      "prsMerged": 11,
+      "prs": 3,
+      "prsMerged": 3,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
     },
     {
-      "login": "Kxrthikeyan-76",
+      "login": "inbarasuv",
       "projects": [
-        "Edubot_V3",
-        "Worklogix"
+        "Edubot_V3"
       ],
       "tasks": [
         {
           "project": "Edubot_V3",
-          "title": "LMS Integration (frontend)",
-          "status": "In Development",
+          "title": "LMS Integration – Backend",
+          "status": "Completed in Dev",
           "priority": ""
         },
         {
-          "project": "Worklogix",
-          "title": "Calendar date picker moves and disappears unexpectedly while selecting a date in the Update form.",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Leadership Role – Wrong Date and Back Navigation Issue",
+          "project": "Edubot_V3",
+          "title": "Backend Ticket - Subscription Plan Modification in Institution",
           "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Backend - Admin User Seat Allowance Update",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Certificate Management – Feature Requirement",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Institution Logo/Image Not Displaying",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Implement EduBot logo video across the EduBot v3 app",
+          "status": "In Development",
           "priority": ""
         }
       ],
-      "total": 3,
+      "total": 6,
       "done": 0,
-      "inProgress": 1,
-      "commits": 10,
-      "prs": 10,
-      "prsMerged": 10,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
       "prReviews": 0,
-      "additions": 7138,
-      "deletions": 684
+      "additions": 0,
+      "deletions": 0
     },
     {
       "login": "Glad-Andrew",
       "projects": [
-        "Edubot_V3",
-        "Edubot_CPLC"
+        "Edubot_V3"
       ],
       "tasks": [
         {
@@ -12279,27 +12309,15 @@
           "title": "Implement EduBot logo video across the EduBot v3 app",
           "status": "In Development",
           "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Notification Details Pop-up Layout Is Improper and All Details Are Not Fully Visible",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX - Delete Institution Option Is Hidden and User Manual Is Visible in the Background UI",
-          "status": "Completed in DEV",
-          "priority": ""
         }
       ],
-      "total": 8,
+      "total": 6,
       "done": 2,
       "inProgress": 0,
       "commits": 0,
-      "prs": 23,
-      "prsMerged": 23,
-      "prReviews": 7,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
       "additions": 0,
       "deletions": 0
     },
@@ -12346,90 +12364,79 @@
       "total": 5,
       "done": 4,
       "inProgress": 0,
-      "commits": 2,
+      "commits": 0,
       "prs": 0,
       "prsMerged": 0,
       "prReviews": 0,
-      "additions": 4,
+      "additions": 0,
       "deletions": 0
     },
     {
-      "login": "Vinoth-codework",
+      "login": "Nelson",
       "projects": [
-        "My Medical Help Admin Panel"
+        "My Medical Help"
       ],
       "tasks": [
         {
-          "project": "My Medical Help Admin Panel",
-          "title": "Access Request",
-          "status": "Done",
+          "project": "My Medical Help",
+          "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
+          "status": "TO DO",
           "priority": ""
         },
         {
-          "project": "My Medical Help Admin Panel",
-          "title": "Access Request",
-          "status": "Done",
+          "project": "My Medical Help",
+          "title": "Referral flow incomplete: no way to refer users in the app, no referral tracking, and referrer gets no notification",
+          "status": "TO DO",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Several screens and labels are not translated when the app language is Tamil",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "ENH-28 Feature: Change Preferred Language",
+          "status": "Backlog",
+          "priority": ""
+        }
+      ],
+      "total": 4,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot_V3",
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration (frontend)",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
+          "status": "In Progress",
           "priority": ""
         }
       ],
       "total": 2,
-      "done": 2,
-      "inProgress": 0,
-      "commits": 4,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 112,
-      "deletions": 134
-    },
-    {
-      "login": "inbarasuv",
-      "projects": [
-        "Edubot_V3"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "LMS Integration – Backend",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Backend Ticket - Subscription Plan Modification in Institution",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Backend - Admin User Seat Allowance Update",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Certificate Management – Feature Requirement",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Institution Logo/Image Not Displaying",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Implement EduBot logo video across the EduBot v3 app",
-          "status": "In Development",
-          "priority": ""
-        }
-      ],
-      "total": 6,
       "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 3,
+      "inProgress": 1,
+      "commits": 2,
+      "prs": 2,
       "prsMerged": 2,
       "prReviews": 0,
       "additions": 0,
@@ -12471,26 +12478,26 @@
       "deletions": 0
     },
     {
-      "login": "Nelson",
+      "login": "Vinoth-codework",
       "projects": [
-        "My Medical Help"
+        "My Medical Help Admin Panel"
       ],
       "tasks": [
         {
-          "project": "My Medical Help",
-          "title": "Several screens and labels are not translated when the app language is Tamil",
-          "status": "Backlog",
+          "project": "My Medical Help Admin Panel",
+          "title": "Access Request",
+          "status": "Done",
           "priority": ""
         },
         {
-          "project": "My Medical Help",
-          "title": "ENH-28 Bilingual app: English plus the regional language",
-          "status": "Backlog",
+          "project": "My Medical Help Admin Panel",
+          "title": "Access Request",
+          "status": "Done",
           "priority": ""
         }
       ],
       "total": 2,
-      "done": 0,
+      "done": 2,
       "inProgress": 0,
       "commits": 0,
       "prs": 0,
@@ -12536,11 +12543,11 @@
       "done": 0,
       "inProgress": 0,
       "commits": 1,
-      "prs": 19,
-      "prsMerged": 19,
+      "prs": 0,
+      "prsMerged": 0,
       "prReviews": 0,
-      "additions": 89,
-      "deletions": 22
+      "additions": 0,
+      "deletions": 0
     }
   ]
 }
