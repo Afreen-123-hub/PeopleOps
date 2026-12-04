@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:51:17.563032Z",
+  "lastUpdated": "2026-12-04T04:41:37.575515Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -9,12 +9,283 @@
     {
       "number": 64,
       "title": "API Dashboard",
-      "items": [],
+      "items": [
+        {
+          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/43",
+          "createdAt": "2026-12-03T12:20:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Provision User Page UI Is Misaligned at 100% Display Scaling",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/30",
+          "createdAt": "2026-12-03T07:18:28Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Previously Created User Credentials Are Retained in the Provision User Form.",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/31",
+          "createdAt": "2026-12-03T07:40:42Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Notification Header and \"Mark All as Read\" Button Are Misaligned",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/32",
+          "createdAt": "2026-12-03T08:13:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Save Preferences Button Does Not Scroll to Display the Notification Message After Updating Notification Preferences",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/33",
+          "createdAt": "2026-12-03T08:32:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Provider Details Are Not Updated When Switching Projects Using the Top-Left Dropdown",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/34",
+          "createdAt": "2026-12-03T08:37:34Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Remove Client IP Column from Audit & Activity Trail Page",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/35",
+          "createdAt": "2026-12-03T10:37:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Pagination and Filter Options Are Missing on the Users List Page",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/36",
+          "createdAt": "2026-12-03T10:47:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Names Are Improperly Displayed and Analytics Graph UI Is Misaligned at 100% Display Scaling",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/37",
+          "createdAt": "2026-12-03T11:00:51Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Developer Dropdown Does Not Update Based on the Selected Project in Dashboard",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/38",
+          "createdAt": "2026-12-03T11:06:56Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Remove All Projects Dropdown from User and Settings Modules",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/39",
+          "createdAt": "2026-12-03T11:30:46Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Current Password Field is Masked by Default in Profile Settings",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/40",
+          "createdAt": "2026-12-03T11:46:07Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Alert Event Dispatchers Checkbox is Checked by Default in Notification Preferences",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/41",
+          "createdAt": "2026-12-03T11:53:16Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Mandatory Field Indicators Missing in Add AI Provider Form",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/42",
+          "createdAt": "2026-12-03T12:06:16Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "SMTP Host and SMTP Port Fields Are Editable in Gmail SMTP Server Credentials",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/44",
+          "createdAt": "2026-12-03T12:26:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Redundant Checkboxes Available in Alert Event Dispatchers Settings",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/45",
+          "createdAt": "2026-12-03T12:30:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/46",
+          "createdAt": "2026-12-03T12:30:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Success Message Not Displayed After Updating Provider Details",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/47",
+          "createdAt": "2026-12-03T13:00:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        }
+      ],
       "stats": {
-        "total": 0,
+        "total": 18,
         "done": 0,
-        "inProgress": 0,
-        "todo": 0,
+        "inProgress": 1,
+        "todo": 4,
         "backlog": 0,
         "production": 0
       }
@@ -35,12 +306,88 @@
     {
       "number": 59,
       "title": "NexHir",
-      "items": [],
+      "items": [
+        {
+          "title": "Notification bell does not work and shows no notifications for any role",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/276",
+          "createdAt": "2026-12-03T12:01:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Interview transcript does not auto-scroll during video playback",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/277",
+          "createdAt": "2026-12-03T12:07:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/278",
+          "createdAt": "2026-12-03T12:17:08Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Mandatory fields are not marked on Create user",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/279",
+          "createdAt": "2026-12-03T12:52:49Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/280",
+          "createdAt": "2026-12-03T13:02:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        }
+      ],
       "stats": {
-        "total": 0,
+        "total": 5,
         "done": 0,
         "inProgress": 0,
-        "todo": 0,
+        "todo": 5,
         "backlog": 0,
         "production": 0
       }
@@ -1874,6 +2221,21 @@
       "title": "Edubot_V3",
       "items": [
         {
+          "title": "Certificate Management – Feature Requirement",
+          "status": "In Development",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/131",
+          "createdAt": "2026-09-17T10:26:30Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "LMS Integration – Backend",
           "status": "Completed in Dev",
           "priority": "",
@@ -2043,21 +2405,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/157",
           "createdAt": "2026-10-07T04:54:38Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Certificate Management – Feature Requirement",
-          "status": "To Do",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/131",
-          "createdAt": "2026-09-17T10:26:30Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -3310,11 +3657,11 @@
       "items": [
         {
           "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/697",
@@ -3325,11 +3672,11 @@
         },
         {
           "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/694",
@@ -3340,11 +3687,11 @@
         },
         {
           "title": "Develop Curriculum Upload and Publishing Feature for Mentors",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/696",
@@ -3371,11 +3718,11 @@
         },
         {
           "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/654",
@@ -3386,7 +3733,7 @@
         },
         {
           "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3401,11 +3748,11 @@
         },
         {
           "title": "Assigned Courses Details Are Not Displayed in Mentor Personal Details",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/693",
@@ -3416,11 +3763,11 @@
         },
         {
           "title": "UI Alignment Issue After Creating a Task with a Description",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/583",
@@ -3431,11 +3778,11 @@
         },
         {
           "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/680",
@@ -4812,8 +5159,8 @@
       ],
       "stats": {
         "total": 100,
-        "done": 91,
-        "inProgress": 2,
+        "done": 94,
+        "inProgress": 6,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -4839,21 +5186,6 @@
           "endDate": ""
         },
         {
-          "title": "iOS Sign-In Option Is Missing on Login Page",
-          "status": "TODO",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Lakshana-Lakshmanan"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Interactive_Bible_UI/issues/28",
-          "createdAt": "2026-07-10T10:13:28Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "iOS Chat Resource Attachment Fails with Error Message",
           "status": "DEV",
           "priority": "",
@@ -4864,6 +5196,21 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Interactive_Bible_UI/issues/94",
           "createdAt": "2026-09-28T09:20:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "iOS Sign-In Option Is Missing on Login Page",
+          "status": "TODO",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Interactive_Bible_UI/issues/28",
+          "createdAt": "2026-07-10T10:13:28Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -5798,7 +6145,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Lakshana-Lakshmanan"
+            "inbarasuv"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Interactive_Bible_UI/issues/96",
@@ -7380,11 +7727,11 @@
         },
         {
           "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "QA Review",
+          "status": "Todo",
           "priority": "",
           "size": "",
           "assignees": [
-            "Anisha-cw"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/614",
@@ -7395,7 +7742,7 @@
         },
         {
           "title": "[Leadership Role] To Do tickets are incorrectly counted as In Progress in the Task Completion Rate section.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7410,7 +7757,7 @@
         },
         {
           "title": "[Leadership Role] Incorrect color displayed and task saved automatically without clicking the Save button while assigning tasks to PM.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -7515,7 +7862,7 @@
         },
         {
           "title": "Calendar date picker moves and disappears unexpectedly while selecting a date in the Update form.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -8831,7 +9178,7 @@
         "total": 100,
         "done": 0,
         "inProgress": 1,
-        "todo": 1,
+        "todo": 2,
         "backlog": 0,
         "production": 0
       }
@@ -9892,8 +10239,26 @@
         },
         {
           "project": "Edubot_CPLC",
-          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
+          "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
           "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Scheduled Assessment Notification Redirects to Event Calendar Instead of Schedule Calendar",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Assigned Courses Details Are Not Displayed in Mentor Personal Details",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI Alignment Issue After Creating a Task with a Description",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -11049,8 +11414,8 @@
           "priority": ""
         }
       ],
-      "total": 332,
-      "done": 82,
+      "total": 335,
+      "done": 85,
       "inProgress": 57,
       "commits": 0,
       "prs": 0,
@@ -11104,20 +11469,14 @@
         },
         {
           "project": "Worklogix",
-          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
           "title": "[Leadership Role] To Do tickets are incorrectly counted as In Progress in the Task Completion Rate section.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "[Leadership Role] Incorrect color displayed and task saved automatically without clicking the Save button while assigning tasks to PM.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -11153,7 +11512,7 @@
         {
           "project": "Worklogix",
           "title": "Calendar date picker moves and disappears unexpectedly while selecting a date in the Update form.",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -11619,7 +11978,7 @@
           "priority": ""
         }
       ],
-      "total": 92,
+      "total": 91,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -11638,7 +11997,31 @@
       "tasks": [
         {
           "project": "Edubot_CPLC",
+          "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Develop Curriculum Upload and Publishing Feature for Mentors",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
           "title": "UI/UX Implementation – Edubot V2 (CPLC)",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
           "status": "Review in QA",
           "priority": ""
         },
@@ -11967,9 +12350,9 @@
           "priority": ""
         }
       ],
-      "total": 55,
+      "total": 59,
       "done": 49,
-      "inProgress": 1,
+      "inProgress": 5,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -11980,12 +12363,43 @@
     {
       "login": "nithisha-01",
       "projects": [
+        "NexHir",
         "Edubot_V3",
         "Worklogix",
         "Hirelysze",
         "HireLens"
       ],
       "tasks": [
+        {
+          "project": "NexHir",
+          "title": "Notification bell does not work and shows no notifications for any role",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Interview transcript does not auto-scroll during video playback",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Mandatory fields are not marked on Create user",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "Todo",
+          "priority": ""
+        },
         {
           "project": "Edubot_V3",
           "title": "AI Plagiarism & Academic Integrity – Frontend",
@@ -12023,13 +12437,138 @@
           "priority": ""
         }
       ],
-      "total": 6,
+      "total": 11,
       "done": 0,
       "inProgress": 0,
       "commits": 26,
       "prs": 8,
       "prsMerged": 8,
       "prReviews": 4,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "Dharik Ajees",
+      "projects": [
+        "API Dashboard"
+      ],
+      "tasks": [
+        {
+          "project": "API Dashboard",
+          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Provision User Page UI Is Misaligned at 100% Display Scaling",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Previously Created User Credentials Are Retained in the Provision User Form.",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Notification Header and \"Mark All as Read\" Button Are Misaligned",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Save Preferences Button Does Not Scroll to Display the Notification Message After Updating Notification Preferences",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Provider Details Are Not Updated When Switching Projects Using the Top-Left Dropdown",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Remove Client IP Column from Audit & Activity Trail Page",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Pagination and Filter Options Are Missing on the Users List Page",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Project Names Are Improperly Displayed and Analytics Graph UI Is Misaligned at 100% Display Scaling",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Developer Dropdown Does Not Update Based on the Selected Project in Dashboard",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Remove All Projects Dropdown from User and Settings Modules",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Current Password Field is Masked by Default in Profile Settings",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Alert Event Dispatchers Checkbox is Checked by Default in Notification Preferences",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Mandatory Field Indicators Missing in Add AI Provider Form",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "SMTP Host and SMTP Port Fields Are Editable in Gmail SMTP Server Credentials",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Redundant Checkboxes Available in Alert Event Dispatchers Settings",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Success Message Not Displayed After Updating Provider Details",
+          "status": "Todo",
+          "priority": ""
+        }
+      ],
+      "total": 18,
+      "done": 0,
+      "inProgress": 1,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
       "additions": 0,
       "deletions": 0
     },
@@ -12073,12 +12612,6 @@
         },
         {
           "project": "SabAi Bible App",
-          "title": "iOS Sign-In Option Is Missing on Login Page",
-          "status": "TODO",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
           "title": "AI Insights Takes Time to Load in Read Module",
           "status": "Backlog",
           "priority": ""
@@ -12090,19 +12623,13 @@
           "priority": ""
         },
         {
-          "project": "SabAi Bible App",
-          "title": "Chat Module Returns 502 Error Instead of Generating a Response",
-          "status": "TODO",
-          "priority": ""
-        },
-        {
           "project": "HireLens",
           "title": "API allows creation of interview with same interviewer and candidate email — validation missing.",
           "status": "Todo",
           "priority": ""
         }
       ],
-      "total": 10,
+      "total": 8,
       "done": 0,
       "inProgress": 1,
       "commits": 4,
@@ -12116,7 +12643,6 @@
       "login": "Antony-Bilgates",
       "projects": [
         "Edubot_V3",
-        "Edubot_CPLC",
         "SabAi Bible App"
       ],
       "tasks": [
@@ -12151,45 +12677,9 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Develop Curriculum Upload and Publishing Feature for Mentors",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Assigned Courses Details Are Not Displayed in Mentor Personal Details",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI Alignment Issue After Creating a Task with a Description",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
-          "status": "Completed in DEV",
+          "project": "SabAi Bible App",
+          "title": "iOS Sign-In Option Is Missing on Login Page",
+          "status": "TODO",
           "priority": ""
         },
         {
@@ -12205,7 +12695,7 @@
           "priority": ""
         }
       ],
-      "total": 14,
+      "total": 8,
       "done": 2,
       "inProgress": 1,
       "commits": 0,
@@ -12218,9 +12708,16 @@
     {
       "login": "inbarasuv",
       "projects": [
-        "Edubot_V3"
+        "Edubot_V3",
+        "SabAi Bible App"
       ],
       "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "Certificate Management – Feature Requirement",
+          "status": "In Development",
+          "priority": ""
+        },
         {
           "project": "Edubot_V3",
           "title": "LMS Integration – Backend",
@@ -12241,12 +12738,6 @@
         },
         {
           "project": "Edubot_V3",
-          "title": "Certificate Management – Feature Requirement",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
           "title": "Institution Logo/Image Not Displaying",
           "status": "Backlog",
           "priority": ""
@@ -12256,9 +12747,15 @@
           "title": "Implement EduBot logo video across the EduBot v3 app",
           "status": "In Development",
           "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "Chat Module Returns 502 Error Instead of Generating a Response",
+          "status": "TODO",
+          "priority": ""
         }
       ],
-      "total": 6,
+      "total": 7,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -12372,6 +12869,42 @@
       "deletions": 0
     },
     {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot_V3",
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration (frontend)",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
+          "status": "Todo",
+          "priority": ""
+        }
+      ],
+      "total": 3,
+      "done": 0,
+      "inProgress": 1,
+      "commits": 2,
+      "prs": 2,
+      "prsMerged": 2,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
       "login": "Nelson",
       "projects": [
         "My Medical Help"
@@ -12408,36 +12941,6 @@
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Edubot_V3",
-        "Worklogix"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "LMS Integration (frontend)",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
-          "status": "In Progress",
-          "priority": ""
-        }
-      ],
-      "total": 2,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 2,
-      "prs": 2,
-      "prsMerged": 2,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
