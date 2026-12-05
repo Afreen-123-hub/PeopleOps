@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T04:41:37.575515Z",
+  "lastUpdated": "2026-12-05T12:24:44.563493Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -11,7 +11,7 @@
       "title": "API Dashboard",
       "items": [
         {
-          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
           "status": "In Progress",
           "priority": "",
           "size": "",
@@ -19,8 +19,8 @@
             "Dharik Ajees"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/43",
-          "createdAt": "2026-12-03T12:20:23Z",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/46",
+          "createdAt": "2026-12-03T12:30:55Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -221,8 +221,23 @@
           "endDate": ""
         },
         {
+          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/43",
+          "createdAt": "2026-12-03T12:20:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "SMTP Host and SMTP Port Fields Are Editable in Gmail SMTP Server Credentials",
-          "status": "Todo",
+          "status": "In Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -237,7 +252,7 @@
         },
         {
           "title": "Redundant Checkboxes Available in Alert Event Dispatchers Settings",
-          "status": "Todo",
+          "status": "In Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -246,21 +261,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/45",
           "createdAt": "2026-12-03T12:30:24Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Dharik Ajees"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/46",
-          "createdAt": "2026-12-03T12:30:55Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -279,13 +279,28 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "Alert Event Dispatchers Checkbox State Is Not Retained in Notification Preferences",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/48",
+          "createdAt": "2026-12-04T09:17:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
-        "total": 18,
+        "total": 19,
         "done": 0,
         "inProgress": 1,
-        "todo": 4,
+        "todo": 2,
         "backlog": 0,
         "production": 0
       }
@@ -408,13 +423,1322 @@
     {
       "number": 56,
       "title": "Edubot University",
-      "items": [],
+      "items": [
+        {
+          "title": "FT-UA-007 - University Onboarding",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/7",
+          "createdAt": "2026-11-11T16:39:38Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CC-003 — Notification Management",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/163",
+          "createdAt": "2026-12-03T16:59:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-001 - University Profile & Institutional Identity Management",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/1",
+          "createdAt": "2026-11-11T11:58:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.1 — MFA, Password Management and Account Recovery",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/160",
+          "createdAt": "2026-12-03T09:26:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Kxrthikeyan-76"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/15",
+          "createdAt": "2026-11-12T12:10:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-001 - Faculty & Staff Profile Creation, Employment Information and User Account Management",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/24",
+          "createdAt": "2026-11-13T07:11:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-002 - Academic Structure & Department Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/2",
+          "createdAt": "2026-11-11T16:20:17Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-003 - Academic Policy Configuration & Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/3",
+          "createdAt": "2026-11-11T16:23:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-004 - Academic Calendar & Term Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/4",
+          "createdAt": "2026-11-11T16:26:33Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.7 — Account Recovery",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/170",
+          "createdAt": "2026-12-04T07:10:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.5 — Session Management & Logout",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/168",
+          "createdAt": "2026-12-04T06:52:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.6 — Password Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/169",
+          "createdAt": "2026-12-04T07:10:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.8 — Recovery Contact Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/171",
+          "createdAt": "2026-12-04T07:11:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-001 - Programme Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/8",
+          "createdAt": "2026-11-12T11:06:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-002 - Programme-wise Curriculum Structure, Course Mapping & Credit Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/9",
+          "createdAt": "2026-11-12T11:13:38Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-003 - Programme-wise Major & Minor Configuration and Credit Requirements",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/10",
+          "createdAt": "2026-11-12T11:28:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-004 Title: Curriculum Course Classification & Core and Elective Credit Requirements",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/11",
+          "createdAt": "2026-11-12T11:31:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-005 Title: Course Prerequisite & Co-requisite Configuration for Registration Eligibility",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/12",
+          "createdAt": "2026-11-12T11:38:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-006 - Programme-wise Course Sequencing & Curriculum Period Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/13",
+          "createdAt": "2026-11-12T11:49:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-PC-007 - Programme Curriculum Versioning, Publication & Student Curriculum Retention",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/14",
+          "createdAt": "2026-11-12T11:52:34Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-002 - Academic Period-wise Student Enrolment Management & Role-Based Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/16",
+          "createdAt": "2026-11-13T04:19:30Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-003 – Student Programme Assignment & Major and Minor Allocation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/17",
+          "createdAt": "2026-11-13T04:23:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-004 – Student Document Verification, Approval & Rejection",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/18",
+          "createdAt": "2026-11-13T04:28:36Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-005 – Student Academic History & Graduation Records View",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/19",
+          "createdAt": "2026-11-13T04:35:41Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-006 – Student Lifecycle Status & Transition Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/20",
+          "createdAt": "2026-11-13T04:39:34Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-002 - Faculty & Staff Department Assignment and Allocation Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/27",
+          "createdAt": "2026-11-13T07:27:18Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-006 — University-wise Module Access Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/6",
+          "createdAt": "2026-11-11T16:37:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-DS-001 — University Identity Integration and SSO Configuration",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/158",
+          "createdAt": "2026-12-03T09:12:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.2 — University Identification & Login Page",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/165",
+          "createdAt": "2026-12-04T06:51:07Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-007 Title: Role-Based Student Search, Advanced Filtering & Profile Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/21",
+          "createdAt": "2026-11-13T04:49:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009.4 — Role-Based Access & Dashboard Redirection",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/167",
+          "createdAt": "2026-12-04T06:52:09Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-009 — Authentication & Session Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/159",
+          "createdAt": "2026-12-03T09:21:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-005 — User Account & Access Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/5",
+          "createdAt": "2026-11-11T16:35:30Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-008 — University Operational Status Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/157",
+          "createdAt": "2026-12-03T09:07:05Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-002.2 - College, School & Department Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/91",
+          "createdAt": "2026-11-27T05:27:42Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-002.1 - Academic Division Category Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/90",
+          "createdAt": "2026-11-27T05:21:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-007.5 — University Onboarding Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/181",
+          "createdAt": "2026-12-04T07:24:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-DS-001.2 — University Email Domain Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/173",
+          "createdAt": "2026-12-04T07:15:38Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-DS-001.5 — External Identity Linking",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/176",
+          "createdAt": "2026-12-04T07:16:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-007.2 — University Verification",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/178",
+          "createdAt": "2026-12-04T07:23:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-003 - Faculty Course Offering & Section Assignment, Conflict Validation and Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/28",
+          "createdAt": "2026-11-13T09:14:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-005.2 — Role Assignment & Delegated Permissions",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/183",
+          "createdAt": "2026-12-04T07:26:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-005.3 — Account Invitation & Activation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/184",
+          "createdAt": "2026-12-04T07:27:07Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-004 - Academic Period-wise Faculty Workload Monitoring & Overload Identification",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/29",
+          "createdAt": "2026-11-13T09:18:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-005.5 — User Listing & Account Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/186",
+          "createdAt": "2026-12-04T07:27:32Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-008.2 — University Suspension & Reactivation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/190",
+          "createdAt": "2026-12-04T07:31:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-005 – Personal Faculty Availability & Recurring Time Slot Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/30",
+          "createdAt": "2026-11-13T09:37:18Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-FM-006 – Assignment-Based Faculty Academic Access and Permission Enforcement",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/31",
+          "createdAt": "2026-11-13T09:39:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-001 – Central Course Catalogue Creation and Maintenance",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/32",
+          "createdAt": "2026-11-13T10:06:59Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-002 – Course Offering, Section Management and Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/33",
+          "createdAt": "2026-11-13T10:12:08Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-003 – Institution-wide Course Section Roster Viewing",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/34",
+          "createdAt": "2026-11-13T10:24:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-004 – Course Learning Material Management and Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/35",
+          "createdAt": "2026-11-13T10:29:05Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-005 – Coursework Assignment Creation, Publication and Submission Tracking",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/36",
+          "createdAt": "2026-11-13T10:47:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-006 – Learning Activity Creation and Participation Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/37",
+          "createdAt": "2026-11-13T11:05:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-CL-007 – Course Section Announcement Management and Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/38",
+          "createdAt": "2026-11-13T11:34:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-001 – Academic Class Schedule Configuration and Timetable Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/39",
+          "createdAt": "2026-11-13T11:40:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-002 - Classroom Allocation and Facility Availability Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/40",
+          "createdAt": "2026-11-13T11:42:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-003 – Faculty Session Scheduling and Teaching Timetable Management",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/41",
+          "createdAt": "2026-11-13T11:55:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-004 - Student Timetable Viewing and Published Schedule Synchronization",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/42",
+          "createdAt": "2026-11-13T12:03:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-005 - Timetable Conflict Detection, Validation and Resolution",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/43",
+          "createdAt": "2026-11-13T12:06:28Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-TS-006 - Published Timetable Updates, Session Cancellation and Change Notifications",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/44",
+          "createdAt": "2026-11-16T04:32:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AT-001 – Session-wise Student Attendance Recording and Correction",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/45",
+          "createdAt": "2026-11-16T04:37:09Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AT-003 - Student Attendance Summary and Policy-Based Percentage Calculation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/46",
+          "createdAt": "2026-11-16T04:44:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AT-004 - Attendance Alert Configuration, Threshold Monitoring and Notification Delivery",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/47",
+          "createdAt": "2026-11-16T04:46:40Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AT-005 Title: Assigned Course Student Attendance History and Summary Viewing",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/48",
+          "createdAt": "2026-11-16T04:52:58Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AT-006 - Student Personal Attendance History and Summary Viewing",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/49",
+          "createdAt": "2026-11-16T04:54:32Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-001 - Course Assessment Creation and Grading Weight Configuration",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/50",
+          "createdAt": "2026-11-16T04:57:49Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-002 – Assessment Scheduling and Publication",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/51",
+          "createdAt": "2026-11-16T04:59:34Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-003 – Student Assessment Marks Entry, Review and Confirmation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/52",
+          "createdAt": "2026-11-16T05:01:09Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-004 - Policy-Based Course Grade Calculation, Review and Adjustment",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/53",
+          "createdAt": "2026-11-16T05:04:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-005 – Assigned Course Gradebook Viewing",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/54",
+          "createdAt": "2026-11-16T05:06:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-006 – Final Grade Review, Submission and Resubmission",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/55",
+          "createdAt": "2026-11-16T05:08:42Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AG-007 - Published Academic Result History and Grade Version Tracking ",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/56",
+          "createdAt": "2026-11-16T05:11:43Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-AP-001 - Programme-wise Degree Requirements and Graduation Criteria Configuration",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/57",
+          "createdAt": "2026-11-16T05:19:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Degree Requirement Progress and Outstanding Coursework",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/58",
+          "createdAt": "2026-11-16T05:28:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Earned Credit Tracking and Degree Requirement Allocation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/59",
+          "createdAt": "2026-11-16T05:31:18Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Published-Result GPA and CGPA Calculation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/60",
+          "createdAt": "2026-11-16T05:33:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Policy-Based Academic Standing and Student Visibility",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/61",
+          "createdAt": "2026-11-16T05:35:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Graduation Readiness Evaluation and Outstanding Requirements",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/62",
+          "createdAt": "2026-11-16T05:38:16Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Departmental Completion Verification and Official Graduation Outcome",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/63",
+          "createdAt": "2026-11-16T08:55:15Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Academic Project Creation and Requirement Mapping",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/64",
+          "createdAt": "2026-11-16T08:58:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Student and Team Project Assignment and Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/65",
+          "createdAt": "2026-11-16T09:00:09Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Milestone Planning and Assignee Progress Tracking",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/66",
+          "createdAt": "2026-11-16T09:02:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Work Submission and Rework Resubmission",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/67",
+          "createdAt": "2026-11-16T09:07:01Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Submission Review, Feedback and Rework Decisions",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/68",
+          "createdAt": "2026-11-16T09:10:58Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Work Status and Official Outcome Visibility",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/69",
+          "createdAt": "2026-11-16T09:12:57Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Project Record History and Controlled Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/70",
+          "createdAt": "2026-11-16T09:15:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Institutional and Departmental Announcements",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/71",
+          "createdAt": "2026-11-16T09:22:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Permission-Based Academic Messaging and Conversation History",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/72",
+          "createdAt": "2026-11-16T09:33:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Role-Based Academic Notifications and Delivery Tracking",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/73",
+          "createdAt": "2026-11-16T09:35:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Targeted Academic Communication and Delivery Tracking",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/74",
+          "createdAt": "2026-11-16T09:38:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Course and Project Collaboration Workspaces",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/75",
+          "createdAt": "2026-11-16T09:50:16Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Employee Payroll Profile Management and Restricted Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/76",
+          "createdAt": "2026-11-16T10:02:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Salary Component Configuration and Employee Assignment",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/77",
+          "createdAt": "2026-11-16T10:07:32Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Payroll Calculation, Review and Finalisation",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/78",
+          "createdAt": "2026-11-16T10:14:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Finalised Payroll History and Restricted Record Access",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/79",
+          "createdAt": "2026-11-16T10:20:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Finalised Payroll Summary Reporting",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/80",
+          "createdAt": "2026-11-16T10:23:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Permission-Based Academic Q&A with Source References",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/81",
+          "createdAt": "2026-11-17T04:18:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Reviewed Course Planning Suggestions and Registration Guidance",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/82",
+          "createdAt": "2026-11-17T04:21:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Explainable Academic Risk Indicators and Staff Review",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/83",
+          "createdAt": "2026-11-17T04:29:36Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        }
+      ],
       "stats": {
-        "total": 0,
+        "total": 100,
         "done": 0,
-        "inProgress": 0,
-        "todo": 0,
-        "backlog": 0,
+        "inProgress": 1,
+        "todo": 5,
+        "backlog": 94,
         "production": 0
       }
     },
@@ -1212,51 +2536,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/192",
           "createdAt": "2026-11-02T14:55:33Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EP04-US-019 Generate appointment slots",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Lakshana-Lakshmanan"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/21",
-          "createdAt": "2026-09-15T09:51:20Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "ENH-03 Home visit settings",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "sarancodework"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/70",
-          "createdAt": "2026-09-24T11:57:04Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "ENH-02 Visit type: Home or Online",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "sarancodework"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/69",
-          "createdAt": "2026-09-24T11:53:36Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -2205,12 +3484,57 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "EP02-US-009 View dashboard summary",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/9",
+          "createdAt": "2026-09-08T10:55:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "EP05-US-023 Start consultation",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/25",
+          "createdAt": "2026-09-15T11:40:05Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "EP01-US-008 Gate activation on verification",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/8",
+          "createdAt": "2026-09-08T10:51:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 3,
+        "inProgress": 0,
         "todo": 0,
         "backlog": 4,
         "production": 0
@@ -3656,8 +4980,68 @@
       "title": "Edubot_CPLC",
       "items": [
         {
+          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/698",
+          "createdAt": "2026-12-02T11:04:56Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Add Table View and Pagination to Mentor Portal Task Management",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/702",
+          "createdAt": "2026-12-04T07:41:59Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Add Table View to Task module in Admin Portal",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/701",
+          "createdAt": "2026-12-03T12:16:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Month View Fails to Load in Calendar Schedule for Admin and Mentor Roles",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/703",
+          "createdAt": "2026-12-04T08:50:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3672,7 +5056,7 @@
         },
         {
           "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -3778,7 +5162,7 @@
         },
         {
           "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5095,72 +6479,12 @@
           "closedAt": "2026-10-26T09:47:16Z",
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Login – Trailing Space in Password Causes Login Failure",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/549",
-          "createdAt": "2026-10-16T10:13:15Z",
-          "closedAt": "2026-10-26T09:47:58Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Mentor – My Tasks Section Redirects to Personal Task Instead of My Task",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/548",
-          "createdAt": "2026-10-16T09:42:45Z",
-          "closedAt": "2026-10-26T09:48:58Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Admin – Global Institute Holiday Schedule Appears in Newly Created Institute",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/547",
-          "createdAt": "2026-10-16T09:14:31Z",
-          "closedAt": "2026-10-26T09:49:31Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Admin – Mentor Filter Does Not Work Properly in Task Module",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/546",
-          "createdAt": "2026-10-16T08:51:14Z",
-          "closedAt": "2026-10-26T09:49:50Z",
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 94,
-        "inProgress": 6,
+        "done": 93,
+        "inProgress": 3,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -6141,11 +7465,11 @@
         },
         {
           "title": "Chat Module Returns 502 Error Instead of Generating a Response",
-          "status": "TODO",
+          "status": "DEV",
           "priority": "",
           "size": "",
           "assignees": [
-            "inbarasuv"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Interactive_Bible_UI/issues/96",
@@ -6158,8 +7482,8 @@
       "stats": {
         "total": 66,
         "done": 1,
-        "inProgress": 57,
-        "todo": 2,
+        "inProgress": 58,
+        "todo": 1,
         "backlog": 6,
         "production": 0
       }
@@ -7697,7 +9021,7 @@
       "items": [
         {
           "title": "Resource Allocation History – PM Role",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -9986,6 +11310,24 @@
           "priority": ""
         },
         {
+          "project": "My Medical Help",
+          "title": "EP02-US-009 View dashboard summary",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "EP05-US-023 Start consultation",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "EP01-US-008 Gate activation on verification",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
           "project": "Edubot_V3",
           "title": "AI Smart Dashboard Displays \"Failed to Load Analysis Data\" with 403 API Response",
           "status": "Completed in QA",
@@ -10484,30 +11826,6 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Login – Trailing Space in Password Causes Login Failure",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Mentor – My Tasks Section Redirects to Personal Task Instead of My Task",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Admin – Global Institute Holiday Schedule Appears in Newly Created Institute",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Admin – Mentor Filter Does Not Work Properly in Task Module",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
           "project": "SabAi Bible App",
           "title": "Daily Verse and Associated Image Are Not Updated Daily on Home Page",
           "status": "DEV",
@@ -10840,6 +12158,12 @@
         {
           "project": "SabAi Bible App",
           "title": "Irrelevant Prompt Generates Christian Content Instead of Displaying a Validation Error",
+          "status": "DEV",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "Chat Module Returns 502 Error Instead of Generating a Response",
           "status": "DEV",
           "priority": ""
         },
@@ -11415,8 +12739,8 @@
         }
       ],
       "total": 335,
-      "done": 85,
-      "inProgress": 57,
+      "done": 81,
+      "inProgress": 58,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -11464,7 +12788,7 @@
         {
           "project": "Worklogix",
           "title": "Resource Allocation History – PM Role",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -11998,13 +13322,13 @@
         {
           "project": "Edubot_CPLC",
           "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "413 Error Occurs When Uploading a Video File in Community Group Chat Across All Roles",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -12022,7 +13346,7 @@
         {
           "project": "Edubot_CPLC",
           "title": "UI/UX - Add Task Button Is Not Fully Visible at 100% Browser Zoom",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -12351,8 +13675,8 @@
         }
       ],
       "total": 59,
-      "done": 49,
-      "inProgress": 5,
+      "done": 52,
+      "inProgress": 2,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -12443,7 +13767,7 @@
       "commits": 26,
       "prs": 8,
       "prsMerged": 8,
-      "prReviews": 4,
+      "prReviews": 5,
       "additions": 0,
       "deletions": 0
     },
@@ -12455,7 +13779,7 @@
       "tasks": [
         {
           "project": "API Dashboard",
-          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
           "status": "In Progress",
           "priority": ""
         },
@@ -12539,20 +13863,20 @@
         },
         {
           "project": "API Dashboard",
+          "title": "Mandatory Field Indicators Missing in Provision User Account Form",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
           "title": "SMTP Host and SMTP Port Fields Are Editable in Gmail SMTP Server Credentials",
-          "status": "Todo",
+          "status": "In Dev",
           "priority": ""
         },
         {
           "project": "API Dashboard",
           "title": "Redundant Checkboxes Available in Alert Event Dispatchers Settings",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "API Dashboard",
-          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
-          "status": "Todo",
+          "status": "In Dev",
           "priority": ""
         },
         {
@@ -12560,14 +13884,111 @@
           "title": "Success Message Not Displayed After Updating Provider Details",
           "status": "Todo",
           "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Alert Event Dispatchers Checkbox State Is Not Retained in Notification Preferences",
+          "status": "Todo",
+          "priority": ""
         }
       ],
-      "total": 18,
+      "total": 19,
       "done": 0,
       "inProgress": 1,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "Antony-Bilgates",
+      "projects": [
+        "Edubot_V3",
+        "Edubot_CPLC",
+        "SabAi Bible App"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "Implementation of Subscription-Based Model – Frontend",
+          "status": "Completed",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Frontend - Subscription Plan Modification in Institution",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Frontend - Admin User Seat Allowance Update",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Student Admission & Identity Management – Frontend",
+          "status": "Done",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Incorrect Error Message Displayed When Re-issuing an Already Issued Certificate",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Add Table View and Pagination to Mentor Portal Task Management",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Add Table View to Task module in Admin Portal",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Month View Fails to Load in Calendar Schedule for Admin and Mentor Roles",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "iOS Sign-In Option Is Missing on Login Page",
+          "status": "TODO",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "Voice Recording Displays \"Disabled in Expo Go\" Error in Chat on iOS",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "Generated Quiz Is Displayed Below the Select Scripture Section Instead of in a Dialog",
+          "status": "Backlog",
+          "priority": ""
+        }
+      ],
+      "total": 12,
+      "done": 2,
+      "inProgress": 1,
+      "commits": 0,
+      "prs": 5,
+      "prsMerged": 5,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -12605,12 +14026,6 @@
           "priority": ""
         },
         {
-          "project": "My Medical Help",
-          "title": "EP04-US-019 Generate appointment slots",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
           "project": "SabAi Bible App",
           "title": "AI Insights Takes Time to Load in Read Module",
           "status": "Backlog",
@@ -12629,9 +14044,9 @@
           "priority": ""
         }
       ],
-      "total": 8,
+      "total": 7,
       "done": 0,
-      "inProgress": 1,
+      "inProgress": 0,
       "commits": 4,
       "prs": 4,
       "prsMerged": 4,
@@ -12640,137 +14055,30 @@
       "deletions": 0
     },
     {
-      "login": "Antony-Bilgates",
-      "projects": [
-        "Edubot_V3",
-        "SabAi Bible App"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "Implementation of Subscription-Based Model – Frontend",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Frontend - Subscription Plan Modification in Institution",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Frontend - Admin User Seat Allowance Update",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Student Admission & Identity Management – Frontend",
-          "status": "Done",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Incorrect Error Message Displayed When Re-issuing an Already Issued Certificate",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "iOS Sign-In Option Is Missing on Login Page",
-          "status": "TODO",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Voice Recording Displays \"Disabled in Expo Go\" Error in Chat on iOS",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Generated Quiz Is Displayed Below the Select Scripture Section Instead of in a Dialog",
-          "status": "Backlog",
-          "priority": ""
-        }
-      ],
-      "total": 8,
-      "done": 2,
-      "inProgress": 1,
-      "commits": 0,
-      "prs": 3,
-      "prsMerged": 3,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "inbarasuv",
-      "projects": [
-        "Edubot_V3",
-        "SabAi Bible App"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "Certificate Management – Feature Requirement",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "LMS Integration – Backend",
-          "status": "Completed in Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Backend Ticket - Subscription Plan Modification in Institution",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Backend - Admin User Seat Allowance Update",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Institution Logo/Image Not Displaying",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "Implement EduBot logo video across the EduBot v3 app",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Chat Module Returns 502 Error Instead of Generating a Response",
-          "status": "TODO",
-          "priority": ""
-        }
-      ],
-      "total": 7,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
       "login": "Glad-Andrew",
       "projects": [
+        "Edubot University",
         "Edubot_V3"
       ],
       "tasks": [
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-007 - University Onboarding",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-001 - University Profile & Institutional Identity Management",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-009.1 — MFA, Password Management and Account Recovery",
+          "status": "Todo",
+          "priority": ""
+        },
         {
           "project": "Edubot_V3",
           "title": "Implement Subscription-Based Model - Backend",
@@ -12808,8 +14116,104 @@
           "priority": ""
         }
       ],
-      "total": 6,
+      "total": 9,
       "done": 2,
+      "inProgress": 1,
+      "commits": 0,
+      "prs": 2,
+      "prsMerged": 2,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot University",
+        "Edubot_V3",
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration (frontend)",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
+          "status": "Todo",
+          "priority": ""
+        }
+      ],
+      "total": 4,
+      "done": 0,
+      "inProgress": 1,
+      "commits": 2,
+      "prs": 2,
+      "prsMerged": 2,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "inbarasuv",
+      "projects": [
+        "Edubot_V3"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "Certificate Management – Feature Requirement",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration – Backend",
+          "status": "Completed in Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Backend Ticket - Subscription Plan Modification in Institution",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Backend - Admin User Seat Allowance Update",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Institution Logo/Image Not Displaying",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Implement EduBot logo video across the EduBot v3 app",
+          "status": "In Development",
+          "priority": ""
+        }
+      ],
+      "total": 6,
+      "done": 0,
       "inProgress": 0,
       "commits": 0,
       "prs": 0,
@@ -12864,42 +14268,6 @@
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Edubot_V3",
-        "Worklogix"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot_V3",
-          "title": "LMS Integration (frontend)",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "[All Roles] Login accepts uppercase email addresses even when the registered email address is in lowercase.",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "Todo",
-          "priority": ""
-        }
-      ],
-      "total": 3,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 2,
-      "prs": 2,
-      "prsMerged": 2,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -13002,35 +14370,6 @@
       "total": 2,
       "done": 2,
       "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "sarancodework",
-      "projects": [
-        "My Medical Help"
-      ],
-      "tasks": [
-        {
-          "project": "My Medical Help",
-          "title": "ENH-03 Home visit settings",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "ENH-02 Visit type: Home or Online",
-          "status": "In Progress",
-          "priority": ""
-        }
-      ],
-      "total": 2,
-      "done": 0,
-      "inProgress": 2,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
