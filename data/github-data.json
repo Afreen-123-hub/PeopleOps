@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T12:21:53.895155Z",
+  "lastUpdated": "2026-12-07T13:59:57.012751Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -11,7 +11,7 @@
       "title": "API Dashboard",
       "items": [
         {
-          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "title": "Incorrect Error Message Displayed When Logging in with Unregistered Email",
           "status": "In Progress",
           "priority": "",
           "size": "",
@@ -19,8 +19,8 @@
             "Dharik Ajees"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/46",
-          "createdAt": "2026-12-03T12:30:55Z",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/50",
+          "createdAt": "2026-12-07T10:02:29Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -266,8 +266,23 @@
           "endDate": ""
         },
         {
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/46",
+          "createdAt": "2026-12-03T12:30:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Success Message Not Displayed After Updating Provider Details",
-          "status": "Todo",
+          "status": "In Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -281,8 +296,8 @@
           "endDate": ""
         },
         {
-          "title": "Alert Event Dispatchers Checkbox State Is Not Retained in Notification Preferences",
-          "status": "Todo",
+          "title": "GoDaddy Alert Event Dispatcher Remains Checked After Saving All Preferences as Unchecked",
+          "status": "In Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -294,10 +309,40 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "Forgot Password Link Displays System Administrator Contact Message",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/51",
+          "createdAt": "2026-12-07T10:06:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Add Subscription and Add GoDaddy Subscription Buttons Perform the Same Functionality",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/52",
+          "createdAt": "2026-12-07T11:57:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
-        "total": 19,
+        "total": 22,
         "done": 0,
         "inProgress": 1,
         "todo": 2,
@@ -331,7 +376,7 @@
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/276",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/20",
           "createdAt": "2026-12-03T12:01:44Z",
           "closedAt": null,
           "startDate": "",
@@ -346,7 +391,7 @@
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/277",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/19",
           "createdAt": "2026-12-03T12:07:23Z",
           "closedAt": null,
           "startDate": "",
@@ -361,7 +406,7 @@
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/278",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/18",
           "createdAt": "2026-12-03T12:17:08Z",
           "closedAt": null,
           "startDate": "",
@@ -376,7 +421,7 @@
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/279",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/17",
           "createdAt": "2026-12-03T12:52:49Z",
           "closedAt": null,
           "startDate": "",
@@ -391,18 +436,138 @@
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/280",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/16",
           "createdAt": "2026-12-03T13:02:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/21",
+          "createdAt": "2026-12-07T09:14:35Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/22",
+          "createdAt": "2026-12-07T09:28:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/23",
+          "createdAt": "2026-12-07T09:32:23Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Candidate name is not extracted automatically from the uploaded resume in the Campaigns module.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/16",
+          "createdAt": "2026-12-07T09:42:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/17",
+          "createdAt": "2026-12-07T10:00:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "delete buttons on two campaign questions are faded and not clickable",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/18",
+          "createdAt": "2026-12-07T10:05:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/19",
+          "createdAt": "2026-12-07T10:05:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "close (X) button on notification toasts doesn't dismiss them",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/20",
+          "createdAt": "2026-12-07T10:23:19Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
         }
       ],
       "stats": {
-        "total": 5,
+        "total": 13,
         "done": 0,
         "inProgress": 0,
-        "todo": 5,
+        "todo": 13,
         "backlog": 0,
         "production": 0
       }
@@ -425,16 +590,48 @@
       "title": "Edubot University",
       "items": [
         {
-          "title": "FT-UA-007 - University Onboarding",
+          "title": "FT-FM-001 - Faculty & Staff Profile Creation, Employment Information and User Account Management",
           "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/24",
+          "createdAt": "2026-11-13T07:11:47Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Kxrthikeyan-76",
             "Glad-Andrew"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/7",
-          "createdAt": "2026-11-11T16:39:38Z",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/15",
+          "createdAt": "2026-11-12T12:10:53Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-UA-005.4 — User Deactivation & Reactivation",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Kxrthikeyan-76",
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/185",
+          "createdAt": "2026-12-04T07:27:18Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -454,7 +651,7 @@
         },
         {
           "title": "FT-UA-001 - University Profile & Institutional Identity Management",
-          "status": "Todo",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -469,7 +666,7 @@
         },
         {
           "title": "FT-UA-009.1 — MFA, Password Management and Account Recovery",
-          "status": "Todo",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -478,34 +675,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/160",
           "createdAt": "2026-12-03T09:26:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Kxrthikeyan-76"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/15",
-          "createdAt": "2026-11-12T12:10:53Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "FT-FM-001 - Faculty & Staff Profile Creation, Employment Information and User Account Management",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/24",
-          "createdAt": "2026-11-13T07:11:47Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -902,13 +1071,30 @@
         },
         {
           "title": "FT-UA-007.5 — University Onboarding Management",
-          "status": "Backlog",
+          "status": "Todo",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Glad-Andrew"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/181",
           "createdAt": "2026-12-04T07:24:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "FT-DS-001.3 — Microsoft Entra ID Integration",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/174",
+          "createdAt": "2026-12-04T07:15:50Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -941,14 +1127,16 @@
         },
         {
           "title": "FT-UA-007.2 — University Verification",
-          "status": "Backlog",
+          "status": "Done",
           "priority": "",
           "size": "",
-          "assignees": [],
-          "state": "OPEN",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "CLOSED",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/178",
           "createdAt": "2026-12-04T07:23:45Z",
-          "closedAt": null,
+          "closedAt": "2026-12-07T09:59:50Z",
           "startDate": "",
           "endDate": ""
         },
@@ -1718,27 +1906,14 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Explainable Academic Risk Indicators and Staff Review",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/83",
-          "createdAt": "2026-11-17T04:29:36Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 0,
-        "inProgress": 1,
-        "todo": 5,
-        "backlog": 94,
+        "done": 1,
+        "inProgress": 5,
+        "todo": 3,
+        "backlog": 91,
         "production": 0
       }
     },
@@ -4980,12 +5155,72 @@
       "title": "Edubot_CPLC",
       "items": [
         {
-          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
-          "status": "Completed in DEV",
+          "title": "Filters Are Not Reset After Clicking Refresh in Regularization and Permission Pages",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/708",
+          "createdAt": "2026-12-07T09:34:46Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Add Table View to Task module in Admin Portal",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/701",
+          "createdAt": "2026-12-03T12:16:31Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "UI/UX - UI Design Mismatch in Direct Messages Section Compared to Figma Design",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/707",
+          "createdAt": "2026-12-07T04:56:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Updated Course Description Is Not Reflected Immediately in Course Details Without Browser Refresh",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/706",
+          "createdAt": "2026-12-04T11:39:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/698",
@@ -4996,11 +5231,11 @@
         },
         {
           "title": "Add Table View and Pagination to Mentor Portal Task Management",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/702",
@@ -5010,27 +5245,12 @@
           "endDate": ""
         },
         {
-          "title": "Add Table View to Task module in Admin Portal",
-          "status": "Completed in DEV",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Antony-Bilgates"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/701",
-          "createdAt": "2026-12-03T12:16:31Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Month View Fails to Load in Calendar Schedule for Admin and Mentor Roles",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/703",
@@ -5102,7 +5322,7 @@
         },
         {
           "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -6434,57 +6654,12 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Implement Automated Module Scheduling and Biweekly Assessments in Schedule Calendar",
-          "status": "Completed in QA",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/611",
-          "createdAt": "2026-11-04T09:17:55Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Improve Lesson Plan Builder with Curriculum Upload and Batch-Wise Material Sharing",
-          "status": "Completed in QA",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/587",
-          "createdAt": "2026-10-27T06:00:25Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Learner - Unable to Access Assessment While Watching a Video in Course Modules",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/550",
-          "createdAt": "2026-10-19T05:24:00Z",
-          "closedAt": "2026-10-26T09:47:16Z",
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 93,
-        "inProgress": 3,
+        "done": 94,
+        "inProgress": 6,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -9051,7 +9226,7 @@
         },
         {
           "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -9126,11 +9301,11 @@
         },
         {
           "title": "[All Roles] Irrelevant employee records are highlighted when searching in the Organization Chart.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
-            "nithisha-01"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/589",
@@ -10501,8 +10676,8 @@
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 1,
-        "todo": 2,
+        "inProgress": 3,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -11575,6 +11750,24 @@
         },
         {
           "project": "Edubot_CPLC",
+          "title": "Add Table View to Task module in Admin Portal",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "UI/UX - UI Design Mismatch in Direct Messages Section Compared to Figma Design",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Add Table View and Pagination to Mentor Portal Task Management",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
           "title": "UI/UX Implementation – Edubot V2 (CPLC)",
           "status": "Review in QA",
           "priority": ""
@@ -11582,7 +11775,7 @@
         {
           "project": "Edubot_CPLC",
           "title": "Deleted Batch Assessment Schedule Still Appears in the Calendar Information",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -11811,18 +12004,6 @@
           "project": "Edubot_CPLC",
           "title": "Enable Multiple Batch Selection for Lesson Plan Courses",
           "status": "Completed in QA",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Implement Automated Module Scheduling and Biweekly Assessments in Schedule Calendar",
-          "status": "Completed in QA",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Learner - Unable to Access Assessment While Watching a Video in Course Modules",
-          "status": "Completed",
           "priority": ""
         },
         {
@@ -12738,9 +12919,9 @@
           "priority": ""
         }
       ],
-      "total": 335,
+      "total": 336,
       "done": 81,
-      "inProgress": 58,
+      "inProgress": 59,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -13321,6 +13502,30 @@
       "tasks": [
         {
           "project": "Edubot_CPLC",
+          "title": "Filters Are Not Reset After Clicking Refresh in Regularization and Permission Pages",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Updated Course Description Is Not Reflected Immediately in Course Details Without Browser Refresh",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Month View Fails to Load in Calendar Schedule for Admin and Mentor Roles",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
           "title": "Attendance Status Mismatch Between Dashboard and Attendance Info",
           "status": "Completed in QA",
           "priority": ""
@@ -13638,12 +13843,6 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Improve Lesson Plan Builder with Curriculum Upload and Batch-Wise Material Sharing",
-          "status": "Completed in QA",
-          "priority": ""
-        },
-        {
           "project": "Acadamiq AI",
           "title": "Pending Tasks count is inconsistent between Student Dashboard and AI Nova",
           "status": "QA Completed",
@@ -13674,9 +13873,9 @@
           "priority": ""
         }
       ],
-      "total": 59,
-      "done": 52,
-      "inProgress": 2,
+      "total": 62,
+      "done": 53,
+      "inProgress": 4,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -13689,7 +13888,6 @@
       "projects": [
         "NexHir",
         "Edubot_V3",
-        "Worklogix",
         "Hirelysze",
         "HireLens"
       ],
@@ -13725,15 +13923,57 @@
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "AI Plagiarism & Academic Integrity – Frontend",
-          "status": "Backlog",
+          "project": "NexHir",
+          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
+          "status": "Todo",
           "priority": ""
         },
         {
-          "project": "Worklogix",
-          "title": "[All Roles] Irrelevant employee records are highlighted when searching in the Organization Chart.",
+          "project": "NexHir",
+          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
           "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Candidate name is not extracted automatically from the uploaded resume in the Campaigns module.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "delete buttons on two campaign questions are faded and not clickable",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "close (X) button on notification toasts doesn't dismiss them",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "AI Plagiarism & Academic Integrity – Frontend",
+          "status": "Backlog",
           "priority": ""
         },
         {
@@ -13761,13 +14001,13 @@
           "priority": ""
         }
       ],
-      "total": 11,
+      "total": 18,
       "done": 0,
       "inProgress": 0,
-      "commits": 26,
-      "prs": 8,
-      "prsMerged": 8,
-      "prReviews": 5,
+      "commits": 28,
+      "prs": 11,
+      "prsMerged": 9,
+      "prReviews": 7,
       "additions": 0,
       "deletions": 0
     },
@@ -13779,7 +14019,7 @@
       "tasks": [
         {
           "project": "API Dashboard",
-          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "title": "Incorrect Error Message Displayed When Logging in with Unregistered Email",
           "status": "In Progress",
           "priority": ""
         },
@@ -13881,18 +14121,36 @@
         },
         {
           "project": "API Dashboard",
+          "title": "Mandatory Field Indicators and Placeholder Text Missing in Add Vendor Subscription Form",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
           "title": "Success Message Not Displayed After Updating Provider Details",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "GoDaddy Alert Event Dispatcher Remains Checked After Saving All Preferences as Unchecked",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "API Dashboard",
+          "title": "Forgot Password Link Displays System Administrator Contact Message",
           "status": "Todo",
           "priority": ""
         },
         {
           "project": "API Dashboard",
-          "title": "Alert Event Dispatchers Checkbox State Is Not Retained in Notification Preferences",
+          "title": "Add Subscription and Add GoDaddy Subscription Buttons Perform the Same Functionality",
           "status": "Todo",
           "priority": ""
         }
       ],
-      "total": 19,
+      "total": 22,
       "done": 0,
       "inProgress": 1,
       "commits": 0,
@@ -13903,93 +14161,98 @@
       "deletions": 0
     },
     {
-      "login": "Antony-Bilgates",
+      "login": "Glad-Andrew",
       "projects": [
-        "Edubot_V3",
-        "Edubot_CPLC",
-        "SabAi Bible App"
+        "Edubot University",
+        "Edubot_V3"
       ],
       "tasks": [
         {
-          "project": "Edubot_V3",
-          "title": "Implementation of Subscription-Based Model – Frontend",
-          "status": "Completed",
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "In Progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Frontend - Subscription Plan Modification in Institution",
-          "status": "Backlog",
+          "project": "Edubot University",
+          "title": "FT-UA-005.4 — User Deactivation & Reactivation",
+          "status": "In Progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Frontend - Admin User Seat Allowance Update",
-          "status": "Backlog",
+          "project": "Edubot University",
+          "title": "FT-UA-001 - University Profile & Institutional Identity Management",
+          "status": "Dev",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Student Admission & Identity Management – Frontend",
+          "project": "Edubot University",
+          "title": "FT-UA-009.1 — MFA, Password Management and Account Recovery",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-007.5 — University Onboarding Management",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-DS-001.3 — Microsoft Entra ID Integration",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-007.2 — University Verification",
           "status": "Done",
           "priority": ""
         },
         {
           "project": "Edubot_V3",
-          "title": "Incorrect Error Message Displayed When Re-issuing an Already Issued Certificate",
-          "status": "To Do",
+          "title": "Implement Subscription-Based Model - Backend",
+          "status": "Completed",
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Mentor Attendance Status Changes to Absent After Sign-In Following Approved Regularization",
-          "status": "Completed in DEV",
+          "project": "Edubot_V3",
+          "title": "Student Admission & Identity Management – Backend",
+          "status": "Done",
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Add Table View and Pagination to Mentor Portal Task Management",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Add Table View to Task module in Admin Portal",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Month View Fails to Load in Calendar Schedule for Admin and Mentor Roles",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "iOS Sign-In Option Is Missing on Login Page",
-          "status": "TODO",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Voice Recording Displays \"Disabled in Expo Go\" Error in Chat on iOS",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Generated Quiz Is Displayed Below the Select Scripture Section Instead of in a Dialog",
+          "project": "Edubot_V3",
+          "title": "Interactive Checkpoint Question Count Is Restricted Instead of Being Configurable During Module Creation",
           "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Student KYC Verification Status Details Are Not Displayed in Review Status",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Email Notification Is Not Triggered When Admin Updates Mentor or Student Email ID",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Implement EduBot logo video across the EduBot v3 app",
+          "status": "In Development",
           "priority": ""
         }
       ],
-      "total": 12,
-      "done": 2,
-      "inProgress": 1,
+      "total": 13,
+      "done": 3,
+      "inProgress": 4,
       "commits": 0,
-      "prs": 5,
-      "prsMerged": 5,
-      "prReviews": 0,
+      "prs": 8,
+      "prsMerged": 8,
+      "prReviews": 1,
       "additions": 0,
       "deletions": 0
     },
@@ -14055,73 +14318,74 @@
       "deletions": 0
     },
     {
-      "login": "Glad-Andrew",
+      "login": "Antony-Bilgates",
       "projects": [
         "Edubot University",
-        "Edubot_V3"
+        "Edubot_V3",
+        "SabAi Bible App"
       ],
       "tasks": [
         {
           "project": "Edubot University",
-          "title": "FT-UA-007 - University Onboarding",
+          "title": "FT-FM-001 - Faculty & Staff Profile Creation, Employment Information and User Account Management",
           "status": "In Progress",
           "priority": ""
         },
         {
-          "project": "Edubot University",
-          "title": "FT-UA-001 - University Profile & Institutional Identity Management",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-009.1 — MFA, Password Management and Account Recovery",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
           "project": "Edubot_V3",
-          "title": "Implement Subscription-Based Model - Backend",
+          "title": "Implementation of Subscription-Based Model – Frontend",
           "status": "Completed",
           "priority": ""
         },
         {
           "project": "Edubot_V3",
-          "title": "Student Admission & Identity Management – Backend",
+          "title": "Frontend - Subscription Plan Modification in Institution",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Frontend - Admin User Seat Allowance Update",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Student Admission & Identity Management – Frontend",
           "status": "Done",
           "priority": ""
         },
         {
           "project": "Edubot_V3",
-          "title": "Interactive Checkpoint Question Count Is Restricted Instead of Being Configurable During Module Creation",
-          "status": "Backlog",
+          "title": "Incorrect Error Message Displayed When Re-issuing an Already Issued Certificate",
+          "status": "To Do",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Student KYC Verification Status Details Are Not Displayed in Review Status",
-          "status": "Backlog",
+          "project": "SabAi Bible App",
+          "title": "iOS Sign-In Option Is Missing on Login Page",
+          "status": "TODO",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Email Notification Is Not Triggered When Admin Updates Mentor or Student Email ID",
-          "status": "Backlog",
+          "project": "SabAi Bible App",
+          "title": "Voice Recording Displays \"Disabled in Expo Go\" Error in Chat on iOS",
+          "status": "In progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Implement EduBot logo video across the EduBot v3 app",
-          "status": "In Development",
+          "project": "SabAi Bible App",
+          "title": "Generated Quiz Is Displayed Below the Select Scripture Section Instead of in a Dialog",
+          "status": "Backlog",
           "priority": ""
         }
       ],
       "total": 9,
       "done": 2,
-      "inProgress": 1,
+      "inProgress": 2,
       "commits": 0,
-      "prs": 2,
-      "prsMerged": 2,
+      "prs": 7,
+      "prsMerged": 7,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -14137,7 +14401,13 @@
         {
           "project": "Edubot University",
           "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Todo",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-005.4 — User Deactivation & Reactivation",
+          "status": "In Progress",
           "priority": ""
         },
         {
@@ -14155,19 +14425,25 @@
         {
           "project": "Worklogix",
           "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "Todo",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "[All Roles] Irrelevant employee records are highlighted when searching in the Organization Chart.",
+          "status": "In Progress",
           "priority": ""
         }
       ],
-      "total": 4,
+      "total": 6,
       "done": 0,
-      "inProgress": 1,
-      "commits": 2,
-      "prs": 2,
-      "prsMerged": 2,
+      "inProgress": 5,
+      "commits": 3,
+      "prs": 4,
+      "prsMerged": 4,
       "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
+      "additions": 17,
+      "deletions": 7
     },
     {
       "login": "inbarasuv",
@@ -14384,11 +14660,11 @@
       "total": 0,
       "done": 0,
       "inProgress": 0,
-      "commits": 1,
+      "commits": 2,
       "prs": 0,
       "prsMerged": 0,
       "prReviews": 0,
-      "additions": 0,
+      "additions": 963,
       "deletions": 0
     }
   ]
