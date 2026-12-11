@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T18:43:38.457953Z",
+  "lastUpdated": "2026-12-11T19:59:14.027960Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -12,11 +12,11 @@
       "items": [
         {
           "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
-          "status": "In Progress",
+          "status": "QA completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Dharik Ajees"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/55",
@@ -389,7 +389,7 @@
       "stats": {
         "total": 25,
         "done": 0,
-        "inProgress": 1,
+        "inProgress": 0,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -413,203 +413,8 @@
       "title": "NexHir",
       "items": [
         {
-          "title": "[Organisation Admin Role] Inactive status filter is available, but there is no option to inactivate users in Manage Users.",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/24",
-          "createdAt": "2026-12-08T10:47:54Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Interview transcript does not auto-scroll during video playback",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/19",
-          "createdAt": "2026-12-03T12:07:23Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Notification bell does not work and shows no notifications for any role",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/20",
-          "createdAt": "2026-12-03T12:01:44Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/21",
-          "createdAt": "2026-12-08T07:07:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "close (X) button on notification toasts doesn't dismiss them",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/20",
-          "createdAt": "2026-12-07T10:23:19Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Super Admin Role] Access denied error is displayed on the Manage Users page.",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/22",
-          "createdAt": "2026-12-08T09:55:46Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Super Admin/Organisation Admin Role] Sidebar lacks scrolling functionality, causing navigation menu items to be hidden at 100% browser zoom.",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/23",
-          "createdAt": "2026-12-08T10:00:01Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/18",
-          "createdAt": "2026-12-03T12:17:08Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Mandatory fields are not marked on Create user",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/17",
-          "createdAt": "2026-12-03T12:52:49Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Rejected screening call shows no immediate status or message",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/16",
-          "createdAt": "2026-12-03T13:02:26Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/21",
-          "createdAt": "2026-12-07T09:14:35Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/22",
-          "createdAt": "2026-12-07T09:28:20Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/23",
-          "createdAt": "2026-12-07T09:32:23Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "[Recruiter Role] Candidate name is not extracted automatically from the uploaded resume in the Campaigns module.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -623,8 +428,53 @@
           "endDate": ""
         },
         {
+          "title": "[Organisation Admin Role] Inactive status filter is available, but there is no option to inactivate users in Manage Users.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/24",
+          "createdAt": "2026-12-08T10:47:54Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/19",
+          "createdAt": "2026-12-07T10:05:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "delete buttons on two campaign questions are faded and not clickable",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "sivasukumaran-codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/18",
+          "createdAt": "2026-12-07T10:05:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
-          "status": "Todo",
+          "status": "dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -638,31 +488,181 @@
           "endDate": ""
         },
         {
-          "title": "delete buttons on two campaign questions are faded and not clickable",
-          "status": "Todo",
+          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
+          "status": "QA Review",
           "priority": "",
           "size": "",
           "assignees": [
-            "nithisha-01"
+            "Anisha-cw"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/18",
-          "createdAt": "2026-12-07T10:05:00Z",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/23",
+          "createdAt": "2026-12-07T09:32:23Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
         },
         {
-          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
-          "status": "Todo",
+          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/22",
+          "createdAt": "2026-12-07T09:28:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
+          "status": "dev",
           "priority": "",
           "size": "",
           "assignees": [
             "nithisha-01"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/19",
-          "createdAt": "2026-12-07T10:05:27Z",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/21",
+          "createdAt": "2026-12-07T09:14:35Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/16",
+          "createdAt": "2026-12-03T13:02:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Mandatory fields are not marked on Create user",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/17",
+          "createdAt": "2026-12-03T12:52:49Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/18",
+          "createdAt": "2026-12-03T12:17:08Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Super Admin/Organisation Admin Role] Sidebar lacks scrolling functionality, causing navigation menu items to be hidden at 100% browser zoom.",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/23",
+          "createdAt": "2026-12-08T10:00:01Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Super Admin Role] Access denied error is displayed on the Manage Users page.",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/22",
+          "createdAt": "2026-12-08T09:55:46Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "close (X) button on notification toasts doesn't dismiss them",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/20",
+          "createdAt": "2026-12-07T10:23:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/21",
+          "createdAt": "2026-12-08T07:07:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Notification bell does not work and shows no notifications for any role",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/20",
+          "createdAt": "2026-12-03T12:01:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Interview transcript does not auto-scroll during video playback",
+          "status": "dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/19",
+          "createdAt": "2026-12-03T12:07:23Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -671,8 +671,8 @@
       "stats": {
         "total": 17,
         "done": 0,
-        "inProgress": 8,
-        "todo": 9,
+        "inProgress": 12,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -856,7 +856,7 @@
         },
         {
           "title": "FT-UA-009.5 — Session Management & Logout",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -1266,7 +1266,9 @@
           "status": "Todo",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Glad-Andrew"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/190",
           "createdAt": "2026-12-04T07:31:45Z",
@@ -2019,8 +2021,8 @@
       "stats": {
         "total": 100,
         "done": 1,
-        "inProgress": 8,
-        "todo": 4,
+        "inProgress": 9,
+        "todo": 3,
         "backlog": 87,
         "production": 0
       }
@@ -2311,6 +2313,66 @@
       "number": 50,
       "title": "My Medical Help",
       "items": [
+        {
+          "title": "Feature: Rebook with Nearby Professionals",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Lakshana-Lakshmanan"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/288",
+          "createdAt": "2026-12-04T08:18:15Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Feature: Nearby Professionals Alternatives List",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Lakshana-Lakshmanan"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/289",
+          "createdAt": "2026-12-04T08:55:46Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Distance (km) not shown on \"Find another professional\" screen",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Lakshana-Lakshmanan"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/309",
+          "createdAt": "2026-12-11T06:45:48Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Feature: Create Account with Mobile Number and OTP",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Lakshana-Lakshmanan"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/292",
+          "createdAt": "2026-12-04T09:00:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
         {
           "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
           "status": "QA Completed",
@@ -3752,72 +3814,12 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "EP01-US-002 Select professional type",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/2",
-          "createdAt": "2026-09-08T09:46:49Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EP01-US-003 Enter personal & professional details",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/3",
-          "createdAt": "2026-09-08T09:49:13Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EP02-US-009 View dashboard summary",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/9",
-          "createdAt": "2026-09-08T10:55:31Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EP05-US-023 Start consultation",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/25",
-          "createdAt": "2026-09-15T11:40:05Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 0,
+        "inProgress": 4,
         "todo": 0,
         "backlog": 4,
         "production": 0
@@ -5264,6 +5266,66 @@
       "title": "Edubot_CPLC",
       "items": [
         {
+          "title": "Resume Viewer – Empty Grey Page Displayed Instead of Uploaded Resume Across All Roles",
+          "status": "In Development",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/727",
+          "createdAt": "2026-12-11T05:39:48Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Student Label Displayed in Learner Profile and IT Assets Pages",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/726",
+          "createdAt": "2026-12-10T10:21:12Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Incorrect Overall Grade Percentage Displayed on Learner Home Page",
+          "status": "Completed in DEV",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Glad-Andrew"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/724",
+          "createdAt": "2026-12-10T09:37:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "\"Student Leave Request\" Displayed Instead of \"Learner Leave Request\" in Notifications",
+          "status": "To Do",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/725",
+          "createdAt": "2026-12-10T09:51:05Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Resource Type Dropdown Defaults to Document Without Placeholder",
           "status": "Completed in QA",
           "priority": "",
@@ -5340,7 +5402,7 @@
         },
         {
           "title": "Resume File Name Displays UUID Instead of Original PDF File Name",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5355,7 +5417,7 @@
         },
         {
           "title": "Missing Appropriate Placeholder in Lesson Plan Module Panel",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5370,7 +5432,7 @@
         },
         {
           "title": "Emoji Button Is Displayed Instead of Send Button While Commenting on Forum Posts",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5385,7 +5447,7 @@
         },
         {
           "title": "Incorrect Terminology Displayed in \"Publish Immediately to Students\" Checkbox",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5400,7 +5462,7 @@
         },
         {
           "title": "Deleted Comment Is Not Reflected Immediately in the Forum",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
@@ -6703,72 +6765,12 @@
           "closedAt": "2026-11-19T08:37:49Z",
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Document Count Mismatch Between Study Material Filter and Dashboard",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/564",
-          "createdAt": "2026-10-23T11:55:45Z",
-          "closedAt": "2026-11-19T08:37:47Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Attendance Status Changes to Present After Regularization or Permission Approval on a Declared Holiday",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/563",
-          "createdAt": "2026-10-23T11:38:18Z",
-          "closedAt": "2026-11-19T08:37:45Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Duplicate Course Entries Displayed in Assign – Select Course Dropdown",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/562",
-          "createdAt": "2026-10-23T08:52:39Z",
-          "closedAt": "2026-11-19T08:37:43Z",
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Submitted Status Option Is Missing in All Status Filter",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/561",
-          "createdAt": "2026-10-23T06:19:30Z",
-          "closedAt": "2026-11-19T08:37:42Z",
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 95,
-        "inProgress": 5,
+        "done": 96,
+        "inProgress": 0,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -9334,14 +9336,92 @@
       "title": "Worklogix",
       "items": [
         {
-          "title": "US- 01: Implement Run Payroll in Payroll Module",
-          "status": "product backlog",
+          "title": "US-01: Implement Run Payroll in Payroll module",
+          "status": "Sprint Backlog",
           "priority": "",
           "size": "",
           "assignees": [],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/299",
-          "createdAt": "2026-12-09T05:52:15Z",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/643",
+          "createdAt": "2026-12-11T04:33:08Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
+          "createdAt": "2026-12-11T04:52:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/645",
+          "createdAt": "2026-12-11T04:54:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/648",
+          "createdAt": "2026-12-11T05:17:52Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll Module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/650",
+          "createdAt": "2026-12-11T07:00:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/308",
+          "createdAt": "2026-12-11T06:56:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/307",
+          "createdAt": "2026-12-11T05:13:44Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -9372,21 +9452,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/616",
           "createdAt": "2026-12-02T10:57:01Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Kxrthikeyan-76"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/614",
-          "createdAt": "2026-12-02T04:40:12Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -10733,88 +10798,13 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Selected Intern Name Overflows the Card",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/53",
-          "createdAt": "2026-07-07T04:51:04Z",
-          "closedAt": null,
-          "startDate": "2026-08-13",
-          "endDate": "2026-08-13"
-        },
-        {
-          "title": "Application Error Occurs When Selecting a Project ID in Test Leadership",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/89",
-          "createdAt": "2026-07-07T05:54:52Z",
-          "closedAt": null,
-          "startDate": "2026-08-13",
-          "endDate": "2026-08-13"
-        },
-        {
-          "title": "Application Displays Blank Page After API Failure",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/90",
-          "createdAt": "2026-07-07T06:04:59Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Weekly Report Data Not Displayed After Selecting an Intern",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/56",
-          "createdAt": "2026-07-07T08:54:46Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Application Error Occurs When Accessing Projects and Daily Updates in Test Employee Module",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/92",
-          "createdAt": "2026-07-07T09:27:52Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
         "inProgress": 0,
-        "todo": 1,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -11683,30 +11673,6 @@
           "priority": ""
         },
         {
-          "project": "My Medical Help",
-          "title": "EP01-US-002 Select professional type",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "EP01-US-003 Enter personal & professional details",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "EP02-US-009 View dashboard summary",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "EP05-US-023 Start consultation",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
           "project": "Edubot_V3",
           "title": "AI Smart Dashboard Displays \"Failed to Load Analysis Data\" with 403 API Response",
           "status": "Completed in QA",
@@ -11955,31 +11921,31 @@
         {
           "project": "Edubot_CPLC",
           "title": "Resume File Name Displays UUID Instead of Original PDF File Name",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "Missing Appropriate Placeholder in Lesson Plan Module Panel",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "Emoji Button Is Displayed Instead of Send Button While Commenting on Forum Posts",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "Incorrect Terminology Displayed in \"Publish Immediately to Students\" Checkbox",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
           "project": "Edubot_CPLC",
           "title": "Deleted Comment Is Not Reflected Immediately in the Forum",
-          "status": "Review in QA",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -12207,18 +12173,6 @@
         {
           "project": "Edubot_CPLC",
           "title": "Chat Attachment Notification – Include Attachment Flag/Info in Notification Payload",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Document Count Mismatch Between Study Material Filter and Dashboard",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Submitted Status Option Is Missing in All Status Filter",
           "status": "Completed",
           "priority": ""
         },
@@ -13135,9 +13089,9 @@
           "priority": ""
         }
       ],
-      "total": 349,
-      "done": 81,
-      "inProgress": 61,
+      "total": 343,
+      "done": 84,
+      "inProgress": 56,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -13148,10 +13102,35 @@
     {
       "login": "Anisha-cw",
       "projects": [
+        "NexHir",
         "My Medical Help",
         "Worklogix"
       ],
       "tasks": [
+        {
+          "project": "NexHir",
+          "title": "[Organisation Admin Role] Inactive status filter is available, but there is no option to inactivate users in Manage Users.",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
+          "status": "QA Review",
+          "priority": ""
+        },
         {
           "project": "My Medical Help",
           "title": "[Admin Role] – Clicking on Doctor's Documents Redirects to Staff Details Page Instead of Displaying Documents",
@@ -13673,39 +13652,9 @@
           "title": "Multiple Role Login Allowed in the Same Browser Session",
           "status": "QA Completed",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Selected Intern Name Overflows the Card",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Application Error Occurs When Selecting a Project ID in Test Leadership",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Application Displays Blank Page After API Failure",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Weekly Report Data Not Displayed After Selecting an Intern",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Application Error Occurs When Accessing Projects and Daily Updates in Test Employee Module",
-          "status": "QA Completed",
-          "priority": ""
         }
       ],
-      "total": 92,
+      "total": 91,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -13723,6 +13672,12 @@
         "Acadamiq AI"
       ],
       "tasks": [
+        {
+          "project": "API Dashboard",
+          "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
+          "status": "QA completed",
+          "priority": ""
+        },
         {
           "project": "API Dashboard",
           "title": "Add Subscription and Add GoDaddy Subscription Buttons Perform the Same Functionality",
@@ -14114,18 +14069,6 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Attendance Status Changes to Present After Regularization or Permission Approval on a Declared Holiday",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Duplicate Course Entries Displayed in Assign – Select Course Dropdown",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
           "project": "Acadamiq AI",
           "title": "Pending Tasks count is inconsistent between Student Dashboard and AI Nova",
           "status": "QA Completed",
@@ -14156,8 +14099,8 @@
           "priority": ""
         }
       ],
-      "total": 72,
-      "done": 55,
+      "total": 71,
+      "done": 53,
       "inProgress": 0,
       "commits": 0,
       "prs": 0,
@@ -14177,104 +14120,74 @@
       "tasks": [
         {
           "project": "NexHir",
-          "title": "[Organisation Admin Role] Inactive status filter is available, but there is no option to inactivate users in Manage Users.",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Interview transcript does not auto-scroll during video playback",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Notification bell does not work and shows no notifications for any role",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "close (X) button on notification toasts doesn't dismiss them",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "[Super Admin Role] Access denied error is displayed on the Manage Users page.",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "[Super Admin/Organisation Admin Role] Sidebar lacks scrolling functionality, causing navigation menu items to be hidden at 100% browser zoom.",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Mandatory fields are not marked on Create user",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Rejected screening call shows no immediate status or message",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "[Recruiter Role] More Actions dropdown opens and closes inconsistently in the Campaign candidate list.",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
           "title": "[Recruiter Role] Candidate name is not extracted automatically from the uploaded resume in the Campaigns module.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         },
         {
           "project": "NexHir",
           "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
-          "status": "Todo",
+          "status": "dev",
           "priority": ""
         },
         {
           "project": "NexHir",
-          "title": "delete buttons on two campaign questions are faded and not clickable",
-          "status": "Todo",
+          "title": "[Recruiter Role] Resume is automatically accepted upon uploading in the Campaign module.",
+          "status": "dev",
           "priority": ""
         },
         {
           "project": "NexHir",
-          "title": "[Recruiter Role] Screening call fails with \"The candidate's name is unknown\" error despite the candidate name being available.",
-          "status": "Todo",
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Mandatory fields are not marked on Create user",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Super Admin/Organisation Admin Role] Sidebar lacks scrolling functionality, causing navigation menu items to be hidden at 100% browser zoom.",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "[Super Admin Role] Access denied error is displayed on the Manage Users page.",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "close (X) button on notification toasts doesn't dismiss them",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Notification bell does not work and shows no notifications for any role",
+          "status": "dev",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Interview transcript does not auto-scroll during video playback",
+          "status": "dev",
           "priority": ""
         },
         {
@@ -14308,12 +14221,12 @@
           "priority": ""
         }
       ],
-      "total": 22,
+      "total": 17,
       "done": 0,
-      "inProgress": 8,
+      "inProgress": 12,
       "commits": 30,
-      "prs": 13,
-      "prsMerged": 13,
+      "prs": 16,
+      "prsMerged": 16,
       "prReviews": 11,
       "additions": 0,
       "deletions": 0
@@ -14322,7 +14235,8 @@
       "login": "Glad-Andrew",
       "projects": [
         "Edubot University",
-        "Edubot_V3"
+        "Edubot_V3",
+        "Edubot_CPLC"
       ],
       "tasks": [
         {
@@ -14358,13 +14272,19 @@
         {
           "project": "Edubot University",
           "title": "FT-UA-009.5 — Session Management & Logout",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         },
         {
           "project": "Edubot University",
           "title": "FT-UA-007.2 — University Verification",
           "status": "Done",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-008.2 — University Suspension & Reactivation",
+          "status": "Todo",
           "priority": ""
         },
         {
@@ -14408,23 +14328,127 @@
           "title": "Implement EduBot logo video across the EduBot v3 app",
           "status": "In Development",
           "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Resume Viewer – Empty Grey Page Displayed Instead of Uploaded Resume Across All Roles",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Student Label Displayed in Learner Profile and IT Assets Pages",
+          "status": "Completed in DEV",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Incorrect Overall Grade Percentage Displayed on Learner Home Page",
+          "status": "Completed in DEV",
+          "priority": ""
         }
       ],
-      "total": 14,
+      "total": 18,
       "done": 3,
-      "inProgress": 5,
+      "inProgress": 6,
       "commits": 0,
       "prs": 13,
       "prsMerged": 13,
-      "prReviews": 2,
+      "prReviews": 3,
       "additions": 0,
       "deletions": 0
+    },
+    {
+      "login": "Lakshana-Lakshmanan",
+      "projects": [
+        "My Medical Help",
+        "SabAi Bible App",
+        "HireLens"
+      ],
+      "tasks": [
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Rebook with Nearby Professionals",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Nearby Professionals Alternatives List",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Distance (km) not shown on \"Find another professional\" screen",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Create Account with Mobile Number and OTP",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Several screens and labels are not translated when the app language is Tamil",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Frontend – Implement State-Based Language Selection",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Backend – Implement State-Based Language Management",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "ENH-28 Feature: Change Preferred Language",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "AI Insights Takes Time to Load in Read Module",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "Video Generation Fails After Multiple Consecutive Requests",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "HireLens",
+          "title": "API allows creation of interview with same interviewer and candidate email — validation missing.",
+          "status": "Todo",
+          "priority": ""
+        }
+      ],
+      "total": 11,
+      "done": 0,
+      "inProgress": 4,
+      "commits": 6,
+      "prs": 7,
+      "prsMerged": 7,
+      "prReviews": 0,
+      "additions": 22,
+      "deletions": 43
     },
     {
       "login": "Antony-Bilgates",
       "projects": [
         "Edubot University",
         "Edubot_V3",
+        "Edubot_CPLC",
         "SabAi Bible App"
       ],
       "tasks": [
@@ -14477,6 +14501,12 @@
           "priority": ""
         },
         {
+          "project": "Edubot_CPLC",
+          "title": "\"Student Leave Request\" Displayed Instead of \"Learner Leave Request\" in Notifications",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
           "project": "SabAi Bible App",
           "title": "iOS Sign-In Option Is Missing on Login Page",
           "status": "TODO",
@@ -14507,7 +14537,7 @@
           "priority": ""
         }
       ],
-      "total": 13,
+      "total": 14,
       "done": 2,
       "inProgress": 6,
       "commits": 0,
@@ -14518,109 +14548,18 @@
       "deletions": 0
     },
     {
-      "login": "Lakshana-Lakshmanan",
-      "projects": [
-        "My Medical Help",
-        "SabAi Bible App",
-        "HireLens"
-      ],
-      "tasks": [
-        {
-          "project": "My Medical Help",
-          "title": "Several screens and labels are not translated when the app language is Tamil",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Frontend – Implement State-Based Language Selection",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Backend – Implement State-Based Language Management",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "ENH-28 Feature: Change Preferred Language",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "AI Insights Takes Time to Load in Read Module",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "SabAi Bible App",
-          "title": "Video Generation Fails After Multiple Consecutive Requests",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "HireLens",
-          "title": "API allows creation of interview with same interviewer and candidate email — validation missing.",
-          "status": "Todo",
-          "priority": ""
-        }
-      ],
-      "total": 7,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 6,
-      "prs": 7,
-      "prsMerged": 7,
-      "prReviews": 0,
-      "additions": 22,
-      "deletions": 43
-    },
-    {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Edubot University",
-        "Edubot_V3",
-        "Worklogix"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot University",
-          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_V3",
-          "title": "LMS Integration (frontend)",
-          "status": "In Development",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "[Leadership Role] Blank highlighted area appears while scrolling through the Employee filter dropdown in Evaluations Created.",
-          "status": "Todo",
-          "priority": ""
-        }
-      ],
-      "total": 3,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 4,
-      "prs": 5,
-      "prsMerged": 5,
-      "prReviews": 0,
-      "additions": 1711,
-      "deletions": 828
-    },
-    {
       "login": "sivasukumaran-codework",
       "projects": [
+        "NexHir",
         "My Medical Help"
       ],
       "tasks": [
+        {
+          "project": "NexHir",
+          "title": "delete buttons on two campaign questions are faded and not clickable",
+          "status": "QA Review",
+          "priority": ""
+        },
         {
           "project": "My Medical Help",
           "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
@@ -14658,7 +14597,7 @@
           "priority": ""
         }
       ],
-      "total": 6,
+      "total": 7,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -14667,6 +14606,36 @@
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
+    },
+    {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot University",
+        "Edubot_V3"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration (frontend)",
+          "status": "In Development",
+          "priority": ""
+        }
+      ],
+      "total": 2,
+      "done": 0,
+      "inProgress": 1,
+      "commits": 4,
+      "prs": 5,
+      "prsMerged": 5,
+      "prReviews": 0,
+      "additions": 1711,
+      "deletions": 828
     },
     {
       "login": "inbarasuv",
@@ -14837,33 +14806,10 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 0,
-      "prsMerged": 0,
+      "prs": 2,
+      "prsMerged": 2,
       "prReviews": 0,
       "additions": 963,
-      "deletions": 0
-    },
-    {
-      "login": "Dharik Ajees",
-      "projects": [
-        "API Dashboard"
-      ],
-      "tasks": [
-        {
-          "project": "API Dashboard",
-          "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
-          "status": "In Progress",
-          "priority": ""
-        }
-      ],
-      "total": 1,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
       "deletions": 0
     }
   ]
