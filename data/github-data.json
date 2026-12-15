@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T19:51:51.940207Z",
+  "lastUpdated": "2026-12-15T23:37:47.938132Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -472,7 +472,7 @@
         },
         {
           "title": "delete buttons on two campaign questions are faded and not clickable",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -562,7 +562,7 @@
         },
         {
           "title": "Mandatory fields are not marked on Create user",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -577,7 +577,7 @@
         },
         {
           "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -622,7 +622,7 @@
         },
         {
           "title": "close (X) button on notification toasts doesn't dismiss them",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -637,7 +637,7 @@
         },
         {
           "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -652,7 +652,7 @@
         },
         {
           "title": "Notification bell does not work and shows no notifications for any role",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -667,7 +667,7 @@
         },
         {
           "title": "Interview transcript does not auto-scroll during video playback",
-          "status": "QA Review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -1323,19 +1323,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/28",
           "createdAt": "2026-11-13T09:14:47Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/186",
-          "createdAt": "2026-12-04T07:27:32Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -2067,14 +2054,27 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "Reviewed Course Planning Suggestions and Registration Guidance",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/82",
+          "createdAt": "2026-11-17T04:21:27Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 2,
         "inProgress": 13,
-        "todo": 1,
-        "backlog": 84,
+        "todo": 0,
+        "backlog": 85,
         "production": 0
       }
     },
@@ -5317,23 +5317,8 @@
       "title": "Edubot_CPLC",
       "items": [
         {
-          "title": "User Session Persists After Closing the Browser Without Enabling Remember Me",
-          "status": "Completed in DEV",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Antony-Bilgates"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/731",
-          "createdAt": "2026-12-14T05:56:00Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Study Material Video Size Is Inconsistent Across Admin, Mentor, and Learner Roles",
-          "status": "Completed in DEV",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
@@ -5347,12 +5332,27 @@
           "endDate": ""
         },
         {
-          "title": "Lesson Plan Can Be Published Without Adding Modules, Sections, or MCQs",
-          "status": "Completed in DEV",
+          "title": "User Session Persists After Closing the Browser Without Enabling Remember Me",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/731",
+          "createdAt": "2026-12-14T05:56:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Lesson Plan Can Be Published Without Adding Modules, Sections, or MCQs",
+          "status": "Completed in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/728",
@@ -5363,11 +5363,11 @@
         },
         {
           "title": "Resume Viewer – Empty Grey Page Displayed Instead of Uploaded Resume Across All Roles",
-          "status": "Completed in DEV",
+          "status": "Review in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/727",
@@ -5378,11 +5378,11 @@
         },
         {
           "title": "\"Student Leave Request\" Displayed Instead of \"Learner Leave Request\" in Notifications",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/725",
@@ -5393,11 +5393,11 @@
         },
         {
           "title": "Student Label Displayed in Learner Profile and IT Assets Pages",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/726",
@@ -5408,11 +5408,11 @@
         },
         {
           "title": "Incorrect Overall Grade Percentage Displayed on Learner Home Page",
-          "status": "Completed in DEV",
+          "status": "Completed in QA",
           "priority": "",
           "size": "",
           "assignees": [
-            "Glad-Andrew"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/724",
@@ -6820,8 +6820,8 @@
       ],
       "stats": {
         "total": 100,
-        "done": 93,
-        "inProgress": 0,
+        "done": 97,
+        "inProgress": 2,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -9408,7 +9408,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Anisha-cw"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/651",
@@ -11093,8 +11093,7 @@
         "Edubot_V3",
         "Edubot_CPLC",
         "SabAi Bible App",
-        "Acadamiq AI",
-        "Worklogix"
+        "Acadamiq AI"
       ],
       "tasks": [
         {
@@ -11977,6 +11976,18 @@
           "project": "Edubot_V3",
           "title": "Certificate Notification Redirects to 404 Not Found Page",
           "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "User Session Persists After Closing the Browser Without Enabling Remember Me",
+          "status": "Review in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Resume Viewer – Empty Grey Page Displayed Instead of Uploaded Resume Across All Roles",
+          "status": "Review in QA",
           "priority": ""
         },
         {
@@ -13148,17 +13159,11 @@
           "title": "Supporting Document Returns 404 Error",
           "status": "QA Completed",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Employee List – Team and Designation Columns Display Empty for Admin User",
-          "status": "QA Review",
-          "priority": ""
         }
       ],
-      "total": 343,
+      "total": 344,
       "done": 84,
-      "inProgress": 56,
+      "inProgress": 58,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -13250,6 +13255,12 @@
           "project": "My Medical Help",
           "title": "Backend – Implement Low Wallet Balance Restrictions",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Employee List – Team and Designation Columns Display Empty for Admin User",
+          "status": "QA Review",
           "priority": ""
         },
         {
@@ -13775,7 +13786,7 @@
           "priority": ""
         }
       ],
-      "total": 100,
+      "total": 101,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -13869,6 +13880,30 @@
           "project": "API Dashboard",
           "title": "Success Message Not Displayed After Updating Provider Details",
           "status": "QA completed",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Lesson Plan Can Be Published Without Adding Modules, Sections, or MCQs",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "\"Student Leave Request\" Displayed Instead of \"Learner Leave Request\" in Notifications",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Student Label Displayed in Learner Profile and IT Assets Pages",
+          "status": "Completed in QA",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Incorrect Overall Grade Percentage Displayed on Learner Home Page",
+          "status": "Completed in QA",
           "priority": ""
         },
         {
@@ -14202,8 +14237,8 @@
           "priority": ""
         }
       ],
-      "total": 68,
-      "done": 50,
+      "total": 72,
+      "done": 54,
       "inProgress": 0,
       "commits": 0,
       "prs": 0,
@@ -14281,9 +14316,141 @@
       "done": 0,
       "inProgress": 0,
       "commits": 30,
-      "prs": 16,
-      "prsMerged": 16,
+      "prs": 18,
+      "prsMerged": 18,
       "prReviews": 15,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "sivasukumaran-codework",
+      "projects": [
+        "NexHir",
+        "My Medical Help"
+      ],
+      "tasks": [
+        {
+          "project": "NexHir",
+          "title": "delete buttons on two campaign questions are faded and not clickable",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Mandatory fields are not marked on Create user",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "close (X) button on notification toasts doesn't dismiss them",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Notification bell does not work and shows no notifications for any role",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "NexHir",
+          "title": "Interview transcript does not auto-scroll during video playback",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Rebook with Nearby Professionals",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Designations list shows a per-designation \"Fee\" column even though commission is fixed at 15% globally",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Nearby Professionals Alternatives List",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Distance (km) not shown on \"Find another professional\" screen",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Create Account with Mobile Number and OTP",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Referral flow incomplete: no way to refer users in the app, no referral tracking, and referrer gets no notification",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Feature: Login and Create Account with Mobile Number and OTP",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Patient can book two appointments with different doctors at the same date and time",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Patient gets no notification or call when professional joins an online consultation; the two never connect",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Referral Reward of ₹200 Is Not Credited to the Professional Account",
+          "status": "QA Completed",
+          "priority": ""
+        }
+      ],
+      "total": 19,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
       "additions": 0,
       "deletions": 0
     },
@@ -14291,8 +14458,7 @@
       "login": "Glad-Andrew",
       "projects": [
         "Edubot University",
-        "Edubot_V3",
-        "Edubot_CPLC"
+        "Edubot_V3"
       ],
       "tasks": [
         {
@@ -14396,171 +14562,15 @@
           "title": "Implement EduBot logo video across the EduBot v3 app",
           "status": "In Development",
           "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Lesson Plan Can Be Published Without Adding Modules, Sections, or MCQs",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Resume Viewer – Empty Grey Page Displayed Instead of Uploaded Resume Across All Roles",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Student Label Displayed in Learner Profile and IT Assets Pages",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "Incorrect Overall Grade Percentage Displayed on Learner Home Page",
-          "status": "Completed in DEV",
-          "priority": ""
         }
       ],
-      "total": 21,
+      "total": 17,
       "done": 4,
       "inProgress": 8,
       "commits": 0,
-      "prs": 18,
-      "prsMerged": 18,
+      "prs": 19,
+      "prsMerged": 19,
       "prReviews": 3,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "sivasukumaran-codework",
-      "projects": [
-        "NexHir",
-        "My Medical Help"
-      ],
-      "tasks": [
-        {
-          "project": "NexHir",
-          "title": "delete buttons on two campaign questions are faded and not clickable",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Rejected screening call shows no immediate status or message",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Mandatory fields are not marked on Create user",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Filtering by \"Software developer\" does not show the Software Developer candidate",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "close (X) button on notification toasts doesn't dismiss them",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Organization Admin Can Create Campaign Without Create Campaign Permission",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Notification bell does not work and shows no notifications for any role",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "NexHir",
-          "title": "Interview transcript does not auto-scroll during video playback",
-          "status": "QA Review",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Feature: Rebook with Nearby Professionals",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Designations list shows a per-designation \"Fee\" column even though commission is fixed at 15% globally",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Feature: Nearby Professionals Alternatives List",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Distance (km) not shown on \"Find another professional\" screen",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Feature: Create Account with Mobile Number and OTP",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Caretaker Appointment – End Time Not Displayed in Appointment Details",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Referral flow incomplete: no way to refer users in the app, no referral tracking, and referrer gets no notification",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Feature: Login and Create Account with Mobile Number and OTP",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Patient can book two appointments with different doctors at the same date and time",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Patient gets no notification or call when professional joins an online consultation; the two never connect",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Referral Reward of ₹200 Is Not Credited to the Professional Account",
-          "status": "QA Completed",
-          "priority": ""
-        }
-      ],
-      "total": 19,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
       "additions": 0,
       "deletions": 0
     },
@@ -14635,20 +14645,8 @@
         },
         {
           "project": "Edubot_CPLC",
-          "title": "User Session Persists After Closing the Browser Without Enabling Remember Me",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
           "title": "Study Material Video Size Is Inconsistent Across Admin, Mentor, and Learner Roles",
-          "status": "Completed in DEV",
-          "priority": ""
-        },
-        {
-          "project": "Edubot_CPLC",
-          "title": "\"Student Leave Request\" Displayed Instead of \"Learner Leave Request\" in Notifications",
-          "status": "Completed in DEV",
+          "status": "To Do",
           "priority": ""
         },
         {
@@ -14682,7 +14680,7 @@
           "priority": ""
         }
       ],
-      "total": 18,
+      "total": 16,
       "done": 2,
       "inProgress": 8,
       "commits": 0,
@@ -14754,8 +14752,8 @@
       "done": 0,
       "inProgress": 0,
       "commits": 8,
-      "prs": 11,
-      "prsMerged": 11,
+      "prs": 12,
+      "prsMerged": 12,
       "prReviews": 0,
       "additions": 28,
       "deletions": 43
