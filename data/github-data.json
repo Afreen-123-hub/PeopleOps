@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T09:57:53.545652Z",
+  "lastUpdated": "2026-12-19T09:34:11.808493Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -1205,14 +1205,124 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "[Klutch] Feature: Physiotherapy Bookings View",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/96",
+          "createdAt": "2026-12-18T10:56:58Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Klutch] Feature: Staff Profile and Availability View",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/97",
+          "createdAt": "2026-12-18T10:58:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Klutch] Feature: Staff Resignation Handling",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/98",
+          "createdAt": "2026-12-18T10:59:30Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Service & Requests Section Displays Website Enquiries Content Instead of Relevant Data",
+          "status": "To Do",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/99",
+          "createdAt": "2026-12-18T11:16:32Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Klutch] Feature: Feedback and Complaint Replies",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/100",
+          "createdAt": "2026-12-18T11:28:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Klutch] Feature: Renewal Reminder",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/101",
+          "createdAt": "2026-12-18T11:29:41Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Manager Role] Clients & Subscribers table layout is not responsive across different browser window sizes.",
+          "status": "To Do",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/102",
+          "createdAt": "2026-12-18T11:34:34Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "status": "To Do",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/105",
+          "createdAt": "2026-12-18T12:24:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
-        "total": 90,
+        "total": 98,
         "done": 0,
         "inProgress": 6,
         "todo": 0,
-        "backlog": 77,
+        "backlog": 82,
         "production": 0
       }
     },
@@ -1220,21 +1330,6 @@
       "number": 64,
       "title": "API Dashboard",
       "items": [
-        {
-          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Dharik Ajees"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/58",
-          "createdAt": "2026-12-16T11:40:50Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
         {
           "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
           "status": "QA completed",
@@ -1612,15 +1707,30 @@
         },
         {
           "title": "Audio Generation API Usage Is Incorrectly Displayed as Image Generation in API Cost Dashboard",
-          "status": "Todo",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/59",
+          "createdAt": "2026-12-16T13:09:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "status": "In Dev",
           "priority": "",
           "size": "",
           "assignees": [
             "Dharik Ajees"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/59",
-          "createdAt": "2026-12-16T13:09:13Z",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/58",
+          "createdAt": "2026-12-16T11:40:50Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -1629,8 +1739,8 @@
       "stats": {
         "total": 27,
         "done": 0,
-        "inProgress": 1,
-        "todo": 1,
+        "inProgress": 0,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -15077,6 +15187,12 @@
           "priority": ""
         },
         {
+          "project": "API Dashboard",
+          "title": "Audio Generation API Usage Is Incorrectly Displayed as Image Generation in API Cost Dashboard",
+          "status": "In Dev",
+          "priority": ""
+        },
+        {
           "project": "Edubot_CPLC",
           "title": "Unavailable Parent Details Fields Displayed in Learner Profile",
           "status": "Completed in QA",
@@ -15443,7 +15559,7 @@
           "priority": ""
         }
       ],
-      "total": 74,
+      "total": 75,
       "done": 56,
       "inProgress": 0,
       "commits": 0,
@@ -15496,6 +15612,24 @@
         {
           "project": "Klutch",
           "title": "Mobile Number field accepts fewer or more than 10 digits while creating a staff member.",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Service & Requests Section Displays Website Enquiries Content Instead of Relevant Data",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Manager Role] Clients & Subscribers table layout is not responsive across different browser window sizes.",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
           "status": "To Do",
           "priority": ""
         },
@@ -15560,12 +15694,12 @@
           "priority": ""
         }
       ],
-      "total": 16,
+      "total": 19,
       "done": 0,
       "inProgress": 0,
       "commits": 32,
-      "prs": 25,
-      "prsMerged": 25,
+      "prs": 29,
+      "prsMerged": 29,
       "prReviews": 18,
       "additions": 0,
       "deletions": 0
@@ -16292,35 +16426,6 @@
       "deletions": 0
     },
     {
-      "login": "Dharik Ajees",
-      "projects": [
-        "API Dashboard"
-      ],
-      "tasks": [
-        {
-          "project": "API Dashboard",
-          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "API Dashboard",
-          "title": "Audio Generation API Usage Is Incorrectly Displayed as Image Generation in API Cost Dashboard",
-          "status": "Todo",
-          "priority": ""
-        }
-      ],
-      "total": 2,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
       "login": "Vinoth-codework",
       "projects": [
         "My Medical Help Admin Panel"
@@ -16390,6 +16495,29 @@
       "prsMerged": 5,
       "prReviews": 0,
       "additions": 963,
+      "deletions": 0
+    },
+    {
+      "login": "Dharik Ajees",
+      "projects": [
+        "API Dashboard"
+      ],
+      "tasks": [
+        {
+          "project": "API Dashboard",
+          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "status": "In Dev",
+          "priority": ""
+        }
+      ],
+      "total": 1,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
+      "additions": 0,
       "deletions": 0
     }
   ]
