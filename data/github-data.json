@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T11:01:32.862124Z",
+  "lastUpdated": "2026-12-22T10:38:57.855790Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -11,12 +11,27 @@
       "title": "Klutch",
       "items": [
         {
-          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "title": "Intermittent Error Message Displayed After a Few Minutes of Application Usage",
           "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
             "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/136",
+          "createdAt": "2026-12-22T06:47:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/105",
@@ -31,7 +46,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "sarancodework"
+            "Antony-Bilgates"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/14",
@@ -41,12 +56,27 @@
           "endDate": ""
         },
         {
-          "title": "Phone Number Validation Error Is Not Clearly Displayed When the Phone Number Is Not in the Required Country Format",
-          "status": "In progress",
+          "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/114",
+          "createdAt": "2026-12-21T07:35:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Phone Number Validation Error Is Not Clearly Displayed When the Phone Number Is Not in the Required Country Format",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/50",
@@ -57,11 +87,11 @@
         },
         {
           "title": "Attendance Log Records Are Not Filtered Based on the Selected Shift",
-          "status": "In progress",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/117",
@@ -71,16 +101,31 @@
           "endDate": ""
         },
         {
-          "title": "Deleted Staff Status Incorrectly Displayed as Inactive Instead of Deleted",
-          "status": "In progress",
+          "title": "UI Alignment Issues Across All Roles and Modules",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
-            "sarancodework"
+            "Anisha-cw"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/16",
-          "createdAt": "2026-12-16T13:45:17Z",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/123",
+          "createdAt": "2026-12-21T11:48:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/118",
+          "createdAt": "2026-12-21T10:27:47Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -96,6 +141,51 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/36",
           "createdAt": "2026-12-17T06:44:51Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Deleted Staff Status Incorrectly Displayed as Inactive Instead of Deleted",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/16",
+          "createdAt": "2026-12-16T13:45:17Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "All Departments Dropdown Is Incorrectly Displayed in the Designation Section",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/115",
+          "createdAt": "2026-12-21T09:51:22Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "[Admin Role] \"Location Unavailable\" Text Overlaps with Check-in and Check-out Times in Staff Sub-module",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/124",
+          "createdAt": "2026-12-21T11:51:22Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -162,11 +252,11 @@
         },
         {
           "title": "Mobile Number field accepts fewer or more than 10 digits while creating a staff member.",
-          "status": "In progress",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Anisha-cw"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/85",
@@ -177,15 +267,30 @@
         },
         {
           "title": "Mandatory fields are not marked with an asterisk (*) ",
-          "status": "In progress",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Anisha-cw"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/84",
           "createdAt": "2026-12-18T07:05:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Dropdown Fields Display Default HTML Styling Instead of the Application UI Design",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/121",
+          "createdAt": "2026-12-21T11:35:47Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -221,7 +326,9 @@
           "status": "Backlog",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "inbarasuv"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/5",
           "createdAt": "2026-12-16T12:08:21Z",
@@ -234,7 +341,9 @@
           "status": "Backlog",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "inbarasuv"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/6",
           "createdAt": "2026-12-16T12:11:01Z",
@@ -247,7 +356,9 @@
           "status": "Backlog",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "inbarasuv"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/7",
           "createdAt": "2026-12-16T12:12:57Z",
@@ -270,10 +381,12 @@
         },
         {
           "title": "[Klutch] Feature: Audit Trail",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/9",
           "createdAt": "2026-12-16T12:44:50Z",
@@ -898,10 +1011,12 @@
         },
         {
           "title": "[Klutch] Feature: Manager Sign In and Password",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/64",
           "createdAt": "2026-12-17T10:34:27Z",
@@ -911,10 +1026,12 @@
         },
         {
           "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/66",
           "createdAt": "2026-12-17T11:26:05Z",
@@ -924,10 +1041,12 @@
         },
         {
           "title": "[Klutch] Feature: Manager Check-in",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/67",
           "createdAt": "2026-12-17T11:28:01Z",
@@ -937,10 +1056,12 @@
         },
         {
           "title": "[Klutch] Feature: Team Dashboard",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/70",
           "createdAt": "2026-12-18T04:12:43Z",
@@ -950,10 +1071,12 @@
         },
         {
           "title": "[Klutch] Feature: Enquiry Follow-up and Visit Booking",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/71",
           "createdAt": "2026-12-18T04:15:54Z",
@@ -963,10 +1086,12 @@
         },
         {
           "title": "[Klutch] Feature: Visit Outcome",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/73",
           "createdAt": "2026-12-18T04:17:51Z",
@@ -976,10 +1101,12 @@
         },
         {
           "title": "[Klutch] Feature: Client One-on-One",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/74",
           "createdAt": "2026-12-18T04:19:23Z",
@@ -989,10 +1116,12 @@
         },
         {
           "title": "[Klutch] Feature: First Trainer Assignment",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/75",
           "createdAt": "2026-12-18T04:22:53Z",
@@ -1002,10 +1131,12 @@
         },
         {
           "title": "[Klutch] Feature: Training Module Review",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/76",
           "createdAt": "2026-12-18T04:24:00Z",
@@ -1015,10 +1146,12 @@
         },
         {
           "title": "[Klutch] Feature: Onboarding Questionnaire Management",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/77",
           "createdAt": "2026-12-18T04:43:11Z",
@@ -1028,10 +1161,12 @@
         },
         {
           "title": "[Klutch] Feature: Client Assessment View",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/78",
           "createdAt": "2026-12-18T04:44:24Z",
@@ -1045,7 +1180,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "sarancodework"
+            "Antony-Bilgates"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/79",
@@ -1056,10 +1191,12 @@
         },
         {
           "title": "[Klutch] Feature: Final Report Review",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/80",
           "createdAt": "2026-12-18T06:01:18Z",
@@ -1069,10 +1206,12 @@
         },
         {
           "title": "[Klutch] Feature: Renewal Decision",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/81",
           "createdAt": "2026-12-18T06:06:26Z",
@@ -1082,10 +1221,12 @@
         },
         {
           "title": "[Klutch] Feature: Plan Cancellation Request",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/82",
           "createdAt": "2026-12-18T06:38:14Z",
@@ -1095,10 +1236,12 @@
         },
         {
           "title": "[Klutch] Feature: Client Data Requests",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/83",
           "createdAt": "2026-12-18T06:48:08Z",
@@ -1108,10 +1251,12 @@
         },
         {
           "title": "[Klutch] Feature: Shift Roster",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/86",
           "createdAt": "2026-12-18T07:10:06Z",
@@ -1121,10 +1266,12 @@
         },
         {
           "title": "[Klutch] Feature: Trainer Leave Management",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/87",
           "createdAt": "2026-12-18T07:16:08Z",
@@ -1134,10 +1281,12 @@
         },
         {
           "title": "[Klutch] Feature: Trainer Leave Decision",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/88",
           "createdAt": "2026-12-18T07:17:58Z",
@@ -1147,10 +1296,12 @@
         },
         {
           "title": "[Klutch] Feature: Covering Trainer Assignment",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/89",
           "createdAt": "2026-12-18T07:22:16Z",
@@ -1160,10 +1311,12 @@
         },
         {
           "title": "[Klutch] Feature: Trainer Task Creation",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/90",
           "createdAt": "2026-12-18T08:41:43Z",
@@ -1173,10 +1326,12 @@
         },
         {
           "title": "[Klutch] Feature: Manager My Tasks",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/91",
           "createdAt": "2026-12-18T08:43:31Z",
@@ -1186,10 +1341,12 @@
         },
         {
           "title": "[Klutch] Feature: Events and Announcements",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/92",
           "createdAt": "2026-12-18T08:46:31Z",
@@ -1199,10 +1356,12 @@
         },
         {
           "title": "[Klutch] Feature: Training Module Review",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/93",
           "createdAt": "2026-12-18T09:12:28Z",
@@ -1212,10 +1371,12 @@
         },
         {
           "title": "[Klutch] Feature: Team Sessions and Attendance View",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/94",
           "createdAt": "2026-12-18T09:16:24Z",
@@ -1225,10 +1386,12 @@
         },
         {
           "title": "[Klutch] Feature: Client Records and Assessment View",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/95",
           "createdAt": "2026-12-18T09:18:54Z",
@@ -1238,110 +1401,15 @@
         },
         {
           "title": "[Klutch] Feature: Physiotherapy Bookings View",
-          "status": "Backlog",
+          "status": "QA review",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Santhakumar082"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/96",
           "createdAt": "2026-12-18T10:56:58Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Staff Profile and Availability View",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/97",
-          "createdAt": "2026-12-18T10:58:22Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Staff Resignation Handling",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/98",
-          "createdAt": "2026-12-18T10:59:30Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Service & Requests Section Displays Website Enquiries Content Instead of Relevant Data",
-          "status": "To Do",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/99",
-          "createdAt": "2026-12-18T11:16:32Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Feedback and Complaint Replies",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/100",
-          "createdAt": "2026-12-18T11:28:11Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Renewal Reminder",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/101",
-          "createdAt": "2026-12-18T11:29:41Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Manager Role] Clients & Subscribers table layout is not responsive across different browser window sizes.",
-          "status": "To Do",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/102",
-          "createdAt": "2026-12-18T11:34:34Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
-          "status": "To Do",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/114",
-          "createdAt": "2026-12-21T07:35:55Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -1350,9 +1418,9 @@
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 12,
+        "inProgress": 19,
         "todo": 0,
-        "backlog": 82,
+        "backlog": 51,
         "production": 0
       }
     },
@@ -1764,13 +1832,28 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/61",
+          "createdAt": "2026-12-22T07:28:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
-        "total": 27,
+        "total": 28,
         "done": 0,
         "inProgress": 0,
-        "todo": 0,
+        "todo": 1,
         "backlog": 0,
         "production": 0
       }
@@ -1854,7 +1937,7 @@
         },
         {
           "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -2063,6 +2146,21 @@
           "endDate": ""
         },
         {
+          "title": "Duplicate Clear options are displayed in the Date Range filter, and clicking Clear closes the calendar in Scheduled Interviews under Admin and Recruiter roles.",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "nithisha-01"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/28",
+          "createdAt": "2026-12-16T05:12:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Page loading error occurs while editing an email template in Organisation Settings under the Organisation Admin role.",
           "status": "In Progress",
           "priority": "",
@@ -2073,21 +2171,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/27",
           "createdAt": "2026-12-14T07:10:57Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Duplicate Clear options are displayed in the Date Range filter, and clicking Clear closes the calendar in Scheduled Interviews under Admin and Recruiter roles.",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "nithisha-01"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-backend/issues/28",
-          "createdAt": "2026-12-16T05:12:44Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -2111,8 +2194,8 @@
       "stats": {
         "total": 21,
         "done": 0,
-        "inProgress": 3,
-        "todo": 2,
+        "inProgress": 5,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -10806,23 +10889,68 @@
       "title": "Worklogix",
       "items": [
         {
-          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
-          "status": "In Progress",
+          "title": "US-02: Develop Payslip in Payroll module",
+          "status": "Todo",
           "priority": "",
           "size": "",
           "assignees": [
             "Afreen-0411"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
-          "createdAt": "2026-12-11T04:52:24Z",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/300",
+          "createdAt": "2026-12-09T10:30:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/304",
+          "createdAt": "2026-12-10T12:03:35Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/303",
+          "createdAt": "2026-12-10T11:46:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/308",
+          "createdAt": "2026-12-11T06:56:10Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
         },
         {
           "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
-          "status": "In Progress",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
@@ -10836,16 +10964,16 @@
           "endDate": ""
         },
         {
-          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
-          "status": "In Progress",
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
+          "status": "Dev",
           "priority": "",
           "size": "",
           "assignees": [
             "Afreen-0411"
           ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/308",
-          "createdAt": "2026-12-11T06:56:10Z",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
+          "createdAt": "2026-12-11T04:52:24Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -10877,61 +11005,16 @@
           "endDate": ""
         },
         {
-          "title": "US-02: Develop Payslip in Payroll module",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Glad-Andrew"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/300",
-          "createdAt": "2026-12-09T10:30:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Glad-Andrew"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/304",
-          "createdAt": "2026-12-10T12:03:35Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
           "status": "Sprint Backlog",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "inbarasuv"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/641",
           "createdAt": "2026-12-10T12:32:00Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Glad-Andrew"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/303",
-          "createdAt": "2026-12-10T11:46:06Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -10942,11 +11025,26 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "inbarasuv"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/640",
           "createdAt": "2026-12-10T11:59:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-02: Develop Payslip in Payroll Module",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/631",
+          "createdAt": "2026-12-09T11:59:10Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -10960,21 +11058,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/642",
           "createdAt": "2026-12-10T12:50:54Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-01: Implement Run Payroll in Payroll module",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/643",
-          "createdAt": "2026-12-11T04:33:08Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -12282,7 +12365,7 @@
         "total": 100,
         "done": 0,
         "inProgress": 3,
-        "todo": 2,
+        "todo": 4,
         "backlog": 0,
         "production": 0
       }
@@ -12499,6 +12582,7 @@
     {
       "login": "Santhakumar082",
       "projects": [
+        "Klutch",
         "API Dashboard",
         "My Medical Help Admin Panel",
         "My Medical Help",
@@ -12508,6 +12592,198 @@
         "Acadamiq AI"
       ],
       "tasks": [
+        {
+          "project": "Klutch",
+          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Phone Number Validation Error Is Not Clearly Displayed When the Phone Number Is Not in the Required Country Format",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Attendance Log Records Are Not Filtered Based on the Selected Shift",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Dropdown Fields Display Default HTML Styling Instead of the Application UI Design",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Audit Trail",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Sign In and Password",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Check-in",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Team Dashboard",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Enquiry Follow-up and Visit Booking",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Visit Outcome",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Client One-on-One",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: First Trainer Assignment",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Training Module Review",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Onboarding Questionnaire Management",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Client Assessment View",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Final Report Review",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Renewal Decision",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Plan Cancellation Request",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Client Data Requests",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Shift Roster",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Trainer Leave Management",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Trainer Leave Decision",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Covering Trainer Assignment",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Trainer Task Creation",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager My Tasks",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Events and Announcements",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Training Module Review",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Team Sessions and Attendance View",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Client Records and Assessment View",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Physiotherapy Bookings View",
+          "status": "QA review",
+          "priority": ""
+        },
         {
           "project": "API Dashboard",
           "title": "Incorrect Error Message Displayed When Logging in with Unregistered Email",
@@ -14555,9 +14831,9 @@
           "priority": ""
         }
       ],
-      "total": 341,
+      "total": 373,
       "done": 83,
-      "inProgress": 57,
+      "inProgress": 62,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -14568,11 +14844,42 @@
     {
       "login": "Anisha-cw",
       "projects": [
+        "Klutch",
         "NexHir",
         "My Medical Help",
         "Worklogix"
       ],
       "tasks": [
+        {
+          "project": "Klutch",
+          "title": "UI Alignment Issues Across All Roles and Modules",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Admin Role] \"Location Unavailable\" Text Overlaps with Check-in and Check-out Times in Staff Sub-module",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Mobile Number field accepts fewer or more than 10 digits while creating a staff member.",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Mandatory fields are not marked with an asterisk (*) ",
+          "status": "Dev",
+          "priority": ""
+        },
         {
           "project": "NexHir",
           "title": "[Recruiter Role] Candidate name is not extracted automatically from the uploaded resume in the Campaigns module.",
@@ -15108,9 +15415,9 @@
           "priority": "P0"
         }
       ],
-      "total": 89,
+      "total": 94,
       "done": 0,
-      "inProgress": 0,
+      "inProgress": 5,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -15598,27 +15905,9 @@
           "priority": ""
         },
         {
-          "project": "Klutch",
-          "title": "Service & Requests Section Displays Website Enquiries Content Instead of Relevant Data",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Manager Role] Clients & Subscribers table layout is not responsive across different browser window sizes.",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
           "project": "NexHir",
           "title": "[Recruiter Role] Incorrect screening call status is displayed in the Campaign Call History.",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         },
         {
@@ -15629,14 +15918,14 @@
         },
         {
           "project": "NexHir",
-          "title": "Page loading error occurs while editing an email template in Organisation Settings under the Organisation Admin role.",
+          "title": "Duplicate Clear options are displayed in the Date Range filter, and clicking Clear closes the calendar in Scheduled Interviews under Admin and Recruiter roles.",
           "status": "In Progress",
           "priority": ""
         },
         {
           "project": "NexHir",
-          "title": "Duplicate Clear options are displayed in the Date Range filter, and clicking Clear closes the calendar in Scheduled Interviews under Admin and Recruiter roles.",
-          "status": "Todo",
+          "title": "Page loading error occurs while editing an email template in Organisation Settings under the Organisation Admin role.",
+          "status": "In Progress",
           "priority": ""
         },
         {
@@ -15676,13 +15965,13 @@
           "priority": ""
         }
       ],
-      "total": 15,
+      "total": 12,
       "done": 0,
-      "inProgress": 3,
+      "inProgress": 5,
       "commits": 33,
-      "prs": 43,
-      "prsMerged": 43,
-      "prReviews": 19,
+      "prs": 52,
+      "prsMerged": 52,
+      "prReviews": 23,
       "additions": 0,
       "deletions": 0
     },
@@ -15692,25 +15981,18 @@
         "Klutch",
         "Edubot University",
         "Edubot_V3",
-        "SabAi Bible App",
-        "Worklogix"
+        "SabAi Bible App"
       ],
       "tasks": [
         {
           "project": "Klutch",
-          "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "title": "Intermittent Error Message Displayed After a Few Minutes of Application Usage",
           "status": "In progress",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "Phone Number Validation Error Is Not Clearly Displayed When the Phone Number Is Not in the Required Country Format",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Attendance Log Records Are Not Filtered Based on the Selected Shift",
+          "title": "Deleted Staff Details Display Incorrect Information Under Former Staff",
           "status": "In progress",
           "priority": ""
         },
@@ -15722,14 +16004,20 @@
         },
         {
           "project": "Klutch",
-          "title": "Mobile Number field accepts fewer or more than 10 digits while creating a staff member.",
+          "title": "Deleted Staff Status Incorrectly Displayed as Inactive Instead of Deleted",
           "status": "In progress",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "Mandatory fields are not marked with an asterisk (*) ",
+          "title": "All Departments Dropdown Is Incorrectly Displayed in the Designation Section",
           "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Login – 502 Bad Gateway Error When Logging In Using Mobile Number OTP",
+          "status": "To Do",
           "priority": ""
         },
         {
@@ -15827,26 +16115,14 @@
           "title": "Generated Quiz Is Displayed Below the Select Scripture Section Instead of in a Dialog",
           "status": "Backlog",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": ""
         }
       ],
-      "total": 24,
+      "total": 22,
       "done": 2,
-      "inProgress": 15,
+      "inProgress": 14,
       "commits": 0,
-      "prs": 19,
-      "prsMerged": 19,
+      "prs": 21,
+      "prsMerged": 21,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -15856,8 +16132,7 @@
       "projects": [
         "Edubot University",
         "Edubot_V3",
-        "Edubot_CPLC",
-        "Worklogix"
+        "Edubot_CPLC"
       ],
       "tasks": [
         {
@@ -15985,33 +16260,15 @@
           "title": "Expired Tasks Are Displayed on the Mentor Dashboard Instead of Only Pending Tasks",
           "status": "To Do",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-02: Develop Payslip in Payroll module",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Sprint Backlog",
-          "priority": ""
         }
       ],
-      "total": 24,
+      "total": 21,
       "done": 4,
       "inProgress": 9,
       "commits": 0,
       "prs": 27,
       "prsMerged": 27,
-      "prReviews": 3,
+      "prReviews": 4,
       "additions": 0,
       "deletions": 0
     },
@@ -16223,48 +16480,32 @@
       "deletions": 43
     },
     {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Edubot University"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Dev",
-          "priority": ""
-        }
-      ],
-      "total": 3,
-      "done": 0,
-      "inProgress": 3,
-      "commits": 8,
-      "prs": 13,
-      "prsMerged": 13,
-      "prReviews": 0,
-      "additions": 2089,
-      "deletions": 915
-    },
-    {
       "login": "inbarasuv",
       "projects": [
+        "Klutch",
         "Edubot_V3",
         "SabAi Bible App",
         "Worklogix"
       ],
       "tasks": [
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Account Management",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Create Account",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Edit, Deactivate and Delete Account",
+          "status": "Backlog",
+          "priority": ""
+        },
         {
           "project": "Edubot_V3",
           "title": "Implement EduBot logo video across the EduBot v3 app",
@@ -16309,12 +16550,24 @@
         },
         {
           "project": "Worklogix",
-          "title": "US-01: Implement Run Payroll in Payroll module",
-          "status": "Todo",
+          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-02: Develop Payslip in Payroll Module",
+          "status": "Sprint Backlog",
           "priority": ""
         }
       ],
-      "total": 8,
+      "total": 13,
       "done": 0,
       "inProgress": 0,
       "commits": 1,
@@ -16323,6 +16576,41 @@
       "prReviews": 0,
       "additions": 2938,
       "deletions": 1
+    },
+    {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot University"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Dev",
+          "priority": ""
+        }
+      ],
+      "total": 3,
+      "done": 0,
+      "inProgress": 3,
+      "commits": 8,
+      "prs": 13,
+      "prsMerged": 13,
+      "prReviews": 0,
+      "additions": 2089,
+      "deletions": 915
     },
     {
       "login": "manju-209",
@@ -16375,23 +16663,64 @@
       "deletions": 54
     },
     {
+      "login": "Afreen-0411",
+      "projects": [
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Worklogix",
+          "title": "US-02: Develop Payslip in Payroll module",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
+          "status": "Dev",
+          "priority": ""
+        }
+      ],
+      "total": 6,
+      "done": 0,
+      "inProgress": 3,
+      "commits": 0,
+      "prs": 1,
+      "prsMerged": 1,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
       "login": "sarancodework",
       "projects": [
         "Klutch"
       ],
       "tasks": [
-        {
-          "project": "Klutch",
-          "title": "Deleted Staff Details Display Incorrect Information Under Former Staff",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Deleted Staff Status Incorrectly Displayed as Inactive Instead of Deleted",
-          "status": "In progress",
-          "priority": ""
-        },
         {
           "project": "Klutch",
           "title": "Uploaded Documents Still Displayed for Deleted Staff Accounts",
@@ -16409,17 +16738,11 @@
           "title": "Walk-In Enquiry Sign-Up Link Displays Invalid or Expired Registration Message (API 422)",
           "status": "In progress",
           "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Login – 502 Bad Gateway Error When Logging In Using Mobile Number OTP",
-          "status": "To Do",
-          "priority": ""
         }
       ],
-      "total": 6,
+      "total": 3,
       "done": 0,
-      "inProgress": 5,
+      "inProgress": 3,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -16463,35 +16786,29 @@
       "deletions": 0
     },
     {
-      "login": "Afreen-0411",
+      "login": "Dharik Ajees",
       "projects": [
-        "Worklogix"
+        "API Dashboard"
       ],
       "tasks": [
         {
-          "project": "Worklogix",
-          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
-          "status": "In Progress",
+          "project": "API Dashboard",
+          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "status": "In Dev",
           "priority": ""
         },
         {
-          "project": "Worklogix",
-          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
-          "status": "In Progress",
+          "project": "API Dashboard",
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
+          "status": "Todo",
           "priority": ""
         }
       ],
-      "total": 3,
+      "total": 2,
       "done": 0,
-      "inProgress": 3,
+      "inProgress": 0,
       "commits": 0,
-      "prs": 1,
+      "prs": 0,
       "prsMerged": 0,
       "prReviews": 0,
       "additions": 0,
@@ -16534,8 +16851,8 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 4,
-      "prsMerged": 4,
+      "prs": 5,
+      "prsMerged": 5,
       "prReviews": 7,
       "additions": 0,
       "deletions": 0
@@ -16548,33 +16865,10 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 7,
-      "prsMerged": 7,
+      "prs": 13,
+      "prsMerged": 13,
       "prReviews": 0,
       "additions": 963,
-      "deletions": 0
-    },
-    {
-      "login": "Dharik Ajees",
-      "projects": [
-        "API Dashboard"
-      ],
-      "tasks": [
-        {
-          "project": "API Dashboard",
-          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
-          "status": "In Dev",
-          "priority": ""
-        }
-      ],
-      "total": 1,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
       "deletions": 0
     }
   ]

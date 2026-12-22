@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21T10:59:51+00:00",
+    "generatedAt": "2026-12-22T10:36:51+00:00",
     "source": "greythr-reporting-hierarchy+graph-fallback",
-    "graphFallbackResolved": 18,
+    "graphFallbackResolved": 19,
     "totalEmployees": 115,
     "managerCount": 16,
     "matchedWithManager": 100
@@ -25,20 +25,6 @@
       "band": "Excellent"
     },
     {
-      "id": "CWINE152",
-      "name": "Santhakumar H B",
-      "team": "QA / Testing",
-      "designation": "Jr. Quality Analyst",
-      "teamsId": "e926ee64-aae1-4359-bfc8-d90ce96762f2",
-      "managerId": "CWINE001",
-      "managerName": "Christina Arulraj",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 89.3,
-      "band": "Good"
-    },
-    {
       "id": "CWINE162",
       "name": "Glady Andrew P",
       "team": "Development",
@@ -53,21 +39,17 @@
       "band": "Good"
     },
     {
-      "id": "CWINE140",
-      "name": "Iftikhaar Ali S D",
-      "team": "Project Management",
-      "designation": "Jr. Project Manager",
-      "teamsId": "85d8a2e2-67a6-4347-8a6a-510d58efb711",
+      "id": "CWINE152",
+      "name": "Santhakumar H B",
+      "team": "QA / Testing",
+      "designation": "Jr. Quality Analyst",
+      "teamsId": "e926ee64-aae1-4359-bfc8-d90ce96762f2",
       "managerId": "CWINE001",
       "managerName": "Christina Arulraj",
-      "directReports": [
-        "CWINE182",
-        "CWINE187",
-        "CWINI281"
-      ],
-      "directReportCount": 3,
-      "isManager": true,
-      "kpi": 87.4,
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 86.9,
       "band": "Good"
     },
     {
@@ -84,7 +66,7 @@
       ],
       "directReportCount": 2,
       "isManager": true,
-      "kpi": 84.5,
+      "kpi": 85.5,
       "band": "Good"
     },
     {
@@ -100,21 +82,26 @@
       ],
       "directReportCount": 1,
       "isManager": true,
-      "kpi": 83.2,
+      "kpi": 84.4,
       "band": "Good"
     },
     {
-      "id": "CWINI235",
-      "name": "Kalvin Antony",
-      "team": "Business Development",
-      "designation": "Business Development Trainee",
-      "teamsId": "",
-      "managerId": "CWINE123",
-      "managerName": "Trinita Rex Anto",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 80.0,
+      "id": "CWINE140",
+      "name": "Iftikhaar Ali S D",
+      "team": "Project Management",
+      "designation": "Jr. Project Manager",
+      "teamsId": "85d8a2e2-67a6-4347-8a6a-510d58efb711",
+      "managerId": "CWINE001",
+      "managerName": "Christina Arulraj",
+      "directReports": [
+        "CWINE182",
+        "CWINE187",
+        "CWINI281",
+        "CWINI287"
+      ],
+      "directReportCount": 4,
+      "isManager": true,
+      "kpi": 84.0,
       "band": "Good"
     },
     {
@@ -128,7 +115,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 78.7,
+      "kpi": 78.8,
       "band": "Average"
     },
     {
@@ -142,21 +129,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 77.8,
-      "band": "Average"
-    },
-    {
-      "id": "CWINE178",
-      "name": "VIJAYRAJ A",
-      "team": "AI Team",
-      "designation": "Jr. AI Engineer",
-      "teamsId": "816004b4-8cf4-4dcf-b588-3d6e7a6b827f",
-      "managerId": "CWINE011",
-      "managerName": "Saran Menon P",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 77.7,
+      "kpi": 77.9,
       "band": "Average"
     },
     {
@@ -170,7 +143,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 77.2,
+      "kpi": 77.8,
       "band": "Average"
     },
     {
@@ -186,7 +159,7 @@
       ],
       "directReportCount": 1,
       "isManager": true,
-      "kpi": 77.1,
+      "kpi": 77.5,
       "band": "Average"
     },
     {
@@ -200,35 +173,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 76.8,
-      "band": "Average"
-    },
-    {
-      "id": "CWINE027",
-      "name": "Lakshana L",
-      "team": "Development",
-      "designation": "Jr. Software Developer",
-      "teamsId": "cf485eec-fb0e-43e4-be64-83c2e751c274",
-      "managerId": "CWINE025",
-      "managerName": "Sainath M",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 76.6,
-      "band": "Average"
-    },
-    {
-      "id": "CWINE111",
-      "name": "Mogeswari T",
-      "team": "AI Team",
-      "designation": "Jr. AI Engineer",
-      "teamsId": "67ce3009-4195-479f-8160-1190c9d44469",
-      "managerId": "CWINE084",
-      "managerName": "Prasanth Pradeep Kumar",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 76.3,
+      "kpi": 77.2,
       "band": "Average"
     },
     {
@@ -242,7 +187,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 76.0,
+      "kpi": 76.3,
       "band": "Average"
     },
     {
@@ -256,7 +201,21 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 76.0,
+      "kpi": 76.3,
+      "band": "Average"
+    },
+    {
+      "id": "CWINE111",
+      "name": "Mogeswari T",
+      "team": "AI Team",
+      "designation": "Jr. AI Engineer",
+      "teamsId": "67ce3009-4195-479f-8160-1190c9d44469",
+      "managerId": "CWINE084",
+      "managerName": "Prasanth Pradeep Kumar",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 75.3,
       "band": "Average"
     },
     {
@@ -270,7 +229,21 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 74.2,
+      "kpi": 74.0,
+      "band": "Average"
+    },
+    {
+      "id": "CWINE178",
+      "name": "VIJAYRAJ A",
+      "team": "AI Team",
+      "designation": "Jr. AI Engineer",
+      "teamsId": "816004b4-8cf4-4dcf-b588-3d6e7a6b827f",
+      "managerId": "CWINE011",
+      "managerName": "Saran Menon P",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 73.6,
       "band": "Average"
     },
     {
@@ -284,7 +257,21 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 73.6,
+      "kpi": 73.1,
+      "band": "Average"
+    },
+    {
+      "id": "CWINE027",
+      "name": "Lakshana L",
+      "team": "Development",
+      "designation": "Jr. Software Developer",
+      "teamsId": "cf485eec-fb0e-43e4-be64-83c2e751c274",
+      "managerId": "CWINE025",
+      "managerName": "Sainath M",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 72.8,
       "band": "Average"
     },
     {
@@ -298,7 +285,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 71.9,
+      "kpi": 72.5,
       "band": "Average"
     },
     {
@@ -312,8 +299,27 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 71.2,
+      "kpi": 71.5,
       "band": "Average"
+    },
+    {
+      "id": "CWINE004",
+      "name": "Vinoth Xavier",
+      "team": "QA / Testing",
+      "designation": "QA Lead",
+      "teamsId": "7247aa48-5a2a-42e8-bd5e-02ea736ada1a",
+      "managerId": "CWINE053",
+      "managerName": "Senthil Kumar LT",
+      "directReports": [
+        "CWINI277",
+        "CWINI268",
+        "CWINI186",
+        "CWINI314"
+      ],
+      "directReportCount": 4,
+      "isManager": true,
+      "kpi": 67.4,
+      "band": "Needs Improvement"
     },
     {
       "id": "CWINE084",
@@ -330,39 +336,20 @@
         "CWINE111",
         "CWINE126",
         "CWINE164",
-        "CWINI296",
-        "CWINI304",
-        "CWINI289",
-        "CWINI294",
-        "CWINI285",
         "CWINI301",
+        "CWINI294",
+        "CWINI304",
         "CWINI292",
+        "CWINI285",
         "CWINI293",
+        "CWINI296",
         "CWINI295",
+        "CWINI289",
         "CWINI297"
       ],
       "directReportCount": 16,
       "isManager": true,
-      "kpi": 66.8,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE004",
-      "name": "Vinoth Xavier",
-      "team": "QA / Testing",
-      "designation": "QA Lead",
-      "teamsId": "7247aa48-5a2a-42e8-bd5e-02ea736ada1a",
-      "managerId": "CWINE053",
-      "managerName": "Senthil Kumar LT",
-      "directReports": [
-        "CWINI314",
-        "CWINI277",
-        "CWINI268",
-        "CWINI186"
-      ],
-      "directReportCount": 4,
-      "isManager": true,
-      "kpi": 66.8,
+      "kpi": 67.0,
       "band": "Needs Improvement"
     },
     {
@@ -376,7 +363,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 65.9,
+      "kpi": 66.6,
       "band": "Needs Improvement"
     },
     {
@@ -390,7 +377,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 64.0,
+      "kpi": 65.0,
       "band": "Needs Improvement"
     },
     {
@@ -404,21 +391,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 64.0,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE134",
-      "name": "Shriram S",
-      "team": "Software Development",
-      "designation": "Full Stack Developer",
-      "teamsId": "356a64ae-881d-4a97-918f-7d21ebc6a6c2",
-      "managerId": "CWINE025",
-      "managerName": "Sainath M",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 63.6,
+      "kpi": 64.9,
       "band": "Needs Improvement"
     },
     {
@@ -434,17 +407,17 @@
       ],
       "directReportCount": 1,
       "isManager": true,
-      "kpi": 61.9,
+      "kpi": 62.2,
       "band": "Needs Improvement"
     },
     {
-      "id": "CWINE141",
-      "name": "Karthikeyan Balakrishnan",
-      "team": "CPLC",
-      "designation": "Business Development Manager",
-      "teamsId": "46bdde5f-67d8-4fda-9310-d3ec2485779e",
-      "managerId": "CWINE014",
-      "managerName": "Neaven Christopher",
+      "id": "CWINE105",
+      "name": "Priscilla Gragoria E",
+      "team": "AI Team",
+      "designation": "Jr. AI Engineer",
+      "teamsId": "9190754c-ad6f-4758-b9ca-fc6ad46f489f",
+      "managerId": "CWINE084",
+      "managerName": "Prasanth Pradeep Kumar",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
@@ -466,31 +439,45 @@
       "band": "Needs Improvement"
     },
     {
-      "id": "CWINE105",
-      "name": "Priscilla Gragoria E",
-      "team": "AI Team",
-      "designation": "Jr. AI Engineer",
-      "teamsId": "9190754c-ad6f-4758-b9ca-fc6ad46f489f",
-      "managerId": "CWINE084",
-      "managerName": "Prasanth Pradeep Kumar",
+      "id": "CWINE141",
+      "name": "Karthikeyan Balakrishnan",
+      "team": "CPLC",
+      "designation": "Business Development Manager",
+      "teamsId": "46bdde5f-67d8-4fda-9310-d3ec2485779e",
+      "managerId": "CWINE014",
+      "managerName": "Neaven Christopher",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 61.6,
+      "band": "Needs Improvement"
+    },
+    {
+      "id": "CWINE029",
+      "name": "Xavier Arul Nelson",
+      "team": "Development",
+      "designation": "Jr. Software Developer",
+      "teamsId": "e9be3460-fd52-4c78-9a02-3f767054db8b",
+      "managerId": "CWINE001",
+      "managerName": "Christina Arulraj",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 61.4,
+      "band": "Needs Improvement"
+    },
+    {
+      "id": "CWINE090",
+      "name": "Mahesh Mohan Haval",
+      "team": "Development",
+      "designation": "Senior Technical Lead Consultant",
+      "teamsId": "b48c811b-9174-41ff-8abe-c56885740dd2",
+      "managerId": "CWINE053",
+      "managerName": "Senthil Kumar LT",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
       "kpi": 61.3,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE139",
-      "name": "Salil Kumar Das",
-      "team": "Software Development",
-      "designation": "Full Stack Developer",
-      "teamsId": "0299dae2-7477-472d-9bfc-4b9ea2e0c2a8",
-      "managerId": "CWINE025",
-      "managerName": "Sainath M",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 61.0,
       "band": "Needs Improvement"
     },
     {
@@ -504,7 +491,35 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 60.7,
+      "kpi": 61.2,
+      "band": "Needs Improvement"
+    },
+    {
+      "id": "CWINE139",
+      "name": "Salil Kumar Das",
+      "team": "Software Development",
+      "designation": "Full Stack Developer",
+      "teamsId": "0299dae2-7477-472d-9bfc-4b9ea2e0c2a8",
+      "managerId": "CWINE025",
+      "managerName": "Sainath M",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 61.1,
+      "band": "Needs Improvement"
+    },
+    {
+      "id": "CWINE134",
+      "name": "Shriram S",
+      "team": "Software Development",
+      "designation": "Full Stack Developer",
+      "teamsId": "356a64ae-881d-4a97-918f-7d21ebc6a6c2",
+      "managerId": "CWINE025",
+      "managerName": "Sainath M",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 60.1,
       "band": "Needs Improvement"
     },
     {
@@ -515,20 +530,6 @@
       "teamsId": "d1ef117b-bf4d-4cce-8ee0-6b56f7381c71",
       "managerId": "CWINE123",
       "managerName": "Trinita Rex Anto",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 60.0,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE029",
-      "name": "Xavier Arul Nelson",
-      "team": "Development",
-      "designation": "Jr. Software Developer",
-      "teamsId": "e9be3460-fd52-4c78-9a02-3f767054db8b",
-      "managerId": "CWINE001",
-      "managerName": "Christina Arulraj",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
@@ -569,20 +570,6 @@
       "team": "Quality & Testing",
       "designation": "Lead Quality Analyst",
       "teamsId": "ab6d5d08-ffbd-42d7-b2f8-9b132c199ac1",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 60.0,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE047",
-      "name": "Meenakshi Sharma",
-      "team": "Quality & Testing",
-      "designation": "Lead Quality Analyst",
-      "teamsId": "bd218d52-a624-40ea-9fda-121479d920fe",
       "managerId": "CWINE048",
       "managerName": "Archana Arun",
       "directReports": [],
@@ -662,20 +649,6 @@
       "band": "Needs Improvement"
     },
     {
-      "id": "CWINE090",
-      "name": "Mahesh Mohan Haval",
-      "team": "Development",
-      "designation": "Senior Technical Lead Consultant",
-      "teamsId": "b48c811b-9174-41ff-8abe-c56885740dd2",
-      "managerId": "CWINE053",
-      "managerName": "Senthil Kumar LT",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 60.0,
-      "band": "Needs Improvement"
-    },
-    {
       "id": "CWINE077",
       "name": "Hema Sudhakar",
       "team": "Quality & Testing",
@@ -704,34 +677,6 @@
       "band": "Needs Improvement"
     },
     {
-      "id": "CWINE098",
-      "name": "Sahadeo Pandit Bhogil",
-      "team": "Software Development",
-      "designation": "Technical Lead Consultant",
-      "teamsId": "0c6e41d9-2227-4a78-b4e0-399aa3cc24cc",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 60.0,
-      "band": "Needs Improvement"
-    },
-    {
-      "id": "CWINE186",
-      "name": "Bala Prasanna R",
-      "team": "Digital Marketing",
-      "designation": "Junior Digital Marketing Executive",
-      "teamsId": "6b425851-8663-438f-8963-fabb870bd159",
-      "managerId": "CWINE020",
-      "managerName": "Felista Johnbritto",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 59.1,
-      "band": "Critical"
-    },
-    {
       "id": "CWINE011",
       "name": "Saran Menon P",
       "team": "Development",
@@ -746,7 +691,21 @@
       ],
       "directReportCount": 3,
       "isManager": true,
-      "kpi": 58.3,
+      "kpi": 59.1,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE186",
+      "name": "Bala Prasanna R",
+      "team": "Digital Marketing",
+      "designation": "Junior Digital Marketing Executive",
+      "teamsId": "6b425851-8663-438f-8963-fabb870bd159",
+      "managerId": "CWINE020",
+      "managerName": "Felista Johnbritto",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 58.8,
       "band": "Critical"
     },
     {
@@ -760,7 +719,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 58.2,
+      "kpi": 58.7,
       "band": "Critical"
     },
     {
@@ -774,7 +733,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 58.1,
+      "kpi": 58.4,
       "band": "Critical"
     },
     {
@@ -788,21 +747,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 58.1,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE164",
-      "name": "Anisha Genushma G S",
-      "team": "AI Team",
-      "designation": "Jr. AI Engineer",
-      "teamsId": "d8e5b77c-6ced-4df9-aba6-3a1d580e241d",
-      "managerId": "CWINE084",
-      "managerName": "Prasanth Pradeep Kumar",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 57.4,
+      "kpi": 58.4,
       "band": "Critical"
     },
     {
@@ -816,7 +761,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 56.0,
+      "kpi": 56.3,
       "band": "Critical"
     },
     {
@@ -830,7 +775,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 56.0,
+      "kpi": 56.3,
       "band": "Critical"
     },
     {
@@ -844,7 +789,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 56.0,
+      "kpi": 56.3,
       "band": "Critical"
     },
     {
@@ -855,6 +800,48 @@
       "teamsId": "d8953a69-8f54-4f49-ae33-726a7303a0a3",
       "managerId": "CWINE053",
       "managerName": "Senthil Kumar LT",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 56.3,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE047",
+      "name": "Meenakshi Sharma",
+      "team": "Quality & Testing",
+      "designation": "Lead Quality Analyst",
+      "teamsId": "bd218d52-a624-40ea-9fda-121479d920fe",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 56.0,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE061",
+      "name": "Mallikarjuna B S",
+      "team": "Development",
+      "designation": "Senior Technical Lead Consultant",
+      "teamsId": "b138e050-01b0-4a1e-9988-3b74379280a2",
+      "managerId": "CWINE053",
+      "managerName": "Senthil Kumar LT",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 56.0,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE098",
+      "name": "Sahadeo Pandit Bhogil",
+      "team": "Software Development",
+      "designation": "Technical Lead Consultant",
+      "teamsId": "0c6e41d9-2227-4a78-b4e0-399aa3cc24cc",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
@@ -872,7 +859,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 54.6,
+      "kpi": 55.2,
       "band": "Critical"
     },
     {
@@ -886,7 +873,21 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 54.0,
+      "kpi": 54.4,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE164",
+      "name": "Anisha Genushma G S",
+      "team": "AI Team",
+      "designation": "Jr. AI Engineer",
+      "teamsId": "d8e5b77c-6ced-4df9-aba6-3a1d580e241d",
+      "managerId": "CWINE084",
+      "managerName": "Prasanth Pradeep Kumar",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 54.3,
       "band": "Critical"
     },
     {
@@ -902,7 +903,7 @@
       ],
       "directReportCount": 1,
       "isManager": true,
-      "kpi": 53.1,
+      "kpi": 53.4,
       "band": "Critical"
     },
     {
@@ -916,7 +917,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 52.0,
+      "kpi": 52.5,
       "band": "Critical"
     },
     {
@@ -930,7 +931,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 52.0,
+      "kpi": 52.5,
       "band": "Critical"
     },
     {
@@ -941,6 +942,48 @@
       "teamsId": "43d71a99-a7af-489d-9a5e-e0bed2316adf",
       "managerId": "CWINE048",
       "managerName": "Archana Arun",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 52.5,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINIE173",
+      "name": "Emmanuel Robert",
+      "team": "Business Development",
+      "designation": "Business Development Manager",
+      "teamsId": "7f358a6a-fc04-4576-a75c-1859b717cad2",
+      "managerId": "",
+      "managerName": "",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 52.1,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE168",
+      "name": "Karan Kumar M",
+      "team": "Marketing",
+      "designation": "Jr. Marketing Executive",
+      "teamsId": "db8b4db5-b57b-4306-be12-4da7293f4e25",
+      "managerId": "CWINE123",
+      "managerName": "Trinita Rex Anto",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 52.1,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE040",
+      "name": "Sathiyamoorthy R",
+      "team": "Software Development",
+      "designation": "Senior API Developer",
+      "teamsId": "221f9fa6-68b6-492c-a4ea-0a40bb994450",
+      "managerId": "CWINE053",
+      "managerName": "Senthil Kumar LT",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
@@ -962,31 +1005,17 @@
       "band": "Critical"
     },
     {
-      "id": "CWINIE173",
-      "name": "Emmanuel Robert",
-      "team": "Business Development",
-      "designation": "Business Development Manager",
-      "teamsId": "e3307e92-cb4f-4372-bce5-31d0f73d50bd",
-      "managerId": "",
-      "managerName": "",
+      "id": "CWINE007",
+      "name": "Cynthiya J",
+      "team": "Quality & Testing",
+      "designation": "Quality Analyst",
+      "teamsId": "f86da084-9749-4c32-8106-3966e377a28c",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 51.8,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE168",
-      "name": "Karan Kumar M",
-      "team": "Marketing",
-      "designation": "Jr. Marketing Executive",
-      "teamsId": "db8b4db5-b57b-4306-be12-4da7293f4e25",
-      "managerId": "CWINE123",
-      "managerName": "Trinita Rex Anto",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 51.8,
+      "kpi": 48.7,
       "band": "Critical"
     },
     {
@@ -1012,49 +1041,7 @@
       ],
       "directReportCount": 11,
       "isManager": true,
-      "kpi": 51.3,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE007",
-      "name": "Cynthiya J",
-      "team": "Quality & Testing",
-      "designation": "Quality Analyst",
-      "teamsId": "f86da084-9749-4c32-8106-3966e377a28c",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 48.0,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE061",
-      "name": "Mallikarjuna B S",
-      "team": "Development",
-      "designation": "Senior Technical Lead Consultant",
-      "teamsId": "b138e050-01b0-4a1e-9988-3b74379280a2",
-      "managerId": "CWINE053",
-      "managerName": "Senthil Kumar LT",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 47.2,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE055",
-      "name": "Aparna Prasannakumar",
-      "team": "Software Development",
-      "designation": "Senior Project Manager",
-      "teamsId": "d4960a1b-256c-48a9-b7f1-85d6d4a59b90",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 44.0,
+      "kpi": 48.3,
       "band": "Critical"
     },
     {
@@ -1063,6 +1050,20 @@
       "team": "Development",
       "designation": "Technical Lead Consultant",
       "teamsId": "8ddde0de-c66e-4edb-9ba7-5dff3e3a247e",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 45.0,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE055",
+      "name": "Aparna Prasannakumar",
+      "team": "Software Development",
+      "designation": "Senior Project Manager",
+      "teamsId": "d4960a1b-256c-48a9-b7f1-85d6d4a59b90",
       "managerId": "CWINE048",
       "managerName": "Archana Arun",
       "directReports": [],
@@ -1082,21 +1083,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 43.9,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE041",
-      "name": "Manikandan V",
-      "team": "Software Development",
-      "designation": "Senior API Developer",
-      "teamsId": "e9b637c0-a1a8-4907-a3a3-986d1823c189",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 42.8,
+      "kpi": 42.2,
       "band": "Critical"
     },
     {
@@ -1124,21 +1111,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 38.2,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE033",
-      "name": "Ganugula Kishore Kumar",
-      "team": "Development",
-      "designation": "Technical Lead",
-      "teamsId": "2e65bbeb-4aab-4ba6-8ae2-b4203236944f",
-      "managerId": "CWINE048",
-      "managerName": "Archana Arun",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 37.5,
+      "kpi": 39.4,
       "band": "Critical"
     },
     {
@@ -1152,7 +1125,35 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 34.3,
+      "kpi": 38.8,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE033",
+      "name": "Ganugula Kishore Kumar",
+      "team": "Development",
+      "designation": "Technical Lead",
+      "teamsId": "2e65bbeb-4aab-4ba6-8ae2-b4203236944f",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 36.7,
+      "band": "Critical"
+    },
+    {
+      "id": "CWINE041",
+      "name": "Manikandan V",
+      "team": "Software Development",
+      "designation": "Senior API Developer",
+      "teamsId": "e9b637c0-a1a8-4907-a3a3-986d1823c189",
+      "managerId": "CWINE048",
+      "managerName": "Archana Arun",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": 35.3,
       "band": "Critical"
     },
     {
@@ -1166,21 +1167,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 32.0,
-      "band": "Critical"
-    },
-    {
-      "id": "CWINE040",
-      "name": "Sathiyamoorthy R",
-      "team": "Software Development",
-      "designation": "Senior API Developer",
-      "teamsId": "221f9fa6-68b6-492c-a4ea-0a40bb994450",
-      "managerId": "CWINE053",
-      "managerName": "Senthil Kumar LT",
-      "directReports": [],
-      "directReportCount": 0,
-      "isManager": false,
-      "kpi": 32.0,
+      "kpi": 33.7,
       "band": "Critical"
     },
     {
@@ -1194,7 +1181,7 @@
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
-      "kpi": 18.2,
+      "kpi": 18.9,
       "band": "Critical"
     },
     {
@@ -1394,13 +1381,27 @@
       "band": "Insufficient Data"
     },
     {
+      "id": "CWINI235",
+      "name": "Kalvin Antony",
+      "team": "Business Development",
+      "designation": "Business Development Trainee",
+      "teamsId": "",
+      "managerId": "",
+      "managerName": "",
+      "directReports": [],
+      "directReportCount": 0,
+      "isManager": false,
+      "kpi": null,
+      "band": "Insufficient Data"
+    },
+    {
       "id": "CWINI287",
       "name": "Annie Grace Emanuel Ilampirai",
       "team": "Project Management",
       "designation": "Project Manager Intern",
-      "teamsId": "",
-      "managerId": "",
-      "managerName": "",
+      "teamsId": "047dec88-e5d8-4d83-816a-2a42f6b5e432",
+      "managerId": "CWINE140",
+      "managerName": "Iftikhaar Ali S D",
       "directReports": [],
       "directReportCount": 0,
       "isManager": false,
@@ -1517,11 +1518,10 @@
         "CWINE172",
         "CWINE168",
         "CWINE179",
-        "CWINI235",
         "CWINI248",
         "CWINI255"
       ],
-      "directReportCount": 6,
+      "directReportCount": 5,
       "isManager": true,
       "kpi": null,
       "band": "Executive"
