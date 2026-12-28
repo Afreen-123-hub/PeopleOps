@@ -76,15 +76,17 @@ def _status(raw: str, has_swipe: bool) -> tuple[str, str]:
     return " / ".join(shown), tone
 
 
-def _work_mode(record: dict, employee: dict) -> str:
+def _work_mode(record: dict) -> str:
     if not record:
         return "—"
     if record.get("bi"):
-        location = str(record.get("door") or (employee.get("attendance") or {}).get("officeLocation") or "Office")
-    elif record.get("wi"):
+        location = str(record.get("door") or "Office")
+    elif "WFH" in str(record.get("s") or "").upper().split("/"):
         return "Work from Home"
+    elif record.get("wi"):
+        return "Location unconfirmed"
     else:
-        location = str((employee.get("attendance") or {}).get("officeLocation") or "")
+        location = ""
     aliases = {
         "codework-beta": "Beta Office",
         "codework beta": "Beta Office",
@@ -127,19 +129,18 @@ def build_employee_detail(payload: dict, employee: dict, today: date | None = No
         if tone == "off":
             continue
         login = record.get("bi") or record.get("wi") or ""
-        logout = record.get("bo") or record.get("wo") or ""
+        logout = (record.get("bo") if record.get("bi") else record.get("wo")) or ""
+        work_mode = _work_mode(record)
         if parsed == today:
-            if record.get("wi") and tone == "present":
-                status = "Work from Home"
-            elif login and tone == "present":
-                status = "Checked in"
+            if login and tone == "present":
+                status = "Work from Home" if work_mode == "Work from Home" else "Checked in"
             elif not record:
                 status, tone = "Not checked in", "none"
         rows.append({
             "date": day,
             "login": login,
             "logout": logout,
-            "workMode": _work_mode(record, employee),
+            "workMode": work_mode,
             "status": status,
             "tone": tone,
             "workedMinutes": _worked_minutes(login, logout),

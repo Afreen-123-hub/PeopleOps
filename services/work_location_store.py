@@ -2,7 +2,7 @@
 
 Built from two read-only GreytHR sources:
   * raw swipes  (/attendance/v2/employee/{id}/swipes?systemSwipes=true)
-      biometric door swipe -> office, Web/Mobile Sign In -> home
+      biometric door swipe -> office, Web/Mobile Sign In -> location unconfirmed
   * attendance muster, only for the day's status label (A, CL, H, OFF, ...) of
     people who have no swipe at all.
 
@@ -92,11 +92,8 @@ def attendance_from_payload(payload: dict, start: str = "", end: str = "") -> tu
                 continue
             record = (records or {}).get(internal_id) or {}
             raw_labels = [part.strip() for part in str(record.get("s") or "").split("/") if part.strip()]
-            if not raw_labels:
-                if record.get("wi"):
-                    raw_labels = ["WFH"]
-                elif record.get("bi"):
-                    raw_labels = ["P"]
+            if not raw_labels and (record.get("bi") or record.get("wi")):
+                raw_labels = ["P"]
             if not raw_labels:
                 continue
             buckets = [_attendance_bucket(label) for label in raw_labels]
@@ -190,8 +187,8 @@ def _hhmm(punch: str) -> str:
 def _summarise_swipes(swipes: list[dict]) -> dict[str, dict]:
     """{date: {bi, bo, door, bs, wi, wo, rs, mob}} from one employee's raw swipes.
 
-    A biometric swipe is one with no swipeCaptureType (it carries an access card and
-    an office door name); "Web Sign In" and "Mobile Sign In" are the remote ones.
+    Physical swipes can carry a named reader type such as Astra and a door name.
+    Also accept older physical swipes that have no capture type.
       bi / bo : first / last biometric swipe ("bo" only when it is a later minute)
       bs      : every biometric swipe that day, "HH:MM", repeats in the same minute dropped
       wi / wo : first remote sign-in / last remote sign-out (GreytHR marks each IN or OUT)
@@ -204,15 +201,16 @@ def _summarise_swipes(swipes: list[dict]) -> dict[str, dict]:
         punch = str(s.get("punchDateTime") or "")
         if not day or not punch:
             continue
-        kind = str(s.get("swipeCaptureType") or "").strip()
+        kind = str(s.get("swipeCaptureType") or "").strip().lower()
+        door = str(s.get("doorName") or "").strip()
         bucket = by_day.setdefault(day, {"bio": [], "remote": [], "mob": False})
-        if kind:
+        if kind.startswith(("web sign", "mobile sign")):
             direction = "o" if str(s.get("inOutIndicator") or "").upper() == "OUT" else "i"
             bucket["remote"].append((punch, direction))
-            if "mobile" in kind.lower():
+            if kind.startswith("mobile"):
                 bucket["mob"] = True
-        else:
-            bucket["bio"].append((punch, str(s.get("doorName") or "").strip()))
+        elif door or not kind:
+            bucket["bio"].append((punch, door))
 
     def minutes(times: list[str]) -> list[str]:
         out: list[str] = []
@@ -242,7 +240,8 @@ def _summarise_swipes(swipes: list[dict]) -> dict[str, dict]:
                 rec["wo"] = outs[-1]
             if b["mob"]:
                 rec["mob"] = 1
-        out[day] = rec
+        if rec:
+            out[day] = rec
     return out
 
 
