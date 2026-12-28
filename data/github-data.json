@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T10:41:04.916065Z",
+  "lastUpdated": "2026-12-28T04:15:07.089848Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -10,19 +10,6 @@
       "number": 67,
       "title": "Klutch",
       "items": [
-        {
-          "title": "[Klutch] Feature: Trainer KPI Review Meeting",
-          "status": "Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/138",
-          "createdAt": "2026-12-22T06:56:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
         {
           "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
           "status": "In progress",
@@ -40,11 +27,11 @@
         },
         {
           "title": "Mandatory Indicator (*) Is Missing for Plan Name Field in New Plan",
-          "status": "In progress",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/258",
@@ -54,12 +41,42 @@
           "endDate": ""
         },
         {
-          "title": "Enquiry Page Back Navigation Redirects to Dashboard Instead of Enquiries List",
-          "status": "In progress",
+          "title": "Dropdown Icons Are Displayed in Designation and Department Text Fields",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/259",
+          "createdAt": "2026-12-23T09:56:07Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Duplicate Clear (X) Icons Displayed in Search Menu",
+          "status": "QA Completed",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/260",
+          "createdAt": "2026-12-23T10:03:58Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Enquiry Page Back Navigation Redirects to Dashboard Instead of Enquiries List",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/156",
@@ -70,11 +87,11 @@
         },
         {
           "title": "Manager Column Is Displayed Empty in Payroll Adjustments",
-          "status": "In progress",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Antony-Bilgates"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/130",
@@ -384,6 +401,36 @@
           "endDate": ""
         },
         {
+          "title": "Validation Message \"Check the Submitted Details\" Appears When Adding a Physiotherapist with All Valid Details",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/263",
+          "createdAt": "2026-12-23T11:25:52Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Double Search Icon Displayed in the Plannings Submodule",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/265",
+          "createdAt": "2026-12-24T06:23:55Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Admin-Added Walk-In Enquiries Are Not Displayed in the Manager Role",
           "status": "In progress",
           "priority": "",
@@ -399,25 +446,42 @@
           "endDate": ""
         },
         {
-          "title": "[Klutch] Feature: Administrator Sign In and Sign Out",
-          "status": "Backlog",
+          "title": "Delete Icon Not Working in the Designations Section",
+          "status": "In progress",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Antony-Bilgates"
+          ],
           "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/3",
-          "createdAt": "2026-12-16T11:58:32Z",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/268",
+          "createdAt": "2026-12-24T09:00:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Date Field, Type Dropdown, and Paid Checkbox Are Not Working When Editing Existing Holidays",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/269",
+          "createdAt": "2026-12-24T09:21:01Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
         },
         {
           "title": "[Klutch] Feature: Administrator Notifications",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/4",
@@ -428,7 +492,7 @@
         },
         {
           "title": "[Klutch] Feature: Account Management",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -443,7 +507,7 @@
         },
         {
           "title": "[Klutch] Feature: Create Account",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -458,7 +522,7 @@
         },
         {
           "title": "[Klutch] Feature: Edit, Deactivate and Delete Account",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -533,7 +597,7 @@
         },
         {
           "title": "[Klutch] Feature: Shift Setup",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -593,11 +657,11 @@
         },
         {
           "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/20",
@@ -687,7 +751,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "sivasukumaran-codework"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/26",
@@ -762,7 +826,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/31",
@@ -807,7 +871,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "sivasukumaran-codework"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/34",
@@ -878,11 +942,11 @@
         },
         {
           "title": "[Klutch] Feature: Expense Claim Approval",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/40",
@@ -893,11 +957,11 @@
         },
         {
           "title": "[Klutch] Feature: Advance Approval",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/41",
@@ -1073,11 +1137,11 @@
         },
         {
           "title": "[Klutch] Feature: Physiotherapy Bookings View",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/54",
@@ -1133,11 +1197,11 @@
         },
         {
           "title": "[Klutch] Feature: Reports and Exports",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/59",
@@ -1163,11 +1227,11 @@
         },
         {
           "title": "Added Walk-In Enquiry Details Are Not Displayed at the Default Browser Size",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/61",
@@ -1193,11 +1257,11 @@
         },
         {
           "title": "Unable to Create Staff Performance Review – API Returns 422 Error (Extra Inputs Are Not Permitted)",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/63",
@@ -1223,11 +1287,11 @@
         },
         {
           "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/66",
@@ -1238,11 +1302,11 @@
         },
         {
           "title": "[Klutch] Feature: Manager Check-in",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/67",
@@ -1445,74 +1509,14 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Trainer Leave Management",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/87",
-          "createdAt": "2026-12-18T07:16:08Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Trainer Leave Decision",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/88",
-          "createdAt": "2026-12-18T07:17:58Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Covering Trainer Assignment",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/89",
-          "createdAt": "2026-12-18T07:22:16Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Trainer Task Creation",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/90",
-          "createdAt": "2026-12-18T08:41:43Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 11,
+        "inProgress": 10,
         "todo": 0,
-        "backlog": 2,
+        "backlog": 0,
         "production": 0
       }
     },
@@ -6896,6 +6900,21 @@
       "title": "Edubot_CPLC",
       "items": [
         {
+          "title": "Implement Enrollment Form Management in Admin Portal",
+          "status": "Review in QA",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Megna-Codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/755",
+          "createdAt": "2026-12-23T09:38:58Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "Implement Enrollment Form in Student Portal",
           "status": "Review in QA",
           "priority": "",
@@ -8378,27 +8397,12 @@
           "closedAt": "2026-11-19T08:38:57Z",
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Forum Posts – Fix Notifications + Show Attached Images Inline (Instagram-style)",
-          "status": "Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Megna-Codework"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/edubot_CPLC_frontend/issues/582",
-          "createdAt": "2026-10-26T05:16:27Z",
-          "closedAt": "2026-11-19T08:38:55Z",
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 95,
-        "inProgress": 4,
+        "done": 94,
+        "inProgress": 5,
         "todo": 0,
         "backlog": 1,
         "production": 0
@@ -10979,8 +10983,212 @@
       "title": "Worklogix",
       "items": [
         {
+          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/309",
+          "createdAt": "2026-12-11T12:12:57Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/653",
+          "createdAt": "2026-12-11T12:16:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/654",
+          "createdAt": "2026-12-11T13:04:48Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/311",
+          "createdAt": "2026-12-11T13:11:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/310",
+          "createdAt": "2026-12-11T12:46:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T4: Develop Professional Tax (PT) in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/312",
+          "createdAt": "2026-12-11T13:24:16Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T3: Develop PF A/C Calculation APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/655",
+          "createdAt": "2026-12-11T13:20:24Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T4: Develop Professional Tax (PT) APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/656",
+          "createdAt": "2026-12-11T13:27:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Implement Employee, Financial Year, Month Filters and Import/Export Options in Payroll Management",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/670",
+          "createdAt": "2026-12-17T13:10:19Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/320",
+          "createdAt": "2026-12-24T14:04:36Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/682",
+          "createdAt": "2026-12-24T14:10:40Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "EPIC – Implement Payroll Management System in Worklogix",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/626",
+          "createdAt": "2026-12-09T04:58:17Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: Implement Tax & Compliance Module in Payroll Module",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/652",
+          "createdAt": "2026-12-11T11:56:45Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03: Implement Salary & CTC Management in payroll module",
+          "status": "Backlog",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/642",
+          "createdAt": "2026-12-10T12:50:54Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "US-02: Develop Payslip in Payroll Module",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -10995,7 +11203,7 @@
         },
         {
           "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11010,7 +11218,7 @@
         },
         {
           "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11019,6 +11227,51 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/641",
           "createdAt": "2026-12-10T12:32:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/308",
+          "createdAt": "2026-12-11T06:56:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/307",
+          "createdAt": "2026-12-11T05:13:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
+          "createdAt": "2026-12-11T04:52:24Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -11040,7 +11293,7 @@
         },
         {
           "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11055,7 +11308,7 @@
         },
         {
           "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11064,90 +11317,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/303",
           "createdAt": "2026-12-10T11:46:06Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
-          "status": "Dev",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/308",
-          "createdAt": "2026-12-11T06:56:10Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
-          "status": "Dev",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/307",
-          "createdAt": "2026-12-11T05:13:44Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
-          "status": "Dev",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
-          "createdAt": "2026-12-11T04:52:24Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "EPIC – Implement Payroll Management System in Worklogix",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/626",
-          "createdAt": "2026-12-09T04:58:17Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Implement Employee, Financial Year, Month Filters and Import/Export Options in Payroll Management",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/670",
-          "createdAt": "2026-12-17T13:10:19Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03: Implement Salary & CTC Management in payroll module",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/642",
-          "createdAt": "2026-12-10T12:50:54Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -12284,179 +12453,14 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "HR Role – “Reset Default” Option Missing in KPI Settings & Templates",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/155",
-          "createdAt": "2026-08-25T06:15:14Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Employee/HR/Intern/Team Lead – Required Field Indicators Missing in Add Daily Update Form",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/142",
-          "createdAt": "2026-08-21T09:57:23Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "HR – Reject Daily Update Form Closes When Clicking Rejection Reason Fields",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/206",
-          "createdAt": "2026-08-31T10:27:51Z",
-          "closedAt": null,
-          "startDate": "2026-08-31",
-          "endDate": "2026-08-31"
-        },
-        {
-          "title": "Employees added under Custom Employee Override cannot be removed individually, and “Reset Defaults” resets all KPI data.",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/78",
-          "createdAt": "2026-08-06T09:30:09Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Incorrect Status Symbol Displayed for Pending Approval in HR Daily Updates",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/91",
-          "createdAt": "2026-07-07T07:36:39Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Project Manager – Ticket ID Filter Is Case-Sensitive in Daily Updates",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/135",
-          "createdAt": "2026-08-19T11:50:41Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Task assigned by the Project Manager is not displayed in the Team Lead Portal.",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/72",
-          "createdAt": "2026-08-06T07:18:10Z",
-          "closedAt": null,
-          "startDate": "2026-08-17",
-          "endDate": "2026-08-17"
-        },
-        {
-          "title": "Leadership profile name and notification icon are displayed incorrectly, and HTML tags are visible in the task description.",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/88",
-          "createdAt": "2026-08-10T05:16:39Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Notification count remains visible even after the notification has been opened and viewed.",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/94",
-          "createdAt": "2026-08-10T09:43:06Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Visitor Log Management",
-          "status": "QA Completed",
-          "priority": "P0",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "CLOSED",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/88",
-          "createdAt": "2026-06-26T11:38:07Z",
-          "closedAt": "2026-06-29T05:42:24Z",
-          "startDate": "2026-06-10",
-          "endDate": "2026-06-16"
-        },
-        {
-          "title": "Intern Attendance Sign-In and Sign-Out",
-          "status": "QA Completed",
-          "priority": "P0",
-          "size": "",
-          "assignees": [
-            "Anisha-cw"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/49",
-          "createdAt": "2026-06-26T11:46:56Z",
-          "closedAt": null,
-          "startDate": "2026-08-12",
-          "endDate": "2026-08-12"
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 4,
-        "todo": 6,
-        "backlog": 0,
+        "inProgress": 6,
+        "todo": 1,
+        "backlog": 3,
         "production": 0
       }
     },
@@ -12684,6 +12688,12 @@
       "tasks": [
         {
           "project": "Klutch",
+          "title": "Enquiry Page Back Navigation Redirects to Dashboard Instead of Enquiries List",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "Walk-In Enquiry Sign-Up Link Displays Invalid or Expired Registration Message (API 422)",
           "status": "QA review",
           "priority": ""
@@ -12744,26 +12754,20 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Administrator Notifications",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "[Klutch] Feature: Account Management",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Create Account",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Edit, Deactivate and Delete Account",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -12793,7 +12797,7 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Shift Setup",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
@@ -12805,12 +12809,6 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Data Import",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
           "status": "QA review",
           "priority": ""
         },
@@ -12864,12 +12862,6 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Create Task",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "[Klutch] Feature: Plan Cancellation",
           "status": "QA review",
           "priority": ""
@@ -12883,18 +12875,6 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Claims and Payment Request Approvals",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Expense Claim Approval",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Advance Approval",
           "status": "QA review",
           "priority": ""
         },
@@ -12966,12 +12946,6 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Physiotherapy Bookings View",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "[Klutch] Feature: Staff Profiles and Payroll Register View",
           "status": "QA review",
           "priority": ""
@@ -12990,13 +12964,13 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Reports and Exports",
+          "title": "[Klutch] Feature: Stored Videos and Documents",
           "status": "QA review",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Stored Videos and Documents",
+          "title": "Added Walk-In Enquiry Details Are Not Displayed at the Default Browser Size",
           "status": "QA review",
           "priority": ""
         },
@@ -13008,19 +12982,13 @@
         },
         {
           "project": "Klutch",
+          "title": "Unable to Create Staff Performance Review – API Returns 422 Error (Extra Inputs Are Not Permitted)",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Manager Sign In and Password",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Manager Check-in",
           "status": "QA review",
           "priority": ""
         },
@@ -13099,24 +13067,6 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Shift Roster",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Trainer Leave Management",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Trainer Leave Decision",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Covering Trainer Assignment",
           "status": "QA review",
           "priority": ""
         },
@@ -15167,7 +15117,7 @@
           "priority": ""
         }
       ],
-      "total": 414,
+      "total": 405,
       "done": 83,
       "inProgress": 57,
       "commits": 0,
@@ -15207,12 +15157,6 @@
         {
           "project": "Klutch",
           "title": "[Admin Role] \"Location Unavailable\" Text Overlaps with Check-in and Check-out Times in Staff Sub-module",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Trainer Task Creation",
           "status": "QA Completed",
           "priority": ""
         },
@@ -15322,6 +15266,24 @@
           "project": "My Medical Help",
           "title": "Backend – Implement Low Wallet Balance Restrictions",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
+          "status": "QA Review",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
+          "status": "QA Review",
           "priority": ""
         },
         {
@@ -15713,75 +15675,9 @@
           "title": "Project Manager – KPI Evaluation Ratings Are Not Persisted After Submission",
           "status": "QA Completed",
           "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "HR Role – “Reset Default” Option Missing in KPI Settings & Templates",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Employee/HR/Intern/Team Lead – Required Field Indicators Missing in Add Daily Update Form",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "HR – Reject Daily Update Form Closes When Clicking Rejection Reason Fields",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Employees added under Custom Employee Override cannot be removed individually, and “Reset Defaults” resets all KPI data.",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Incorrect Status Symbol Displayed for Pending Approval in HR Daily Updates",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Project Manager – Ticket ID Filter Is Case-Sensitive in Daily Updates",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Task assigned by the Project Manager is not displayed in the Team Lead Portal.",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Leadership profile name and notification icon are displayed incorrectly, and HTML tags are visible in the task description.",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Notification count remains visible even after the notification has been opened and viewed.",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Visitor Log Management",
-          "status": "QA Completed",
-          "priority": "P0"
-        },
-        {
-          "project": "Worklogix",
-          "title": "Intern Attendance Sign-In and Sign-Out",
-          "status": "QA Completed",
-          "priority": "P0"
         }
       ],
-      "total": 99,
+      "total": 90,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -15800,6 +15696,30 @@
         "Acadamiq AI"
       ],
       "tasks": [
+        {
+          "project": "Klutch",
+          "title": "Mandatory Indicator (*) Is Missing for Plan Name Field in New Plan",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Dropdown Icons Are Displayed in Designation and Department Text Fields",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Duplicate Clear (X) Icons Displayed in Search Menu",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Manager Column Is Displayed Empty in Payroll Adjustments",
+          "status": "QA Completed",
+          "priority": ""
+        },
         {
           "project": "Klutch",
           "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
@@ -15888,6 +15808,12 @@
           "project": "API Dashboard",
           "title": "Audio Generation API Usage Is Incorrectly Displayed as Image Generation in API Cost Dashboard",
           "status": "In Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_CPLC",
+          "title": "Implement Enrollment Form Management in Admin Portal",
+          "status": "Review in QA",
           "priority": ""
         },
         {
@@ -16221,12 +16147,6 @@
           "priority": ""
         },
         {
-          "project": "Edubot_CPLC",
-          "title": "Forum Posts – Fix Notifications + Show Attached Images Inline (Instagram-style)",
-          "status": "Completed",
-          "priority": ""
-        },
-        {
           "project": "Acadamiq AI",
           "title": "Pending Tasks count is inconsistent between Student Dashboard and AI Nova",
           "status": "QA Completed",
@@ -16257,9 +16177,9 @@
           "priority": ""
         }
       ],
-      "total": 76,
-      "done": 53,
-      "inProgress": 3,
+      "total": 80,
+      "done": 52,
+      "inProgress": 4,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -16319,7 +16239,7 @@
       "commits": 35,
       "prs": 70,
       "prsMerged": 70,
-      "prReviews": 25,
+      "prReviews": 26,
       "additions": 0,
       "deletions": 0
     },
@@ -16339,14 +16259,14 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Working Hours Scheduling",
-          "status": "To Do",
+          "title": "[Klutch] Feature: Manager Meeting Scheduling",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Manager Meeting Scheduling",
-          "status": "QA Completed",
+          "title": "[Klutch] Feature: Create Task",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16363,13 +16283,25 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Attendance Regularization Approval",
-          "status": "To Do",
+          "title": "[Klutch] Feature: Vendor Bill Approval",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Vendor Bill Approval",
+          "title": "[Klutch] Feature: Advance Approval",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Physiotherapy Bookings View",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Check-in",
           "status": "QA Completed",
           "priority": ""
         },
@@ -16488,7 +16420,7 @@
           "priority": ""
         }
       ],
-      "total": 26,
+      "total": 28,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -16515,24 +16447,6 @@
         },
         {
           "project": "Klutch",
-          "title": "Mandatory Indicator (*) Is Missing for Plan Name Field in New Plan",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Enquiry Page Back Navigation Redirects to Dashboard Instead of Enquiries List",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Manager Column Is Displayed Empty in Payroll Adjustments",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "UI Alignment Issues Across All Roles and Modules",
           "status": "In progress",
           "priority": ""
@@ -16540,6 +16454,30 @@
         {
           "project": "Klutch",
           "title": "All Departments Dropdown Is Incorrectly Displayed in the Designation Section",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Validation Message \"Check the Submitted Details\" Appears When Adding a Physiotherapist with All Valid Details",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Double Search Icon Displayed in the Plannings Submodule",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Delete Icon Not Working in the Designations Section",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Date Field, Type Dropdown, and Paid Checkbox Are Not Working When Editing Existing Holidays",
           "status": "In progress",
           "priority": ""
         },
@@ -16640,12 +16578,12 @@
           "priority": ""
         }
       ],
-      "total": 22,
+      "total": 23,
       "done": 2,
-      "inProgress": 15,
+      "inProgress": 16,
       "commits": 0,
-      "prs": 23,
-      "prsMerged": 23,
+      "prs": 25,
+      "prsMerged": 25,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -16853,107 +16791,6 @@
       "deletions": 0
     },
     {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Klutch",
-        "Edubot University"
-      ],
-      "tasks": [
-        {
-          "project": "Klutch",
-          "title": "Added Walk-In Enquiry Details Are Not Displayed at the Default Browser Size",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Unable to Create Staff Performance Review – API Returns 422 Error (Extra Inputs Are Not Permitted)",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Dev",
-          "priority": ""
-        }
-      ],
-      "total": 5,
-      "done": 0,
-      "inProgress": 5,
-      "commits": 8,
-      "prs": 14,
-      "prsMerged": 14,
-      "prReviews": 0,
-      "additions": 2089,
-      "deletions": 915
-    },
-    {
-      "login": "Afreen-0411",
-      "projects": [
-        "Worklogix"
-      ],
-      "tasks": [
-        {
-          "project": "Worklogix",
-          "title": "US-02: Develop Payslip in Payroll module",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Todo",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-01: T3: Develop Run Payroll – Verify in payroll module",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-01: T2: Develop Run Payroll – Process in Payroll module",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-01: T1: Develop Run Payroll Inputs in Payroll Module",
-          "status": "Dev",
-          "priority": ""
-        }
-      ],
-      "total": 6,
-      "done": 0,
-      "inProgress": 4,
-      "commits": 7,
-      "prs": 2,
-      "prsMerged": 2,
-      "prReviews": 0,
-      "additions": 8151,
-      "deletions": 1840
-    },
-    {
       "login": "inbarasuv",
       "projects": [
         "Edubot_V3",
@@ -17005,32 +16842,252 @@
         },
         {
           "project": "Worklogix",
+          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T3: Develop PF A/C Calculation APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T4: Develop Professional Tax (PT) APIs in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Implement Employee, Financial Year, Month Filters and Import/Export Options in Payroll Management",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
           "title": "US-02: Develop Payslip in Payroll Module",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         },
         {
           "project": "Worklogix",
           "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
-          "status": "Todo",
+          "status": "In Progress",
           "priority": ""
         }
       ],
-      "total": 10,
+      "total": 16,
       "done": 0,
-      "inProgress": 0,
+      "inProgress": 3,
       "commits": 1,
       "prs": 2,
       "prsMerged": 2,
       "prReviews": 0,
       "additions": 2938,
       "deletions": 1
+    },
+    {
+      "login": "Afreen-0411",
+      "projects": [
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Worklogix",
+          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T4: Develop Professional Tax (PT) in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Sprint Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-02: Develop Payslip in Payroll module",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
+          "status": "In Progress",
+          "priority": ""
+        }
+      ],
+      "total": 8,
+      "done": 0,
+      "inProgress": 3,
+      "commits": 7,
+      "prs": 2,
+      "prsMerged": 2,
+      "prReviews": 0,
+      "additions": 8151,
+      "deletions": 1840
+    },
+    {
+      "login": "Nelson",
+      "projects": [
+        "Klutch",
+        "My Medical Help"
+      ],
+      "tasks": [
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Administrator Notifications",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Membership Plans",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Working Hours Scheduling",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Attendance Regularization Approval",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Expense Claim Approval",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Reports and Exports",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "OTP SMS is Sometimes Delivered to Spam and Sometimes Received with Delay",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Several screens and labels are not translated when the app language is Tamil",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "ENH-28 Feature: Change Preferred Language",
+          "status": "Backlog",
+          "priority": ""
+        }
+      ],
+      "total": 11,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "login": "Kxrthikeyan-76",
+      "projects": [
+        "Edubot University"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Dev",
+          "priority": ""
+        }
+      ],
+      "total": 3,
+      "done": 0,
+      "inProgress": 3,
+      "commits": 8,
+      "prs": 15,
+      "prsMerged": 15,
+      "prReviews": 0,
+      "additions": 2089,
+      "deletions": 915
     },
     {
       "login": "manju-209",
@@ -17081,48 +17138,6 @@
       "prReviews": 0,
       "additions": 58,
       "deletions": 54
-    },
-    {
-      "login": "Nelson",
-      "projects": [
-        "Klutch",
-        "My Medical Help"
-      ],
-      "tasks": [
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Membership Plans",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "OTP SMS is Sometimes Delivered to Spam and Sometimes Received with Delay",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Several screens and labels are not translated when the app language is Tamil",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "ENH-28 Feature: Change Preferred Language",
-          "status": "Backlog",
-          "priority": ""
-        }
-      ],
-      "total": 4,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
     },
     {
       "login": "Dharik Ajees",
@@ -17190,9 +17205,9 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 5,
-      "prsMerged": 5,
-      "prReviews": 7,
+      "prs": 6,
+      "prsMerged": 6,
+      "prReviews": 8,
       "additions": 0,
       "deletions": 0
     },
@@ -17204,8 +17219,8 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 19,
-      "prsMerged": 19,
+      "prs": 20,
+      "prsMerged": 20,
       "prReviews": 0,
       "additions": 963,
       "deletions": 0
