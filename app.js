@@ -1887,10 +1887,12 @@ function overviewAttendanceTime(value) {
   return `${hours % 12 || 12}:${String(minutes).padStart(2, "0")} ${hours >= 12 ? "PM" : "AM"}`;
 }
 
-function overviewAttendanceLocation(record, employee) {
-  if (record.wi) return "Work from Home";
-  if (!record.bi) return "";
-  const raw = String(record.door || employee.attendance?.officeLocation || "Office").trim();
+function overviewAttendanceLocation(record) {
+  if (!record.bi) {
+    if (String(record.s || "").toUpperCase().split("/").includes("WFH")) return "Work from Home";
+    return record.wi ? "Location unconfirmed" : "";
+  }
+  const raw = String(record.door || "Office").trim();
   const aliases = {
     "codework-beta": "Beta Office", "codework beta": "Beta Office", beta: "Beta Office",
     "cplc-alpha": "CPLC-Alpha",
@@ -1903,11 +1905,12 @@ function overviewAttendanceRow(payload, employee, date) {
   const record = person ? (payload.days?.[date]?.[String(person.id)] || {}) : {};
   const raw = String(record.s || "").toUpperCase();
   const login = record.bi || record.wi || "";
-  const logout = record.bo || record.wo || "";
-  let tone = record.wi ? "remote" : login ? "present" : "none";
-  let location = overviewAttendanceLocation(record, employee);
+  const logout = (record.bi ? record.bo : record.wo) || "";
+  let tone = record.bi ? "present" : record.wi ? "remote" : "none";
+  let location = overviewAttendanceLocation(record);
   if (!login && /(^|\/)A($|\/)/.test(raw)) { tone = "absent"; location = "Absent"; }
   else if (!login && /(^|\/)H($|\/)/.test(raw)) { tone = "away"; location = "Holiday"; }
+  else if (!login && location === "Work from Home") tone = "remote";
   else if (!login && raw && !/^(P|OFF|WO|W\/O|WEEKOFF|WEEKLYOFF)$/.test(raw)) { tone = "away"; location = raw; }
   else if (!login && !location) location = "Not checked in";
   return {

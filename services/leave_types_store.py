@@ -100,21 +100,17 @@ def get_month(month: str) -> dict:
 
 
 # ---------- work from home ----------
-# GreytHR has no WFH leave code for this company, so home days come from the Work location card's swipe data.
+# Use explicit GreytHR WFH status from the Work location cache.
 # They are added when a month is served, never written to data/leave/*.json (that folder is committed to a public repo).
 _NON_LEAVE = {"P", "A", "H", "OFF", "WFH"}
 
 
 def _is_home_day(rec: dict) -> bool:
-    """The Work location card's own rule for "work from home", so both cards always agree: a web or mobile
-    sign-in with no biometric (office door) swipe. With no swipe at all, GreytHR's own WFH label counts too,
-    but a leave code on that day means leave, not home."""
+    """Count declared WFH days without a conflicting office swipe or leave code."""
     if rec.get("bi"):
         return False
-    if rec.get("wi"):
-        return True
-    parts = [p for p in str(rec.get("s") or "").split("/") if p]
-    if any(p.upper() not in _NON_LEAVE for p in parts):
+    parts = [p.strip().upper() for p in str(rec.get("s") or "").split("/") if p.strip()]
+    if any(p not in _NON_LEAVE for p in parts):
         return False
     return "WFH" in parts
 

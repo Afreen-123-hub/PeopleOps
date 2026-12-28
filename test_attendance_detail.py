@@ -36,11 +36,16 @@ class AttendanceDetailTests(unittest.TestCase):
         self.assertEqual(row["workMode"], "Beta Office")
         self.assertEqual(row["workedMinutes"], 533)
 
-    def test_remote_swipe_is_work_from_home(self):
+    def test_web_sign_in_does_not_confirm_location(self):
         self.payload["days"] = {"2026-10-20": {"3": {"s": "P", "wi": "10:41", "wo": "18:02"}}}
         row = build_employee_detail(self.payload, self.employee)["rows"][0]
-        self.assertEqual(row["workMode"], "Work from Home")
+        self.assertEqual(row["workMode"], "Location unconfirmed")
         self.assertEqual(row["workedMinutes"], 441)
+
+    def test_explicit_wfh_is_shown(self):
+        self.payload["days"] = {"2026-10-20": {"3": {"s": "WFH", "wi": "10:41"}}}
+        row = build_employee_detail(self.payload, self.employee)["rows"][0]
+        self.assertEqual(row["workMode"], "Work from Home")
 
     def test_weekday_marked_off_is_not_returned(self):
         self.payload["days"] = {"2026-10-20": {"3": {"s": "OFF"}}}

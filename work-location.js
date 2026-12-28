@@ -6,7 +6,8 @@
 //
 // Rules, per working day:
 //   biometric swipe at an office door (with or without a sign-in) -> Work from office
-//   web or mobile sign-in, no biometric swipe                      -> Work from home
+//   explicit GreytHR WFH status                                   -> Work from home
+//   web or mobile sign-in without location evidence                -> Location unconfirmed
 //   no swipe, GreytHR shows a leave code (CL, SL, ...)             -> On leave
 //   no swipe otherwise                                             -> Absent
 // People on a holiday or weekly off that day are left out of the counts.
@@ -21,6 +22,7 @@
   var CATS = [
     { key: "office", label: "Work from office" },
     { key: "wfh",    label: "Work from home" },
+    { key: "unknown", label: "Location unconfirmed" },
     { key: "absent", label: "Absent", todayLabel: "Not signed in yet" },
     { key: "leave",  label: "On leave" }
   ];
@@ -131,12 +133,20 @@
 
   function classify(rec) {
     if (rec.bi) return "office";
-    if (rec.wi) return "wfh";
-    var parts = String(rec.s || "").split("/").filter(Boolean);
-    if (parts.some(function (p) { return !NON_LEAVE[p.toUpperCase()]; })) return "leave";
+    var parts = String(rec.s || "").toUpperCase().split("/").filter(Boolean);
+    if (parts.some(function (p) { return !NON_LEAVE[p]; })) return "leave";
     if (parts.indexOf("WFH") >= 0) return "wfh";
+    if (rec.wi) return "unknown";
     if (parts.length && parts.every(function (p) { return p === "H" || p === "OFF"; })) return "off";
     return "absent";
+  }
+
+  function rowLocation(r) {
+    var door = String(r.rec.door || "").trim();
+    if (r.cat === "office" && door) {
+      return /^(codework[- ]beta|beta)$/i.test(door) ? "Beta Office" : door;
+    }
+    return catLabel(r.cat);
   }
 
   function rowsFor(payload, day) {
@@ -162,7 +172,7 @@
   function inCell(r) {
     var rec = r.rec;
     if (r.cat === "office") return '<div class="wl-io"><b>' + esc(rec.bi) + "</b><small>Biometric" + (rec.door ? " · " + esc(rec.door) : "") + "</small></div>";
-    if (r.cat === "wfh" && rec.wi) return '<div class="wl-io"><b>' + esc(rec.wi) + "</b><small>" + (rec.mob ? "Mobile" : "Web") + " sign-in</small></div>";
+    if (rec.wi) return '<div class="wl-io"><b>' + esc(rec.wi) + "</b><small>" + (rec.mob ? "Mobile" : "Web") + " sign-in</small></div>";
     return '<span class="wl-dim">—</span>';
   }
 
@@ -177,7 +187,7 @@
       return '<div class="wl-io"><b>' + esc(rec.bo) + '<span class="wl-hrs">' + dur(toMin(rec.bo) - toMin(rec.bi)) + "</span></b>" +
         "<small>Check-out · Biometric" + (rec.door ? " · " + esc(rec.door) : "") + "</small></div>";
     }
-    if (r.cat === "wfh" && rec.wi) {
+    if (rec.wi) {
       if (!rec.wo) return today
         ? '<div class="wl-io"><b class="wl-dim">Not yet</b><small><span class="wl-live">still signed in</span></small></div>'
         : '<div class="wl-io"><b class="wl-dim">—</b><small>No sign-out recorded</small></div>';
@@ -192,7 +202,7 @@
   function swipesOf(r) {
     var rec = r.rec;
     if (r.cat === "office") return (rec.bs || [rec.bi, rec.bo].filter(Boolean)).map(function (t) { return { t: toMin(t) }; });
-    if (r.cat === "wfh" && rec.wi) {
+    if (rec.wi) {
       var rs = rec.rs || [rec.wi + "i"].concat(rec.wo ? [rec.wo + "o"] : []);
       return rs.map(function (x) { return { t: toMin(x.slice(0, 5)), out: x.slice(5) === "o" }; });
     }
@@ -238,13 +248,14 @@
   function detailHtml(r, big) {
     var today = state.day === TODAY, dayText = fmt(state.day);
     var head = '<div class="wl-d-head"><div><p class="eyebrow">Day detail</p>' +
-      "<h3>" + esc(r.name) + ' <span class="wl-chip wl-' + r.cat + '">' + catLabel(r.cat) + "</span>" +
+      "<h3>" + esc(r.name) + ' <span class="wl-chip wl-' + r.cat + '">' + esc(rowLocation(r)) + "</span>" +
       "<small>" + esc(r.no) + (r.team ? " · " + esc(r.team) : "") + " · " + esc(dayText) + "</small></h3></div>" +
       '<button type="button" class="wl-d-close" ' + (big ? 'data-wl-back="1" aria-label="Back to everyone"' : 'data-wl-close="1" aria-label="Close detail"') + ">×</button></div>";
 
     var body, s = swipesOf(r);
     if (!s.length) {
       var why = r.cat === "leave" ? "GreytHR shows <b>" + esc(r.rec.s) + "</b> (leave) for " + esc(dayText) + ", so " + esc(r.name) + " is counted as <b>On leave</b>."
+        : r.cat === "wfh" ? "GreytHR reports work from home for this day. No sign-in times were recorded."
         : r.cat === "off" ? esc(dayText) + " is a holiday or weekly off for " + esc(r.name) + ", so they are not counted."
         : today ? esc(r.name) + " hasn’t swiped or signed in yet today, so they show as <b>Not signed in yet</b>. They move to a tile as soon as they swipe."
         : "No biometric swipe and no sign-in on " + esc(dayText) + ", and no leave in GreytHR, so " + esc(r.name) + " is counted as <b>Absent</b>.";
@@ -264,7 +275,7 @@
       var steps = [
         ["Swipes found", String(s.length), office
           ? "Biometric swipes" + (r.rec.door ? " at " + esc(r.rec.door) : "") + (between ? ", " + between + " in between (breaks or moving between doors)" : "") + "."
-          : (r.rec.mob ? "Mobile" : "Web") + " sign-in" + (tl.hasOut ? " and sign-out" : "") + ". No biometric swipe, so: work from home."],
+          : (r.rec.mob ? "Mobile" : "Web") + " sign-in" + (tl.hasOut ? " and sign-out" : "") + ". " + esc(rowLocation(r)) + "."],
         [office ? "Check-in" : "Signed in", hm(first), "The first swipe of the day."],
         [lastLabel, lastVal, lastNote],
         ["Hours", hours, tl.running ? "Counted up to now while the day is running." : (office ? "Last swipe minus first swipe." : "Sign-out minus sign-in.")]
@@ -344,7 +355,7 @@
     return '<div class="wl-head"><div>' +
         '<p class="eyebrow">Attendance intelligence</p>' +
         "<h2>Work location</h2>" +
-        '<p class="wl-sub">From GreytHR swipes. A biometric swipe at an office door means work from office. A web or mobile sign-in with no biometric swipe means work from home.</p>' +
+        '<p class="wl-sub">Office locations come from GreytHR door swipes. Work from home uses the WFH status in GreytHR.</p>' +
       "</div>" +
       '<div class="wl-days">' +
         '<div class="wl-seg" role="group" aria-label="Quick day">' +
@@ -405,7 +416,7 @@
 
     var counted = rows.filter(function (r) { return r.cat !== "off"; });
     var offCount = rows.length - counted.length;
-    var hasAny = counted.some(function (r) { return r.cat === "office" || r.cat === "wfh" || r.rec.s; });
+    var hasAny = counted.some(function (r) { return r.rec.bi || r.rec.wi || r.rec.s; });
     if (!hasAny) {
       return statusHtml(state.day === TODAY
         ? "No one has swiped or signed in yet today."
@@ -439,7 +450,7 @@
 
     var q = normKey(state.query);
     var shown = counted.filter(function (r) { return (!state.filter || r.cat === state.filter) && (!q || matches(r, q)); });
-    var order = { office: 0, wfh: 1, absent: 2, leave: 3 };
+    var order = { office: 0, wfh: 1, unknown: 2, absent: 3, leave: 4 };
     shown.sort(function (a, b) { return order[a.cat] - order[b.cat] || a.name.localeCompare(b.name); });
     var visible = state.showAll ? shown : shown.slice(0, PAGE);
     // The person whose detail is open always stays in the list, even if a filter would hide them.
@@ -458,7 +469,7 @@
           "<td>" + howCell(r) + "</td>" +
           "<td>" + inCell(r) + "</td>" +
           "<td>" + outCell(r) + "</td>" +
-          '<td><span class="wl-chip wl-' + r.cat + '">' + catLabel(r.cat) + "</span></td></tr>" +
+          '<td><span class="wl-chip wl-' + r.cat + '">' + esc(rowLocation(r)) + "</span></td></tr>" +
           (open ? '<tr class="wl-detail-row"><td colspan="6">' + detailHtml(r, false) + "</td></tr>" : "");
       }).join("") + "</tbody></table></div>" +
       (shown.length ? "" : '<p class="wl-status">No one in this group on this day.</p>') +
