@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T04:15:07.089848Z",
+  "lastUpdated": "2026-12-28T12:05:32.980240Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -222,11 +222,11 @@
         },
         {
           "title": "Unable to Sign In Using Google Login in Incognito Mode – API Returns 401 Unauthorized",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Lakshana-Lakshmanan"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/65",
@@ -432,11 +432,11 @@
         },
         {
           "title": "Admin-Added Walk-In Enquiries Are Not Displayed in the Manager Role",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "sarancodework"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/68",
@@ -627,11 +627,11 @@
         },
         {
           "title": "[Klutch] Feature: Data Import",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/18",
@@ -657,11 +657,11 @@
         },
         {
           "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
-          "status": "To Do",
+          "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/20",
@@ -672,11 +672,11 @@
         },
         {
           "title": "[Klutch] Feature: Two-Week Plan Extension",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/21",
@@ -747,11 +747,11 @@
         },
         {
           "title": "[Klutch] Feature: Working Hours Scheduling",
-          "status": "To Do",
+          "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/26",
@@ -766,7 +766,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/27",
@@ -796,7 +796,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/29",
@@ -867,11 +867,11 @@
         },
         {
           "title": "[Klutch] Feature: Attendance Regularization Approval",
-          "status": "To Do",
+          "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/34",
@@ -1197,11 +1197,11 @@
         },
         {
           "title": "[Klutch] Feature: Reports and Exports",
-          "status": "To Do",
+          "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Kxrthikeyan-76"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/59",
@@ -1287,11 +1287,11 @@
         },
         {
           "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
-          "status": "To Do",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/66",
@@ -1514,7 +1514,7 @@
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 10,
+        "inProgress": 12,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -1524,6 +1524,21 @@
       "number": 64,
       "title": "API Dashboard",
       "items": [
+        {
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/61",
+          "createdAt": "2026-12-22T07:28:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
         {
           "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
           "status": "QA completed",
@@ -1928,28 +1943,13 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
-          "status": "Todo",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Dharik Ajees"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/61",
-          "createdAt": "2026-12-22T07:28:03Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 28,
         "done": 0,
-        "inProgress": 0,
-        "todo": 1,
+        "inProgress": 1,
+        "todo": 0,
         "backlog": 0,
         "production": 0
       }
@@ -2047,6 +2047,21 @@
           "endDate": ""
         },
         {
+          "title": "Rejected screening call shows no immediate status or message",
+          "status": "QA Review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "sivasukumaran-codework"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/16",
+          "createdAt": "2026-12-03T13:02:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "[Recruiter Role] Screening Calls page flickers intermittently in the Campaigns module.",
           "status": "QA Completed",
           "priority": "",
@@ -2087,21 +2102,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/21",
           "createdAt": "2026-12-07T09:14:35Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "Rejected screening call shows no immediate status or message",
-          "status": "QA Review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "sivasukumaran-codework"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/hirevox-frontend/issues/16",
-          "createdAt": "2026-12-03T13:02:26Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -2628,7 +2628,9 @@
           "status": "Todo",
           "priority": "",
           "size": "",
-          "assignees": [],
+          "assignees": [
+            "Kxrthikeyan-76"
+          ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Edubot-University-Backend/issues/8",
           "createdAt": "2026-11-12T11:06:31Z",
@@ -3948,6 +3950,21 @@
       "number": 50,
       "title": "My Medical Help",
       "items": [
+        {
+          "title": "Appointment is automatically cancelled even after it is accepted. Description",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Lakshana-Lakshmanan"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/356",
+          "createdAt": "2026-12-23T03:46:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
         {
           "title": "OTP SMS is Sometimes Delivered to Spam and Sometimes Received with Delay",
           "status": "Backlog",
@@ -5434,27 +5451,12 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Backend – Validate Staff Availability Request",
-          "status": "QA Completed",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/77",
-          "createdAt": "2026-09-25T04:33:35Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 0,
+        "inProgress": 1,
         "todo": 0,
         "backlog": 5,
         "production": 0
@@ -10983,83 +10985,8 @@
       "title": "Worklogix",
       "items": [
         {
-          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/309",
-          "createdAt": "2026-12-11T12:12:57Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/653",
-          "createdAt": "2026-12-11T12:16:26Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/654",
-          "createdAt": "2026-12-11T13:04:48Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/311",
-          "createdAt": "2026-12-11T13:11:44Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/310",
-          "createdAt": "2026-12-11T12:46:37Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "US-04: T4: Develop Professional Tax (PT) in Tax & Compliance",
-          "status": "Sprint Backlog",
+          "status": "Todo",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11073,8 +11000,113 @@
           "endDate": ""
         },
         {
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/320",
+          "createdAt": "2026-12-24T14:04:36Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/309",
+          "createdAt": "2026-12-11T12:12:57Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/310",
+          "createdAt": "2026-12-11T12:46:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/311",
+          "createdAt": "2026-12-11T13:11:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-02: Develop Payslip in Payroll module",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/300",
+          "createdAt": "2026-12-09T10:30:02Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/303",
+          "createdAt": "2026-12-10T11:46:06Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Afreen-0411"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/304",
+          "createdAt": "2026-12-10T12:03:35Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
           "title": "US-04: T3: Develop PF A/C Calculation APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
+          "status": "Todo",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11089,7 +11121,7 @@
         },
         {
           "title": "US-04: T4: Develop Professional Tax (PT) APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
+          "status": "Todo",
           "priority": "",
           "size": "",
           "assignees": [
@@ -11098,6 +11130,96 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/656",
           "createdAt": "2026-12-11T13:27:13Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Todo",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/682",
+          "createdAt": "2026-12-24T14:10:40Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/653",
+          "createdAt": "2026-12-11T12:16:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
+          "status": "In Progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/654",
+          "createdAt": "2026-12-11T13:04:48Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-02: Develop Payslip in Payroll Module",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/631",
+          "createdAt": "2026-12-09T11:59:10Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/640",
+          "createdAt": "2026-12-10T11:59:20Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
+          "status": "Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "inbarasuv"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/641",
+          "createdAt": "2026-12-10T12:32:00Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -11113,36 +11235,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/670",
           "createdAt": "2026-12-17T13:10:19Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/320",
-          "createdAt": "2026-12-24T14:04:36Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/682",
-          "createdAt": "2026-12-24T14:10:40Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -11182,51 +11274,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/642",
           "createdAt": "2026-12-10T12:50:54Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-02: Develop Payslip in Payroll Module",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/631",
-          "createdAt": "2026-12-09T11:59:10Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/640",
-          "createdAt": "2026-12-10T11:59:20Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "inbarasuv"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Worklogix-Api/issues/641",
-          "createdAt": "2026-12-10T12:32:00Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -11272,51 +11319,6 @@
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/306",
           "createdAt": "2026-12-11T04:52:24Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-02: Develop Payslip in Payroll module",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/300",
-          "createdAt": "2026-12-09T10:30:02Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/304",
-          "createdAt": "2026-12-10T12:03:35Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Afreen-0411"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/CodeWork-Worklogix-Ui/issues/303",
-          "createdAt": "2026-12-10T11:46:06Z",
           "closedAt": null,
           "startDate": "",
           "endDate": ""
@@ -12458,8 +12460,8 @@
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 6,
-        "todo": 1,
+        "inProgress": 11,
+        "todo": 6,
         "backlog": 3,
         "production": 0
       }
@@ -12718,6 +12720,12 @@
         },
         {
           "project": "Klutch",
+          "title": "Unable to Sign In Using Google Login in Incognito Mode – API Returns 401 Unauthorized",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Login – 502 Bad Gateway Error When Logging In Using Mobile Number OTP",
           "status": "QA review",
           "priority": ""
@@ -12749,6 +12757,12 @@
         {
           "project": "Klutch",
           "title": "Unable to Create a Client from the Manager Role – Client Form Text Fields Are Not Working",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Admin-Added Walk-In Enquiries Are Not Displayed in the Manager Role",
           "status": "QA review",
           "priority": ""
         },
@@ -12808,18 +12822,6 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Data Import",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Two-Week Plan Extension",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "[Klutch] Feature: Client Trainer Changes",
           "status": "QA review",
           "priority": ""
@@ -12839,18 +12841,6 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Calendar Scheduling",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Client Session Scheduling",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Events and Announcements",
           "status": "QA review",
           "priority": ""
         },
@@ -13691,12 +13681,6 @@
         {
           "project": "My Medical Help",
           "title": "Backend – Fetch and Sort Available Professionals",
-          "status": "QA Completed",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Backend – Validate Staff Availability Request",
           "status": "QA Completed",
           "priority": ""
         },
@@ -15117,7 +15101,7 @@
           "priority": ""
         }
       ],
-      "total": 405,
+      "total": 402,
       "done": 83,
       "inProgress": 57,
       "commits": 0,
@@ -16259,8 +16243,20 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Client Session Scheduling",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Manager Meeting Scheduling",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Events and Announcements",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16297,6 +16293,12 @@
           "project": "Klutch",
           "title": "[Klutch] Feature: Physiotherapy Bookings View",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16420,7 +16422,7 @@
           "priority": ""
         }
       ],
-      "total": 28,
+      "total": 31,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -16591,7 +16593,6 @@
     {
       "login": "Lakshana-Lakshmanan",
       "projects": [
-        "Klutch",
         "My Medical Help",
         "SabAi Bible App",
         "Worklogix",
@@ -16599,8 +16600,8 @@
       ],
       "tasks": [
         {
-          "project": "Klutch",
-          "title": "Unable to Sign In Using Google Login in Incognito Mode – API Returns 401 Unauthorized",
+          "project": "My Medical Help",
+          "title": "Appointment is automatically cancelled even after it is accepted. Description",
           "status": "In progress",
           "priority": ""
         },
@@ -16656,12 +16657,192 @@
       "total": 9,
       "done": 0,
       "inProgress": 1,
-      "commits": 9,
-      "prs": 15,
-      "prsMerged": 15,
-      "prReviews": 1,
+      "commits": 13,
+      "prs": 16,
+      "prsMerged": 16,
+      "prReviews": 8,
       "additions": 28,
       "deletions": 43
+    },
+    {
+      "login": "inbarasuv",
+      "projects": [
+        "Edubot_V3",
+        "SabAi Bible App",
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Edubot_V3",
+          "title": "Implement EduBot logo video across the EduBot v3 app",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Certificate Management – Feature Requirement",
+          "status": "In Development",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "LMS Integration – Backend",
+          "status": "Completed in Dev",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Backend Ticket - Subscription Plan Modification in Institution",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Backend - Admin User Seat Allowance Update",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "Edubot_V3",
+          "title": "Institution Logo/Image Not Displaying",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "SabAi Bible App",
+          "title": "\"Invalid or Expired Authorization\" Error Displayed When Asking Questions in Chat Module",
+          "status": "TODO",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T3: Develop PF A/C Calculation APIs in Tax & Compliance",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T4: Develop Professional Tax (PT) APIs in Tax & Compliance",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-02: Develop Payslip in Payroll Module",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "Implement Employee, Financial Year, Month Filters and Import/Export Options in Payroll Management",
+          "status": "Sprint Backlog",
+          "priority": ""
+        }
+      ],
+      "total": 16,
+      "done": 0,
+      "inProgress": 5,
+      "commits": 3,
+      "prs": 6,
+      "prsMerged": 6,
+      "prReviews": 0,
+      "additions": 5279,
+      "deletions": 3
+    },
+    {
+      "login": "Afreen-0411",
+      "projects": [
+        "Worklogix"
+      ],
+      "tasks": [
+        {
+          "project": "Worklogix",
+          "title": "US-04: T4: Develop Professional Tax (PT) in Tax & Compliance",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
+          "status": "Todo",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
+          "status": "In Progress",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-02: Develop Payslip in Payroll module",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
+          "status": "Dev",
+          "priority": ""
+        },
+        {
+          "project": "Worklogix",
+          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
+          "status": "Dev",
+          "priority": ""
+        }
+      ],
+      "total": 8,
+      "done": 0,
+      "inProgress": 6,
+      "commits": 11,
+      "prs": 4,
+      "prsMerged": 4,
+      "prReviews": 0,
+      "additions": 15685,
+      "deletions": 3079
     },
     {
       "login": "Glad-Andrew",
@@ -16791,184 +16972,70 @@
       "deletions": 0
     },
     {
-      "login": "inbarasuv",
+      "login": "Kxrthikeyan-76",
       "projects": [
-        "Edubot_V3",
-        "SabAi Bible App",
-        "Worklogix"
+        "Klutch",
+        "Edubot University"
       ],
       "tasks": [
         {
-          "project": "Edubot_V3",
-          "title": "Implement EduBot logo video across the EduBot v3 app",
-          "status": "In Development",
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
+          "status": "In progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Certificate Management – Feature Requirement",
-          "status": "In Development",
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Working Hours Scheduling",
+          "status": "In progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "LMS Integration – Backend",
-          "status": "Completed in Dev",
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Attendance Regularization Approval",
+          "status": "In progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Backend Ticket - Subscription Plan Modification in Institution",
-          "status": "Backlog",
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Reports and Exports",
+          "status": "In progress",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Backend - Admin User Seat Allowance Update",
-          "status": "Backlog",
+          "project": "Edubot University",
+          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
+          "status": "Dev",
           "priority": ""
         },
         {
-          "project": "Edubot_V3",
-          "title": "Institution Logo/Image Not Displaying",
-          "status": "Backlog",
+          "project": "Edubot University",
+          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
+          "status": "Dev",
           "priority": ""
         },
         {
-          "project": "SabAi Bible App",
-          "title": "\"Invalid or Expired Authorization\" Error Displayed When Asking Questions in Chat Module",
-          "status": "TODO",
+          "project": "Edubot University",
+          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
+          "status": "Dev",
           "priority": ""
         },
         {
-          "project": "Worklogix",
-          "title": "US-04: T1: Develop TDS Calculation APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T2: Develop Declarations & Form 16 APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T3: Develop PF A/C Calculation APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T4: Develop Professional Tax (PT) APIs in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "Implement Employee, Financial Year, Month Filters and Import/Export Options in Payroll Management",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-02: Develop Payslip in Payroll Module",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03:T1: Develop Salary Revisions in Salary & CTC",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03: T2 : Develop CTC Calculator in Salary & CTC",
-          "status": "In Progress",
-          "priority": ""
-        }
-      ],
-      "total": 16,
-      "done": 0,
-      "inProgress": 3,
-      "commits": 1,
-      "prs": 2,
-      "prsMerged": 2,
-      "prReviews": 0,
-      "additions": 2938,
-      "deletions": 1
-    },
-    {
-      "login": "Afreen-0411",
-      "projects": [
-        "Worklogix"
-      ],
-      "tasks": [
-        {
-          "project": "Worklogix",
-          "title": "US-04: T1: Develop TDS Calculator in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T3: Develop PF A/C Calculator in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T2: Develop Declarations & Form 16 in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T4: Develop Professional Tax (PT) in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-04: T5: Implement PAN & Bank Checks in Tax & Compliance",
-          "status": "Sprint Backlog",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-02: Develop Payslip in Payroll module",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03:T2: Develop CTC Calculator in Salary & CTC",
-          "status": "In Progress",
-          "priority": ""
-        },
-        {
-          "project": "Worklogix",
-          "title": "US-03: T1: Develop Salary Revisions in Salary & CTC",
-          "status": "In Progress",
+          "project": "Edubot University",
+          "title": "FT-PC-001 — Create and Manage Programmes",
+          "status": "Todo",
           "priority": ""
         }
       ],
       "total": 8,
       "done": 0,
-      "inProgress": 3,
-      "commits": 7,
-      "prs": 2,
-      "prsMerged": 2,
+      "inProgress": 7,
+      "commits": 8,
+      "prs": 17,
+      "prsMerged": 16,
       "prReviews": 0,
-      "additions": 8151,
-      "deletions": 1840
+      "additions": 2089,
+      "deletions": 915
     },
     {
       "login": "Nelson",
@@ -16985,43 +17052,25 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Data Import",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Membership Plans",
           "status": "To Do",
           "priority": ""
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Working Hours Scheduling",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Attendance Regularization Approval",
+          "title": "[Klutch] Feature: Two-Week Plan Extension",
           "status": "To Do",
           "priority": ""
         },
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Expense Claim Approval",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Reports and Exports",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Manager Log-in and Log-out Record",
           "status": "To Do",
           "priority": ""
         },
@@ -17044,7 +17093,7 @@
           "priority": ""
         }
       ],
-      "total": 11,
+      "total": 8,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -17053,41 +17102,6 @@
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
-    },
-    {
-      "login": "Kxrthikeyan-76",
-      "projects": [
-        "Edubot University"
-      ],
-      "tasks": [
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-UA-005.5 — View, Search, and Manage User Accounts",
-          "status": "Dev",
-          "priority": ""
-        },
-        {
-          "project": "Edubot University",
-          "title": "FT-SM-001 - Student Profile Creation, Maintenance & Role-Based Access",
-          "status": "Dev",
-          "priority": ""
-        }
-      ],
-      "total": 3,
-      "done": 0,
-      "inProgress": 3,
-      "commits": 8,
-      "prs": 15,
-      "prsMerged": 15,
-      "prReviews": 0,
-      "additions": 2089,
-      "deletions": 915
     },
     {
       "login": "manju-209",
@@ -17140,6 +17154,20 @@
       "deletions": 54
     },
     {
+      "login": "xavierrnelson",
+      "projects": [],
+      "tasks": [],
+      "total": 0,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 4,
+      "prs": 20,
+      "prsMerged": 20,
+      "prReviews": 1,
+      "additions": 963,
+      "deletions": 0
+    },
+    {
       "login": "Dharik Ajees",
       "projects": [
         "API Dashboard"
@@ -17147,20 +17175,20 @@
       "tasks": [
         {
           "project": "API Dashboard",
-          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
-          "status": "In Dev",
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
+          "status": "In Progress",
           "priority": ""
         },
         {
           "project": "API Dashboard",
-          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
-          "status": "Todo",
+          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "status": "In Dev",
           "priority": ""
         }
       ],
       "total": 2,
       "done": 0,
-      "inProgress": 0,
+      "inProgress": 1,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -17205,46 +17233,9 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 6,
-      "prsMerged": 6,
+      "prs": 8,
+      "prsMerged": 8,
       "prReviews": 8,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "login": "xavierrnelson",
-      "projects": [],
-      "tasks": [],
-      "total": 0,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 2,
-      "prs": 20,
-      "prsMerged": 20,
-      "prReviews": 0,
-      "additions": 963,
-      "deletions": 0
-    },
-    {
-      "login": "sarancodework",
-      "projects": [
-        "Klutch"
-      ],
-      "tasks": [
-        {
-          "project": "Klutch",
-          "title": "Admin-Added Walk-In Enquiries Are Not Displayed in the Manager Role",
-          "status": "In progress",
-          "priority": ""
-        }
-      ],
-      "total": 1,
-      "done": 0,
-      "inProgress": 1,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
       "additions": 0,
       "deletions": 0
     }
