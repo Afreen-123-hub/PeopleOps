@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T12:05:32.980240Z",
+  "lastUpdated": "2026-12-29T11:29:03.538694Z",
   "period": {
     "since": "2026-12-01",
     "until": "2026-12-31"
@@ -11,12 +11,132 @@
       "title": "Klutch",
       "items": [
         {
-          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "title": "User Location Not Updated in Audit Trails After Updating or Deactivating a Staff Account",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/278",
+          "createdAt": "2026-12-28T05:26:25Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Delete Icon Not Working in the Designations Section",
           "status": "In progress",
           "priority": "",
           "size": "",
           "assignees": [
             "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/268",
+          "createdAt": "2026-12-24T09:00:37Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Inconsistent UI Elements Between Add and Edit Pages in the Location Section",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/270",
+          "createdAt": "2026-12-24T10:09:46Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Forgot Password Link Redirects to Staff Sign-In Page",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/273",
+          "createdAt": "2026-12-24T12:48:11Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Manager Notification Does Not Redirect to the Respective Page When a Trainer Pushes Comments",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/281",
+          "createdAt": "2026-12-28T10:05:44Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Today's Check-In \"Done\" Button Not Working Across User Dashboards",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/283",
+          "createdAt": "2026-12-28T11:08:39Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Duplicate Placeholders Displayed After Updating and Saving the Admin Profile",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Santhakumar082"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/282",
+          "createdAt": "2026-12-28T10:17:00Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Book Enquiry Button Not Working After Submitting an Enquiry",
+          "status": "In progress",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Antony-Bilgates"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/272",
+          "createdAt": "2026-12-24T12:44:26Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
+        {
+          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "status": "QA review",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Anisha-cw"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/118",
@@ -446,21 +566,6 @@
           "endDate": ""
         },
         {
-          "title": "Delete Icon Not Working in the Designations Section",
-          "status": "In progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Antony-Bilgates"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/268",
-          "createdAt": "2026-12-24T09:00:37Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
           "title": "Date Field, Type Dropdown, and Paid Checkbox Are Not Working When Editing Existing Holidays",
           "status": "In progress",
           "priority": "",
@@ -477,11 +582,11 @@
         },
         {
           "title": "[Klutch] Feature: Administrator Notifications",
-          "status": "To Do",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/4",
@@ -627,11 +732,11 @@
         },
         {
           "title": "[Klutch] Feature: Data Import",
-          "status": "To Do",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/18",
@@ -642,11 +747,11 @@
         },
         {
           "title": "[Klutch] Feature: Membership Plans",
-          "status": "To Do",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/19",
@@ -657,11 +762,11 @@
         },
         {
           "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "Megna-Codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/20",
@@ -672,11 +777,11 @@
         },
         {
           "title": "[Klutch] Feature: Two-Week Plan Extension",
-          "status": "To Do",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "Santhakumar082"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/21",
@@ -736,7 +841,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/25",
@@ -747,11 +852,11 @@
         },
         {
           "title": "[Klutch] Feature: Working Hours Scheduling",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/26",
@@ -811,7 +916,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/30",
@@ -867,11 +972,11 @@
         },
         {
           "title": "[Klutch] Feature: Attendance Regularization Approval",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/34",
@@ -882,7 +987,7 @@
         },
         {
           "title": "[Klutch] Feature: Plan Cancellation",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": "",
           "size": "",
           "assignees": [
@@ -931,7 +1036,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/39",
@@ -942,11 +1047,11 @@
         },
         {
           "title": "[Klutch] Feature: Expense Claim Approval",
-          "status": "To Do",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Nelson"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/40",
@@ -976,7 +1081,7 @@
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/42",
@@ -1197,11 +1302,11 @@
         },
         {
           "title": "[Klutch] Feature: Reports and Exports",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Kxrthikeyan-76"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/59",
@@ -1212,11 +1317,11 @@
         },
         {
           "title": "[Klutch] Feature: Stored Videos and Documents",
-          "status": "QA review",
+          "status": "To Do",
           "priority": "",
           "size": "",
           "assignees": [
-            "Santhakumar082"
+            "Nelson"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/60",
@@ -1404,117 +1509,12 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Onboarding Questionnaire Management",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/77",
-          "createdAt": "2026-12-18T04:43:11Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Client Assessment View",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/78",
-          "createdAt": "2026-12-18T04:44:24Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Final Report Review",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/80",
-          "createdAt": "2026-12-18T06:01:18Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Renewal Decision",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/81",
-          "createdAt": "2026-12-18T06:06:26Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Plan Cancellation Request",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/82",
-          "createdAt": "2026-12-18T06:38:14Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Client Data Requests",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/83",
-          "createdAt": "2026-12-18T06:48:08Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
-        {
-          "title": "[Klutch] Feature: Shift Roster",
-          "status": "QA review",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Santhakumar082"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/Klutch-UI/issues/86",
-          "createdAt": "2026-12-18T07:10:06Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 12,
+        "inProgress": 10,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -1524,21 +1524,6 @@
       "number": 64,
       "title": "API Dashboard",
       "items": [
-        {
-          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
-          "status": "In Progress",
-          "priority": "",
-          "size": "",
-          "assignees": [
-            "Dharik Ajees"
-          ],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/61",
-          "createdAt": "2026-12-22T07:28:03Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
-        },
         {
           "title": "Multiple API Keys Under the Same Project Are Not Differentiated in Project Assignment Dropdown",
           "status": "QA completed",
@@ -1943,12 +1928,27 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
+        },
+        {
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
+          "status": "In Dev",
+          "priority": "",
+          "size": "",
+          "assignees": [
+            "Dharik Ajees"
+          ],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/api-usage-dashboard-frontend/issues/61",
+          "createdAt": "2026-12-22T07:28:03Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
         }
       ],
       "stats": {
         "total": 28,
         "done": 0,
-        "inProgress": 1,
+        "inProgress": 0,
         "todo": 0,
         "backlog": 0,
         "production": 0
@@ -3952,11 +3952,11 @@
       "items": [
         {
           "title": "Appointment is automatically cancelled even after it is accepted. Description",
-          "status": "In progress",
+          "status": "QA review",
           "priority": "",
           "size": "",
           "assignees": [
-            "Lakshana-Lakshmanan"
+            "sivasukumaran-codework"
           ],
           "state": "OPEN",
           "url": "https://github.com/CodeWork-ai/My-Medical-Help-UI/issues/356",
@@ -5456,7 +5456,7 @@
       "stats": {
         "total": 100,
         "done": 0,
-        "inProgress": 1,
+        "inProgress": 0,
         "todo": 0,
         "backlog": 5,
         "production": 0
@@ -5466,6 +5466,19 @@
       "number": 46,
       "title": "Edubot_V3",
       "items": [
+        {
+          "title": "Create TNSDC Integration API",
+          "status": "TNSDC Portal",
+          "priority": "",
+          "size": "",
+          "assignees": [],
+          "state": "OPEN",
+          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/178",
+          "createdAt": "2026-12-29T10:04:41Z",
+          "closedAt": null,
+          "startDate": "",
+          "endDate": ""
+        },
         {
           "title": "Interactive Checkpoint Question Count Is Restricted Instead of Being Configurable During Module Creation",
           "status": "Completed in Dev",
@@ -6873,24 +6886,11 @@
           "closedAt": null,
           "startDate": "",
           "endDate": ""
-        },
-        {
-          "title": "Digital Signature Upload API Returns 404 Error",
-          "status": "Completed in QA",
-          "priority": "",
-          "size": "",
-          "assignees": [],
-          "state": "OPEN",
-          "url": "https://github.com/CodeWork-ai/edubot_cplc_v3_Backend/issues/152",
-          "createdAt": "2026-09-25T07:16:27Z",
-          "closedAt": null,
-          "startDate": "",
-          "endDate": ""
         }
       ],
       "stats": {
         "total": 100,
-        "done": 86,
+        "done": 85,
         "inProgress": 1,
         "todo": 0,
         "backlog": 6,
@@ -12690,6 +12690,30 @@
       "tasks": [
         {
           "project": "Klutch",
+          "title": "User Location Not Updated in Audit Trails After Updating or Deactivating a Staff Account",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Manager Notification Does Not Redirect to the Respective Page When a Trainer Pushes Comments",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Today's Check-In \"Done\" Button Not Working Across User Dashboards",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Duplicate Placeholders Displayed After Updating and Saving the Admin Profile",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "Enquiry Page Back Navigation Redirects to Dashboard Instead of Enquiries List",
           "status": "QA review",
           "priority": ""
@@ -12768,6 +12792,12 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Administrator Notifications",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Account Management",
           "status": "QA Completed",
           "priority": ""
@@ -12822,6 +12852,18 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Data Import",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Two-Week Plan Extension",
+          "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Client Trainer Changes",
           "status": "QA review",
           "priority": ""
@@ -12840,37 +12882,13 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Calendar Scheduling",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Task Management",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "[Klutch] Feature: Plan Cancellation",
-          "status": "QA review",
+          "status": "QA Completed",
           "priority": ""
         },
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Payroll Final Approval",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Claims and Payment Request Approvals",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Bonus and Incentive Approval",
           "status": "QA review",
           "priority": ""
         },
@@ -12954,12 +12972,6 @@
         },
         {
           "project": "Klutch",
-          "title": "[Klutch] Feature: Stored Videos and Documents",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
           "title": "Added Walk-In Enquiry Details Are Not Displayed at the Default Browser Size",
           "status": "QA review",
           "priority": ""
@@ -13015,48 +13027,6 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Training Module Review",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Onboarding Questionnaire Management",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Client Assessment View",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Final Report Review",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Renewal Decision",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Plan Cancellation Request",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Client Data Requests",
-          "status": "QA review",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Shift Roster",
           "status": "QA review",
           "priority": ""
         },
@@ -15101,7 +15071,7 @@
           "priority": ""
         }
       ],
-      "total": 402,
+      "total": 397,
       "done": 83,
       "inProgress": 57,
       "commits": 0,
@@ -15120,6 +15090,12 @@
         "Worklogix"
       ],
       "tasks": [
+        {
+          "project": "Klutch",
+          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "status": "QA review",
+          "priority": ""
+        },
         {
           "project": "Klutch",
           "title": "Request Adjustment Button Overlaps the Amount Field in Payroll Adjustments – Admin Portal",
@@ -15661,7 +15637,7 @@
           "priority": ""
         }
       ],
-      "total": 90,
+      "total": 91,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -15708,6 +15684,18 @@
           "project": "Klutch",
           "title": "Unable to Add Walk-In Enquiry – API Returns 422 Error for Missing Mobile Number Field",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Membership Plans",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16161,7 +16149,7 @@
           "priority": ""
         }
       ],
-      "total": 80,
+      "total": 82,
       "done": 52,
       "inProgress": 4,
       "commits": 0,
@@ -16243,6 +16231,18 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Calendar Scheduling",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Working Hours Scheduling",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Client Session Scheduling",
           "status": "QA review",
           "priority": ""
@@ -16256,6 +16256,12 @@
         {
           "project": "Klutch",
           "title": "[Klutch] Feature: Events and Announcements",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Task Management",
           "status": "QA review",
           "priority": ""
         },
@@ -16279,8 +16285,26 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Attendance Regularization Approval",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Vendor Bill Approval",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Claims and Payment Request Approvals",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Expense Claim Approval",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16291,8 +16315,20 @@
         },
         {
           "project": "Klutch",
+          "title": "[Klutch] Feature: Bonus and Incentive Approval",
+          "status": "QA review",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
           "title": "[Klutch] Feature: Physiotherapy Bookings View",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Reports and Exports",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16353,6 +16389,12 @@
           "project": "NexHir",
           "title": "Interview transcript does not auto-scroll during video playback",
           "status": "QA Completed",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Appointment is automatically cancelled even after it is accepted. Description",
+          "status": "QA review",
           "priority": ""
         },
         {
@@ -16422,7 +16464,7 @@
           "priority": ""
         }
       ],
-      "total": 31,
+      "total": 40,
       "done": 0,
       "inProgress": 0,
       "commits": 0,
@@ -16443,7 +16485,25 @@
       "tasks": [
         {
           "project": "Klutch",
-          "title": "Attendance Log Records Are Not Properly Aligned in the Attendance List",
+          "title": "Delete Icon Not Working in the Designations Section",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Inconsistent UI Elements Between Add and Edit Pages in the Location Section",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Forgot Password Link Redirects to Staff Sign-In Page",
+          "status": "In progress",
+          "priority": ""
+        },
+        {
+          "project": "Klutch",
+          "title": "Book Enquiry Button Not Working After Submitting an Enquiry",
           "status": "In progress",
           "priority": ""
         },
@@ -16468,12 +16528,6 @@
         {
           "project": "Klutch",
           "title": "Double Search Icon Displayed in the Plannings Submodule",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "Delete Icon Not Working in the Designations Section",
           "status": "In progress",
           "priority": ""
         },
@@ -16580,12 +16634,12 @@
           "priority": ""
         }
       ],
-      "total": 23,
+      "total": 25,
       "done": 2,
-      "inProgress": 16,
+      "inProgress": 18,
       "commits": 0,
-      "prs": 25,
-      "prsMerged": 25,
+      "prs": 27,
+      "prsMerged": 27,
       "prReviews": 0,
       "additions": 0,
       "deletions": 0
@@ -16599,12 +16653,6 @@
         "HireLens"
       ],
       "tasks": [
-        {
-          "project": "My Medical Help",
-          "title": "Appointment is automatically cancelled even after it is accepted. Description",
-          "status": "In progress",
-          "priority": ""
-        },
         {
           "project": "My Medical Help",
           "title": "Several screens and labels are not translated when the app language is Tamil",
@@ -16654,13 +16702,13 @@
           "priority": ""
         }
       ],
-      "total": 9,
+      "total": 8,
       "done": 0,
-      "inProgress": 1,
+      "inProgress": 0,
       "commits": 13,
-      "prs": 16,
-      "prsMerged": 16,
-      "prReviews": 8,
+      "prs": 17,
+      "prsMerged": 17,
+      "prReviews": 9,
       "additions": 28,
       "deletions": 43
     },
@@ -16974,34 +17022,9 @@
     {
       "login": "Kxrthikeyan-76",
       "projects": [
-        "Klutch",
         "Edubot University"
       ],
       "tasks": [
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Physiotherapy Fee and Advance",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Working Hours Scheduling",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Attendance Regularization Approval",
-          "status": "In progress",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Reports and Exports",
-          "status": "In progress",
-          "priority": ""
-        },
         {
           "project": "Edubot University",
           "title": "FT-UA-005.2 — Assign User Roles and Delegated Permissions",
@@ -17027,81 +17050,15 @@
           "priority": ""
         }
       ],
-      "total": 8,
+      "total": 4,
       "done": 0,
-      "inProgress": 7,
+      "inProgress": 3,
       "commits": 8,
       "prs": 17,
-      "prsMerged": 16,
+      "prsMerged": 17,
       "prReviews": 0,
       "additions": 2089,
       "deletions": 915
-    },
-    {
-      "login": "Nelson",
-      "projects": [
-        "Klutch",
-        "My Medical Help"
-      ],
-      "tasks": [
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Administrator Notifications",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Data Import",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Membership Plans",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Two-Week Plan Extension",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "Klutch",
-          "title": "[Klutch] Feature: Expense Claim Approval",
-          "status": "To Do",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "OTP SMS is Sometimes Delivered to Spam and Sometimes Received with Delay",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "Several screens and labels are not translated when the app language is Tamil",
-          "status": "Backlog",
-          "priority": ""
-        },
-        {
-          "project": "My Medical Help",
-          "title": "ENH-28 Feature: Change Preferred Language",
-          "status": "Backlog",
-          "priority": ""
-        }
-      ],
-      "total": 8,
-      "done": 0,
-      "inProgress": 0,
-      "commits": 0,
-      "prs": 0,
-      "prsMerged": 0,
-      "prReviews": 0,
-      "additions": 0,
-      "deletions": 0
     },
     {
       "login": "manju-209",
@@ -17154,6 +17111,48 @@
       "deletions": 54
     },
     {
+      "login": "Nelson",
+      "projects": [
+        "Klutch",
+        "My Medical Help"
+      ],
+      "tasks": [
+        {
+          "project": "Klutch",
+          "title": "[Klutch] Feature: Stored Videos and Documents",
+          "status": "To Do",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "OTP SMS is Sometimes Delivered to Spam and Sometimes Received with Delay",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "Several screens and labels are not translated when the app language is Tamil",
+          "status": "Backlog",
+          "priority": ""
+        },
+        {
+          "project": "My Medical Help",
+          "title": "ENH-28 Feature: Change Preferred Language",
+          "status": "Backlog",
+          "priority": ""
+        }
+      ],
+      "total": 4,
+      "done": 0,
+      "inProgress": 0,
+      "commits": 0,
+      "prs": 0,
+      "prsMerged": 0,
+      "prReviews": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
       "login": "xavierrnelson",
       "projects": [],
       "tasks": [],
@@ -17161,8 +17160,8 @@
       "done": 0,
       "inProgress": 0,
       "commits": 4,
-      "prs": 20,
-      "prsMerged": 20,
+      "prs": 33,
+      "prsMerged": 33,
       "prReviews": 1,
       "additions": 963,
       "deletions": 0
@@ -17175,20 +17174,20 @@
       "tasks": [
         {
           "project": "API Dashboard",
-          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
-          "status": "In Progress",
+          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "status": "In Dev",
           "priority": ""
         },
         {
           "project": "API Dashboard",
-          "title": "Today's Cost and Monthly Cost Values Overflow Outside Their Display Boxes at 100% Zoom",
+          "title": "All Providers Are Not Displayed in the Detailed Request Telemetry Dropdown",
           "status": "In Dev",
           "priority": ""
         }
       ],
       "total": 2,
       "done": 0,
-      "inProgress": 1,
+      "inProgress": 0,
       "commits": 0,
       "prs": 0,
       "prsMerged": 0,
@@ -17233,8 +17232,8 @@
       "done": 0,
       "inProgress": 0,
       "commits": 2,
-      "prs": 8,
-      "prsMerged": 8,
+      "prs": 12,
+      "prsMerged": 12,
       "prReviews": 8,
       "additions": 0,
       "deletions": 0
